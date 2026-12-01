@@ -1,5 +1,14 @@
-import { Gem, HeartCrack, PlayCircle, RotateCcw } from 'lucide-react';
-import { REVIVE_GEM_COST } from '../services/economy';
+import { useState } from 'react';
+import { Gem, PlayCircle, RotateCcw } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog';
+import { REVIVE_GEM_COST } from '@/services/economy';
 
 interface ReviveModalProps {
   solvedCount: number;
@@ -18,51 +27,79 @@ export function ReviveModal({
   onReviveWithGems,
   onResetWorld,
 }: ReviveModalProps) {
+  const [confirmReset, setConfirmReset] = useState(false);
   const canAffordGems = gems >= REVIVE_GEM_COST;
 
   return (
-    <div className="modal-backdrop">
-      <div className="modal-card revive-card">
-        <div className="revive-icon">
-          <HeartCrack size={28} color="var(--error)" />
+    <Dialog open>
+      <DialogContent
+        showCloseButton={false}
+        className="max-w-sm rounded-3xl border-border bg-card p-6 text-center text-card-foreground"
+      >
+        <div className="mx-auto aspect-[3/2] w-44 overflow-hidden rounded-2xl border border-border bg-muted">
+          <img
+            src="/assets/garden-clearing.jpg"
+            alt="Sleeping fox resting in the twilight garden"
+            className="h-full w-full object-cover object-center"
+          />
         </div>
-        <h2 className="editorial-heading" style={{ textAlign: 'center', marginBottom: 6 }}>
-          Out of Lives
-        </h2>
-        <p className="revive-sub">
-          Your current world ({solvedCount} {solvedCount === 1 ? 'word' : 'words'} solved) is about
-          to be erased. Restore 3 lives to keep expanding.
-        </p>
 
-        <div className="revive-actions">
-          <button
-            className="landing-primary-btn"
+        <DialogHeader className="items-center text-center">
+          <DialogTitle className="font-display text-2xl font-bold">Out of Lives</DialogTitle>
+          <DialogDescription className="text-sm leading-relaxed text-muted-foreground">
+            Your {solvedCount}-{solvedCount === 1 ? 'word' : 'words'} garden is resting at the edge
+            of the mist. Restore 3 hearts to keep growing.
+          </DialogDescription>
+        </DialogHeader>
+
+        <div className="flex flex-col gap-2.5 pt-2">
+          <Button
+            size="lg"
             onClick={onReviveWithAd}
             disabled={adLoading}
+            className="h-11 w-full rounded-full bg-primary text-xs font-semibold text-primary-foreground hover:bg-primary/90"
           >
-            <div className="landing-primary-top">
-              <PlayCircle size={16} />
-              <span>{adLoading ? 'Loading Ad…' : 'Watch Ad · Restore 3 Lives'}</span>
-            </div>
-          </button>
+            <PlayCircle className="size-4" />
+            <span>{adLoading ? 'Loading Ad…' : 'Watch Short Ad · Restore 3 Hearts'}</span>
+          </Button>
 
-          <button
-            className="landing-secondary-btn revive-gem-btn"
+          <Button
+            variant="outline"
+            size="lg"
             onClick={onReviveWithGems}
             disabled={!canAffordGems}
+            className="h-11 w-full rounded-full border-border bg-secondary/50 text-xs font-semibold text-foreground hover:bg-accent"
           >
-            <Gem size={15} color="var(--accent)" />
+            <Gem className="size-4 text-rain" />
             <span>
-              Spend {REVIVE_GEM_COST} Gems (You have {gems})
+              Spend {REVIVE_GEM_COST} Gems ({gems} available)
             </span>
-          </button>
+          </Button>
 
-          <button className="revive-reset-btn" onClick={onResetWorld}>
-            <RotateCcw size={13} />
-            <span>Delete World &amp; Start Fresh</span>
-          </button>
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => {
+              if (!confirmReset) {
+                setConfirmReset(true);
+                return;
+              }
+              setConfirmReset(false);
+              onResetWorld();
+            }}
+            className={
+              confirmReset
+                ? 'mt-1 text-xs font-semibold text-destructive hover:text-destructive'
+                : 'mt-1 text-xs text-muted-foreground'
+            }
+          >
+            <RotateCcw className="size-3.5" />
+            <span>
+              {confirmReset ? 'Tap once more to start a fresh garden' : 'Start a Fresh Garden'}
+            </span>
+          </Button>
         </div>
-      </div>
-    </div>
+      </DialogContent>
+    </Dialog>
   );
 }

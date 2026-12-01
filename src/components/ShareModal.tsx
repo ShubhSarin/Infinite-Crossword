@@ -1,8 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
-import { Check, Copy, Download, Share2, X } from 'lucide-react';
-import type { BoardState } from '../engine/types';
-import { formatDuration } from '../hooks/useChillTimer';
-import { getEditorialRank } from '../services/economy';
+import { Check, Copy, Download, Share2 } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog';
+import type { BoardState } from '@/engine/types';
+import { formatDuration } from '@/hooks/useChillTimer';
+import { getEditorialRank } from '@/services/economy';
 
 interface ShareModalProps {
   board: BoardState;
@@ -34,60 +42,58 @@ export function ShareModal({
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
+    const styles = getComputedStyle(document.documentElement);
+    const bg = styles.getPropertyValue('--background').trim();
+    const ink = styles.getPropertyValue('--foreground').trim();
+    const muted = styles.getPropertyValue('--muted-foreground').trim();
+    const solvedColor = styles.getPropertyValue('--tile-solved').trim();
+    const rainColor = styles.getPropertyValue('--rain').trim();
+    const borderColor = styles.getPropertyValue('--border').trim();
+
     const W = 640;
     const H = 400;
     canvas.width = W;
     canvas.height = H;
 
-    ctx.fillStyle = '#F7F4EE';
+    ctx.fillStyle = bg;
     ctx.fillRect(0, 0, W, H);
 
-    ctx.strokeStyle = '#1A1917';
-    ctx.lineWidth = 2;
-    ctx.beginPath();
-    ctx.moveTo(28, 22);
-    ctx.lineTo(W - 28, 22);
-    ctx.stroke();
+    ctx.strokeStyle = borderColor;
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(20, 20, W - 40, H - 40);
 
-    ctx.fillStyle = '#1A1917';
-    ctx.font = '700 26px "Newsreader", Georgia, serif';
+    ctx.fillStyle = ink;
+    ctx.font = '700 24px "Quicksand", sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('THE INFINITE CROSSWORD', W / 2, 54);
+    ctx.fillText('Infinite Crossword', W / 2, 60);
 
     const dateStr = new Date().toLocaleDateString('en-US', {
-      month: 'long',
+      month: 'short',
       day: 'numeric',
       year: 'numeric',
     });
-    ctx.fillStyle = '#5E584F';
+    ctx.fillStyle = muted;
     ctx.font = '600 11px "Plus Jakarta Sans", sans-serif';
     ctx.fillText(
-      `${isDailyMode ? 'DAILY EDITION' : 'ENDLESS EDITION'}  ·  ${dateStr.toUpperCase()}  ·  RANK: ${rank.toUpperCase()}`,
+      `${isDailyMode ? 'DAILY SEED' : 'ENDLESS GARDEN'}  ·  ${dateStr.toUpperCase()}  ·  ${rank.toUpperCase()}`,
       W / 2,
-      74,
+      82,
     );
-
-    ctx.strokeStyle = '#D8D2C5';
-    ctx.lineWidth = 1;
-    ctx.beginPath();
-    ctx.moveTo(28, 86);
-    ctx.lineTo(W - 28, 86);
-    ctx.stroke();
 
     const cells = Array.from(board.cells.values());
     if (cells.length > 0) {
-      let minX = Infinity,
-        maxX = -Infinity,
-        minY = Infinity,
-        maxY = -Infinity;
+      let minX = Infinity;
+      let maxX = -Infinity;
+      let minY = Infinity;
+      let maxY = -Infinity;
       for (const c of cells) {
         if (c.x < minX) minX = c.x;
         if (c.x > maxX) maxX = c.x;
         if (c.y < minY) minY = c.y;
         if (c.y > maxY) maxY = c.y;
       }
-      const boxW = W - 80;
-      const boxH = 220;
+      const boxW = W - 100;
+      const boxH = 210;
       const spanX = Math.max(1, maxX - minX + 1);
       const spanY = Math.max(1, maxY - minY + 1);
       const scale = Math.min(boxW / spanX, boxH / spanY, 22);
@@ -96,32 +102,31 @@ export function ShareModal({
 
       for (const c of cells) {
         const solved = c.wordIds.every((wid) => board.words.get(wid)?.solved);
-        ctx.fillStyle = solved ? '#2F5D50' : '#D8D2C5';
-        ctx.fillRect(
-          ox + (c.x - minX) * scale,
-          oy + (c.y - minY) * scale,
-          Math.max(3, scale - 2),
-          Math.max(3, scale - 2),
+        ctx.fillStyle = solved ? solvedColor : rainColor;
+        ctx.globalAlpha = solved ? 1 : 0.35;
+        ctx.beginPath();
+        ctx.arc(
+          ox + (c.x - minX) * scale + scale / 2,
+          oy + (c.y - minY) * scale + scale / 2,
+          Math.max(3, scale * 0.32),
+          0,
+          Math.PI * 2,
         );
+        ctx.fill();
       }
+      ctx.globalAlpha = 1;
     }
 
-    ctx.strokeStyle = '#D8D2C5';
-    ctx.beginPath();
-    ctx.moveTo(28, 344);
-    ctx.lineTo(W - 28, 344);
-    ctx.stroke();
-
-    ctx.fillStyle = '#1A1917';
+    ctx.fillStyle = ink;
     ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
     ctx.fillText(
-      `SOLVED ${board.solvedCount}/${board.words.size}   ·   TIME ${formatDuration(activeSeconds)}   ·   PACE ${pace}   ·   STREAK ${dailyStreak}D`,
+      `${board.solvedCount}/${board.words.size} WORDS   ·   ${formatDuration(activeSeconds)}   ·   ${pace.toUpperCase()}   ·   ${dailyStreak}D STREAK`,
       W / 2,
-      370,
+      354,
     );
   }, [board, activeSeconds, dailyStreak, isDailyMode, pace, rank]);
 
-  const summaryText = `The Infinite Crossword (${isDailyMode ? 'Daily' : 'Endless'}) — ${board.solvedCount} words solved · ${formatDuration(activeSeconds)} (${pace}) · Rank: ${rank}`;
+  const summaryText = `Infinite Crossword (${isDailyMode ? 'Daily Seed' : 'Endless Garden'}) — ${board.solvedCount} words bloomed · ${formatDuration(activeSeconds)} · ${dailyStreak}d streak · Rank: ${rank}`;
 
   const handleCopy = async () => {
     try {
@@ -137,40 +142,47 @@ export function ShareModal({
     const canvas = canvasRef.current;
     if (!canvas) return;
     const link = document.createElement('a');
-    link.download = 'infinite-crossword-clipping.png';
+    link.download = 'infinite-crossword-postcard.png';
     link.href = canvas.toDataURL('image/png');
     link.click();
   };
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal-card" onClick={(e) => e.stopPropagation()}>
-        <div className="modal-header">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <Share2 size={16} color="var(--accent)" />
-            <h2 className="editorial-heading">Share Clipping</h2>
-          </div>
-          <button className="hud-btn" onClick={onClose} aria-label="Close">
-            <X size={15} />
-          </button>
-        </div>
+    <Dialog open onOpenChange={(open) => !open && onClose()}>
+      <DialogContent className="max-w-lg rounded-3xl border-border bg-card p-5 text-card-foreground sm:p-6">
+        <DialogHeader className="text-left">
+          <DialogTitle className="flex items-center gap-2 font-display text-xl font-bold">
+            <Share2 className="size-5 text-rain" />
+            <span>Share Garden Postcard</span>
+          </DialogTitle>
+          <DialogDescription className="text-xs text-muted-foreground">
+            Spoiler-free constellation snapshot of your current garden.
+          </DialogDescription>
+        </DialogHeader>
 
         <canvas
           ref={canvasRef}
-          style={{ width: '100%', borderRadius: 6, border: '1px solid var(--border)', marginBottom: 14 }}
+          className="w-full rounded-2xl border border-border bg-background"
         />
 
-        <div style={{ display: 'flex', gap: 10, justifyContent: 'flex-end' }}>
-          <button className="hud-btn" onClick={handleCopy}>
-            {copied ? <Check size={14} color="var(--solved)" /> : <Copy size={14} />}
-            {copied ? 'Copied' : 'Copy Summary'}
-          </button>
-          <button className="hud-btn hud-btn-ad" onClick={handleDownload}>
-            <Download size={14} />
-            Save Clipping PNG
-          </button>
+        <div className="flex items-center justify-end gap-2.5 pt-1">
+          <Button
+            variant="outline"
+            onClick={handleCopy}
+            className="rounded-full border-border bg-secondary/60 text-xs font-semibold"
+          >
+            {copied ? <Check className="size-4 text-jade" /> : <Copy className="size-4" />}
+            <span>{copied ? 'Copied' : 'Copy Summary'}</span>
+          </Button>
+          <Button
+            onClick={handleDownload}
+            className="rounded-full bg-primary text-xs font-semibold text-primary-foreground hover:bg-primary/90"
+          >
+            <Download className="size-4" />
+            <span>Save Postcard</span>
+          </Button>
         </div>
-      </div>
-    </div>
+      </DialogContent>
+    </Dialog>
   );
 }

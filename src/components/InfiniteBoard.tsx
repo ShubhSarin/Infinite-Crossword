@@ -1,6 +1,7 @@
-import { useRef, useState } from 'react';
-import type { BoardState, PlacedWord } from '../engine/types';
-import { cellKey, getWordCells } from '../engine/crosswordEngine';
+import { useLayoutEffect, useRef, useState } from 'react';
+import { cellKey, getWordCells } from '@/engine/crosswordEngine';
+import type { BoardState, PlacedWord } from '@/engine/types';
+import { cn } from '@/lib/utils';
 
 export const CELL_STEP = 52;
 
@@ -32,9 +33,29 @@ export function InfiniteBoard({
   errorWordId,
 }: InfiniteBoardProps) {
   const [dragging, setDragging] = useState(false);
+  const layerRef = useRef<HTMLDivElement | null>(null);
   const pointersRef = useRef<Map<number, { x: number; y: number }>>(new Map());
-  const dragStartRef = useRef<{ x: number; y: number; panX: number; panY: number; moved: boolean } | null>(null);
-  const pinchStartRef = useRef<{ dist: number; zoom: number; panX: number; panY: number; midX: number; midY: number } | null>(null);
+  const dragStartRef = useRef<{
+    x: number;
+    y: number;
+    panX: number;
+    panY: number;
+    moved: boolean;
+  } | null>(null);
+  const pinchStartRef = useRef<{
+    dist: number;
+    zoom: number;
+    panX: number;
+    panY: number;
+    midX: number;
+    midY: number;
+  } | null>(null);
+
+  useLayoutEffect(() => {
+    if (layerRef.current) {
+      layerRef.current.style.transform = `translate3d(${pan.x}px, ${pan.y}px, 0) scale(${zoom})`;
+    }
+  }, [pan.x, pan.y, zoom]);
 
   const activeWordKeys = new Set<string>();
   if (activeWord) {
@@ -144,7 +165,10 @@ export function InfiniteBoard({
 
   return (
     <div
-      className={`canvas-viewport ${dragging ? 'dragging' : ''}`}
+      className={cn(
+        'relative h-full w-full touch-none overflow-hidden bg-background garden-dots-bg',
+        dragging ? 'cursor-grabbing' : 'cursor-grab',
+      )}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
@@ -152,12 +176,7 @@ export function InfiniteBoard({
       onPointerLeave={handlePointerUp}
       onWheel={handleWheel}
     >
-      <div
-        className="board-layer"
-        style={{
-          transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})`,
-        }}
-      >
+      <div ref={layerRef} className="board-world-layer">
         {cells.map((cell) => {
           const key = cellKey(cell.x, cell.y);
           const isActive = activeCell?.x === cell.x && activeCell?.y === cell.y;
@@ -173,30 +192,40 @@ export function InfiniteBoard({
             cell.userInput.toUpperCase() !== cell.letter;
           const isWordErrorFlash = errorWordKeys.has(key);
 
-          const classes = ['cell-tile'];
-          if (inActiveWord) classes.push('in-active-word');
-          if (isActive) classes.push('active-cell');
-          if (allSolved) classes.push('solved-cell');
-          if (cell.revealed) classes.push('revealed-cell');
-          if (isWrong) classes.push('check-error');
-          if (isWordErrorFlash) classes.push('word-error-flash');
-          if (isNewlySpawned) classes.push('newly-spawned');
-
           return (
-            <div
+            <button
               key={key}
-              className={classes.join(' ')}
-              style={{
-                left: cell.x * CELL_STEP,
-                top: cell.y * CELL_STEP,
+              type="button"
+              ref={(el) => {
+                if (el) {
+                  el.style.left = `${cell.x * CELL_STEP}px`;
+                  el.style.top = `${cell.y * CELL_STEP}px`;
+                }
               }}
+              aria-label={`Square ${cell.x}, ${cell.y}${cell.userInput ? `, ${cell.userInput}` : ''}`}
               onClick={(e) => {
                 e.stopPropagation();
                 if (!dragging) onCellClick(cell.x, cell.y);
               }}
+              className={cn(
+                'absolute flex size-12 cursor-pointer items-center justify-center rounded-lg border font-display text-xl font-bold tracking-wide transition-colors duration-150',
+                'border-tile-border bg-tile text-tile-foreground shadow-sm hover:border-ring/70',
+                inActiveWord &&
+                  !allSolved &&
+                  'border-tile-word bg-tile-word text-tile-word-foreground',
+                allSolved &&
+                  'border-tile-solved bg-tile-solved text-tile-solved-foreground shadow-md',
+                isActive &&
+                  'z-10 border-2 border-primary bg-tile-cursor text-tile-cursor-foreground shadow-md',
+                cell.revealed && !isActive && !allSolved && 'text-rain',
+                (isWrong || isWordErrorFlash) &&
+                  'border-2 border-destructive bg-destructive text-destructive-foreground',
+                isWordErrorFlash && 'animate-tile-shake',
+                isNewlySpawned && 'animate-tile-sprout',
+              )}
             >
               {cell.userInput}
-            </div>
+            </button>
           );
         })}
       </div>

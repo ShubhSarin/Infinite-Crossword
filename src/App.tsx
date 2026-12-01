@@ -1,28 +1,31 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
-import generalWordsData from './data/words.json';
-import type { BoardState, Direction, PlacedWord, WordEntry } from './engine/types';
+import { toast } from 'sonner';
+import generalWordsData from '@/data/words.json';
+import type { BoardState, Direction, PlacedWord, WordEntry } from '@/engine/types';
 import {
   cellKey,
   cycleWordClue,
   deserializeBoardState,
   generateSeed,
-  getActiveStarWords,
   getWordCells,
   revealCell,
   serializeBoardState,
   setCellInput,
-} from './engine/crosswordEngine';
-import { CELL_STEP, InfiniteBoard } from './components/InfiniteBoard';
-import { HudBar } from './components/HudBar';
-import { ClueBar } from './components/ClueBar';
-import { Minimap } from './components/Minimap';
-import { StoreModal } from './components/StoreModal';
-import { ShareModal } from './components/ShareModal';
-import { LandingPage } from './components/LandingPage';
-import { ReviveModal } from './components/ReviveModal';
-import { useChillTimer } from './hooks/useChillTimer';
-import { initAds, showLightInterstitial, showRewardedAdForLetterHint } from './services/admob';
+} from '@/engine/crosswordEngine';
+import { CELL_STEP, InfiniteBoard } from '@/components/InfiniteBoard';
+import { HudBar } from '@/components/HudBar';
+import { ClueBar } from '@/components/ClueBar';
+import { Minimap } from '@/components/Minimap';
+import { MobileKeyboard } from '@/components/MobileKeyboard';
+import { OnboardingModal } from '@/components/OnboardingModal';
+import { StoreModal } from '@/components/StoreModal';
+import { ShareModal } from '@/components/ShareModal';
+import { LandingPage } from '@/components/LandingPage';
+import { ReviveModal } from '@/components/ReviveModal';
+import { Toaster } from '@/components/ui/sonner';
+import { useChillTimer } from '@/hooks/useChillTimer';
+import { initAds, showLightInterstitial, showRewardedAdForLetterHint } from '@/services/admob';
 import {
   hapticCellSelect,
   hapticHintRevealed,
@@ -30,7 +33,7 @@ import {
   hapticStarExpand,
   hapticWordError,
   hapticWordSolved,
-} from './services/haptics';
+} from '@/services/haptics';
 import {
   applyProductPurchase,
   createSeededRng,
@@ -44,12 +47,12 @@ import {
   type PlayerProfile,
   type ProductId,
   type WordPackId,
-} from './services/economy';
+} from '@/services/economy';
 import {
   playKeyClick,
   playStarExpandArpeggio,
   playWordSolveChime,
-} from './services/sound';
+} from '@/services/sound';
 
 const BOARD_STORAGE_KEY = 'infinite-crossword-board-v2';
 const LIVES_STORAGE_KEY = 'infinite-crossword-lives-v1';
@@ -108,7 +111,7 @@ export function App() {
   const [errorWordId, setErrorWordId] = useState<string | null>(null);
   const [showStore, setShowStore] = useState(false);
   const [showShare, setShowShare] = useState(false);
-  const hiddenInputRef = useRef<HTMLInputElement | null>(null);
+  const [showGuide, setShowGuide] = useState(false);
   const errorFlashTimerRef = useRef<number | null>(null);
 
   const { activeSeconds, isPaused, recordActivity, resetTimer } = useChillTimer();
@@ -153,44 +156,63 @@ export function App() {
     return exact ?? board.words.get(cell.wordIds[0]) ?? null;
   }, [board, activeCell, direction]);
 
+  const isCompactViewport =
+    typeof window !== 'undefined' ? window.innerWidth < 768 : false;
+
   const panToCoords = useCallback(
-    (gx: number, gy: number) => {
+    (gx: number, gy: number, targetZoom = zoom) => {
+      const compact = typeof window !== 'undefined' && window.innerWidth < 768;
       setPan({
-        x: -(gx * CELL_STEP + CELL_STEP / 2) * zoom,
-        y: -(gy * CELL_STEP + CELL_STEP / 2) * zoom - (isMobileUI ? 80 : 0),
+        x: -(gx * CELL_STEP + CELL_STEP / 2) * targetZoom,
+        y: -(gy * CELL_STEP + CELL_STEP / 2) * targetZoom - (compact || isMobileUI ? 145 : 65),
       });
     },
     [zoom, isMobileUI],
   );
 
   const panToWord = useCallback(
-    (word: PlacedWord | null) => {
+    (word: PlacedWord | null, targetZoom = zoom) => {
       if (!word) return;
       const cells = getWordCells(word);
       const mid = cells[Math.floor(cells.length / 2)];
-      panToCoords(mid.x, mid.y);
+      panToCoords(mid.x, mid.y, targetZoom);
     },
-    [panToCoords],
+    [panToCoords, zoom],
   );
+
+  useEffect(() => {
+    if (screen !== 'game') return;
+    const firstWord = activeWord ?? Array.from(board.words.values())[0] ?? null;
+    if (!firstWord) return;
+    const nextZoom = isCompactViewport ? 0.8 : 1;
+    setZoom(nextZoom);
+    panToWord(firstWord, nextZoom);
+    // Run once when entering the game screen
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [screen]);
 
   const handleSolveSideEffects = useCallback(
     (nextBoard: BoardState, newlySolvedIds: string[], expandedIds: string[]) => {
-      if (expandedIds.length > 0) {
-        hapticStarExpand();
-        playStarExpandArpeggio(profile.soundEnabled);
-        const spawned = nextBoard.words.get(expandedIds[0])?.spawnedAt ?? Date.now();
-        setRecentSpawnTimestamp(spawned);
-      } else if (newlySolvedIds.length > 0) {
-        hapticWordSolved();
-        playWordSolveChime(profile.soundEnabled);
-      }
-
       if (newlySolvedIds.length > 0) {
         const gemReward = newlySolvedIds.length * 5 + (expandedIds.length > 0 ? 15 : 0);
+
+        if (expandedIds.length > 0) {
+          hapticStarExpand();
+          playStarExpandArpeggio(profile.soundEnabled);
+          const spawned = nextBoard.words.get(expandedIds[0])?.spawnedAt ?? Date.now();
+          setRecentSpawnTimestamp(spawned);
+          toast.success(`Hidden frontier bloomed · +${gemReward} Gems`);
+        } else {
+          hapticWordSolved();
+          playWordSolveChime(profile.soundEnabled);
+          toast.success(`Word bloomed · +${gemReward} Gems`);
+        }
+
         setProfile((p) => {
           const withGems = { ...p, gems: p.gems + gemReward };
           return isDailyMode ? recordDailySolve(withGems) : withGems;
         });
+
         if (!profile.isPro && nextBoard.solvedCount > 0 && nextBoard.solvedCount % 15 === 0) {
           showLightInterstitial();
         }
@@ -203,7 +225,6 @@ export function App() {
     (x: number, y: number) => {
       recordActivity();
       hapticCellSelect();
-      hiddenInputRef.current?.focus({ preventScroll: true });
       const cell = board.cells.get(cellKey(x, y));
       if (!cell) return;
 
@@ -253,7 +274,8 @@ export function App() {
       const target = unsolved[nextIdx];
       setDirection(target.direction);
       const cells = getWordCells(target);
-      const firstEmpty = cells.find((c) => !board.cells.get(cellKey(c.x, c.y))?.userInput) ?? cells[0];
+      const firstEmpty =
+        cells.find((c) => !board.cells.get(cellKey(c.x, c.y))?.userInput) ?? cells[0];
       setActiveCell({ x: firstEmpty.x, y: firstEmpty.y });
       panToWord(target);
     },
@@ -270,12 +292,17 @@ export function App() {
     }
   }, [activeCell, board, recordActivity]);
 
-  const triggerWordErrorFlash = useCallback((wordId: string) => {
+  const triggerWordErrorFlash = useCallback((wordId: string, nextLives: number) => {
     if (errorFlashTimerRef.current !== null) {
       window.clearTimeout(errorFlashTimerRef.current);
     }
     setErrorWordId(wordId);
     hapticWordError();
+    toast.error(
+      nextLives > 0
+        ? `Not quite right · ${nextLives} ${nextLives === 1 ? 'heart' : 'hearts'} left`
+        : 'Out of lives — restore 3 hearts to keep growing',
+    );
     errorFlashTimerRef.current = window.setTimeout(() => {
       setErrorWordId(null);
       errorFlashTimerRef.current = null;
@@ -300,8 +327,9 @@ export function App() {
             return Boolean(cell && cell.userInput.length > 0);
           });
           if (allFilled) {
-            triggerWordErrorFlash(updatedWord.id);
-            setLives((l) => Math.max(0, l - 1));
+            const nextLives = Math.max(0, lives - 1);
+            setLives(nextLives);
+            triggerWordErrorFlash(updatedWord.id, nextLives);
           }
         }
         advanceInWord(activeWord, activeCell.x, activeCell.y, res.state);
@@ -313,6 +341,7 @@ export function App() {
       advanceInWord,
       board,
       handleSolveSideEffects,
+      lives,
       pool,
       profile.soundEnabled,
       recordActivity,
@@ -346,7 +375,7 @@ export function App() {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (screen !== 'game' || showStore || showShare || lives <= 0) return;
+      if (screen !== 'game' || showStore || showShare || showGuide || lives <= 0) return;
       if (e.metaKey || e.ctrlKey) return;
 
       if (e.altKey && e.key.toLowerCase() === 'c') {
@@ -397,7 +426,6 @@ export function App() {
       }
 
       if (/^[a-zA-Z]$/.test(e.key)) {
-        if (e.target === hiddenInputRef.current) return;
         e.preventDefault();
         handleLetterInput(e.key);
       }
@@ -416,6 +444,7 @@ export function App() {
     lives,
     recordActivity,
     screen,
+    showGuide,
     showShare,
     showStore,
   ]);
@@ -447,7 +476,10 @@ export function App() {
 
   const switchBoard = (nextPack: WordPackId, nextDaily: boolean, forceFresh = false) => {
     const nextBoard = forceFresh
-      ? generateSeed(PACKS[nextPack], nextDaily ? createSeededRng(getDailySeedNumber()) : Math.random)
+      ? generateSeed(
+          PACKS[nextPack],
+          nextDaily ? createSeededRng(getDailySeedNumber()) : Math.random,
+        )
       : loadInitialBoard(nextPack, nextDaily);
     setBoard(nextBoard);
     setLives(forceFresh ? MAX_LIVES : loadLives(nextPack, nextDaily));
@@ -469,6 +501,7 @@ export function App() {
       if (rewarded) {
         hapticWordSolved();
         setLives(MAX_LIVES);
+        toast.success('3 hearts restored');
       }
     } finally {
       setAdLoading(false);
@@ -480,11 +513,13 @@ export function App() {
     hapticWordSolved();
     setProfile((p) => ({ ...p, gems: p.gems - REVIVE_GEM_COST }));
     setLives(MAX_LIVES);
+    toast.success(`3 hearts restored · -${REVIVE_GEM_COST} Gems`);
   };
 
   const handleResetWorld = () => {
     hapticCellSelect();
     switchBoard(profile.activePack, isDailyMode, true);
+    toast.info('Planted a fresh word garden');
   };
 
   const handleToggleDaily = () => {
@@ -492,6 +527,7 @@ export function App() {
     const nextDaily = !isDailyMode;
     setIsDailyMode(nextDaily);
     switchBoard(profile.activePack, nextDaily, false);
+    toast.info(nextDaily ? 'Switched to Daily Seed' : 'Switched to Endless Garden');
   };
 
   const handleSelectTheme = (theme: BoardThemeId) => {
@@ -502,6 +538,7 @@ export function App() {
   const handlePurchase = (productId: ProductId) => {
     hapticWordSolved();
     setProfile((p) => applyProductPurchase(p, productId));
+    toast.success('Garden pack unlocked');
   };
 
   const handleWatchAdForHint = async () => {
@@ -512,17 +549,17 @@ export function App() {
       if (rewarded) {
         hapticHintRevealed();
         setProfile((p) => ({ ...p, hintTokens: p.hintTokens + 1 }));
+        toast.success('+1 Hint token earned');
       }
     } finally {
       setAdLoading(false);
     }
   };
 
-  const activeStars = getActiveStarWords(board).length;
-
   if (screen === 'landing') {
     return (
       <>
+        <Toaster />
         <LandingPage
           profile={profile}
           solvedCount={board.solvedCount}
@@ -546,6 +583,10 @@ export function App() {
             hapticCellSelect();
             setShowStore(true);
           }}
+          onOpenGuide={() => {
+            hapticCellSelect();
+            setShowGuide(true);
+          }}
         />
 
         {showStore && (
@@ -558,19 +599,23 @@ export function App() {
             onWatchAdForHint={handleWatchAdForHint}
           />
         )}
+
+        {showGuide && <OnboardingModal onStart={() => setShowGuide(false)} />}
       </>
     );
   }
 
   return (
-    <div className={isMobileUI ? 'mobile-layout' : ''}>
+    <div className="relative h-full w-full overflow-hidden bg-background text-foreground">
+      <Toaster />
+
       <HudBar
         activeSeconds={activeSeconds}
         isPaused={isPaused}
         solvedCount={board.solvedCount}
         totalWords={board.words.size}
-        activeStars={activeStars}
         lives={lives}
+        gems={profile.gems}
         hintTokens={profile.hintTokens}
         isPro={profile.isPro}
         isDailyMode={isDailyMode}
@@ -622,52 +667,31 @@ export function App() {
 
       <Minimap board={board} activeCell={activeCell} onJumpTo={panToCoords} />
 
-      <input
-        ref={hiddenInputRef}
-        type="password"
-        name="crossword-letter-nofill"
-        inputMode="text"
-        autoCapitalize="characters"
-        autoComplete="new-password"
-        autoCorrect="off"
-        spellCheck={false}
-        enterKeyHint="next"
-        data-lpignore="true"
-        data-form-type="other"
-        aria-label="Crossword letter input"
-        style={{
-          position: 'fixed',
-          top: -100,
-          left: -100,
-          width: 1,
-          height: 1,
-          opacity: 0,
-          fontSize: 16,
-        }}
-        onChange={(e) => {
-          const val = e.target.value;
-          const match = val.match(/[a-zA-Z]/g);
-          if (match && match.length > 0) {
-            handleLetterInput(match[match.length - 1]);
-          }
-          e.target.value = '';
-        }}
-      />
+      {/* Bottom Clue Dock & Mobile Keyboard */}
+      <div className="pointer-events-none fixed inset-x-0 bottom-0 z-20 flex flex-col items-center gap-2 px-3 pb-3">
+        <div className="pointer-events-auto flex w-full flex-col items-center gap-2">
+          <ClueBar
+            word={activeWord}
+            onCycleClue={() => {
+              if (!activeWord) return;
+              recordActivity();
+              hapticCellSelect();
+              setBoard((b) => cycleWordClue(b, activeWord.id));
+            }}
+            onNextUnsolved={() => {
+              recordActivity();
+              jumpToUnsolvedWord(false);
+            }}
+          />
 
-      <div className="bottom-stack">
-        <ClueBar
-          word={activeWord}
-          onCycleClue={() => {
-            if (!activeWord) return;
-            recordActivity();
-            hapticCellSelect();
-            setBoard((b) => cycleWordClue(b, activeWord.id));
-          }}
-          onNextUnsolved={() => {
-            recordActivity();
-            jumpToUnsolvedWord(false);
-          }}
-        />
+          <div className={isMobileUI ? 'flex w-full justify-center' : 'flex w-full justify-center md:hidden'}>
+            <MobileKeyboard
+              onLetter={handleLetterInput}
+              onBackspace={handleBackspace}
+              onToggleDirection={handleToggleDirection}
+            />
+          </div>
+        </div>
       </div>
 
       {lives <= 0 && (

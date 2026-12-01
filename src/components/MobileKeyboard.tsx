@@ -1,10 +1,9 @@
-import { ArrowLeftRight, Delete, SkipForward } from 'lucide-react';
+import { ArrowLeftRight, Delete } from 'lucide-react';
 
 interface MobileKeyboardProps {
   onLetter: (char: string) => void;
   onBackspace: () => void;
   onToggleDirection: () => void;
-  onNextWord: () => void;
 }
 
 const ROWS = [
@@ -17,54 +16,51 @@ export function MobileKeyboard({
   onLetter,
   onBackspace,
   onToggleDirection,
-  onNextWord,
 }: MobileKeyboardProps) {
   return (
-    <div className="mobile-keyboard" role="group" aria-label="Crossword keyboard">
-      {ROWS.map((row, rowIdx) => (
-        <div key={rowIdx} className="kb-row">
-          {rowIdx === 2 && (
-            <button
-              type="button"
-              className="kb-key kb-action"
-              onClick={onToggleDirection}
-              aria-label="Toggle direction"
-            >
-              <ArrowLeftRight size={16} />
-            </button>
-          )}
-          {row.map((letter) => (
-            <button
-              key={letter}
-              type="button"
-              className="kb-key"
-              onClick={() => onLetter(letter)}
-            >
-              {letter}
-            </button>
-          ))}
-          {rowIdx === 2 && (
-            <>
+    <div
+      className="w-full max-w-xl rounded-2xl border border-border bg-card/95 p-2 shadow-lg backdrop-blur-md"
+      role="group"
+      aria-label="Crossword keyboard"
+    >
+      <div className="flex flex-col gap-1.5">
+        {ROWS.map((row, rowIdx) => (
+          <div key={rowIdx} className="flex justify-center gap-1">
+            {rowIdx === 2 && (
               <button
                 type="button"
-                className="kb-key kb-action"
+                onClick={onToggleDirection}
+                aria-label="Flip Across or Down"
+                className="flex h-10 min-w-10 items-center justify-center rounded-lg border border-border bg-secondary text-muted-foreground transition-transform active:scale-95 active:bg-accent"
+              >
+                <ArrowLeftRight className="size-4" />
+              </button>
+            )}
+
+            {row.map((letter) => (
+              <button
+                key={letter}
+                type="button"
+                onClick={() => onLetter(letter)}
+                className="flex h-10 max-w-10 flex-1 items-center justify-center rounded-lg border border-border bg-key font-display text-sm font-semibold text-key-foreground transition-transform active:scale-95 active:bg-tile-word active:text-tile-word-foreground"
+              >
+                {letter}
+              </button>
+            ))}
+
+            {rowIdx === 2 && (
+              <button
+                type="button"
                 onClick={onBackspace}
                 aria-label="Backspace"
+                className="flex h-10 min-w-10 items-center justify-center rounded-lg border border-border bg-secondary text-muted-foreground transition-transform active:scale-95 active:bg-accent"
               >
-                <Delete size={17} />
+                <Delete className="size-4" />
               </button>
-              <button
-                type="button"
-                className="kb-key kb-action"
-                onClick={onNextWord}
-                aria-label="Next word"
-              >
-                <SkipForward size={16} />
-              </button>
-            </>
-          )}
-        </div>
-      ))}
+            )}
+          </div>
+        ))}
+      </div>
     </div>
   );
 }

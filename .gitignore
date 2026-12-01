@@ -12,3 +12,7 @@ android/capacitor-cordova-android-plugins/
 android/app/src/main/assets/public/
 *.iml
 .idea/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/reference/
+

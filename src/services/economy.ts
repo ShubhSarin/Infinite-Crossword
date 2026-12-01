@@ -1,16 +1,34 @@
 export type WordPackId = 'general' | 'tech';
-export type BoardThemeId = 'broadsheet' | 'study' | 'sepia' | 'forest';
+export type BoardThemeId = 'twilight' | 'meadow' | 'fox' | 'moonwake';
 export type ProductId = 'chill_pass_lifetime' | 'pack_tech' | 'hints_15' | 'hints_50' | 'gems_100';
 
 export const REVIVE_GEM_COST = 25;
 export const MAX_LIVES = 3;
 
+const LEGACY_THEME_MAP: Record<string, BoardThemeId> = {
+  broadsheet: 'twilight',
+  study: 'twilight',
+  sepia: 'fox',
+  forest: 'moonwake',
+  twilight: 'twilight',
+  meadow: 'meadow',
+  fox: 'fox',
+  moonwake: 'moonwake',
+};
+
+export function normalizeThemeId(raw: unknown): BoardThemeId {
+  if (typeof raw === 'string' && raw in LEGACY_THEME_MAP) {
+    return LEGACY_THEME_MAP[raw];
+  }
+  return 'twilight';
+}
+
 export function getEditorialRank(totalSolved: number): string {
-  if (totalSolved >= 250) return 'Erudite';
-  if (totalSolved >= 120) return 'Lexicographer';
-  if (totalSolved >= 50) return 'Polymath';
-  if (totalSolved >= 15) return 'Correspondent';
-  return 'Reader';
+  if (totalSolved >= 250) return 'Luminary';
+  if (totalSolved >= 120) return 'Keeper';
+  if (totalSolved >= 50) return 'Botanist';
+  if (totalSolved >= 15) return 'Wayfarer';
+  return 'Seedling';
 }
 
 export interface PlayerProfile {
@@ -69,7 +87,7 @@ export function loadPlayerProfile(): PlayerProfile {
     isPro: false,
     unlockedPacks: ['general'],
     activePack: 'general',
-    activeTheme: 'broadsheet',
+    activeTheme: 'twilight',
     soundEnabled: true,
     dailyStreak: 0,
     bestStreak: 0,
@@ -80,6 +98,7 @@ export function loadPlayerProfile(): PlayerProfile {
     const raw = localStorage.getItem(PROFILE_STORAGE_KEY);
     if (!raw) return defaults;
     const parsed = { ...defaults, ...JSON.parse(raw) } as PlayerProfile;
+    parsed.activeTheme = normalizeThemeId(parsed.activeTheme);
     if (parsed.lastFreeHintDate !== today) {
       parsed.hintTokens = parsed.hintTokens + 1;
       parsed.lastFreeHintDate = today;
