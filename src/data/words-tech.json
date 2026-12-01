@@ -1,0 +1,3918 @@
+[
+  {
+    "word": "MUTEX",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Lock ensuring only one thread enters a critical section",
+      "Bouncer for shared memory",
+      "Mutual exclusion primitive in concurrency"
+    ]
+  },
+  {
+    "word": "KERNEL",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Core of an operating system managing hardware",
+      "Privileged ring-zero brain of the OS",
+      "Popcorn seed or OS heart"
+    ]
+  },
+  {
+    "word": "THREAD",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Smallest sequence of programmed instructions managed by a scheduler",
+      "Lightweight execution path inside a process",
+      "What a needle pulls or a CPU schedules"
+    ]
+  },
+  {
+    "word": "SOCKET",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Endpoint for sending and receiving data across a network",
+      "Where a plug or TCP connection fits",
+      "BSD networking abstraction for IPC"
+    ]
+  },
+  {
+    "word": "BUFFER",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Temporary memory area holding data during transfer",
+      "Shock absorber for streaming bytes",
+      "Overflowing this is a classic security bug"
+    ]
+  },
+  {
+    "word": "DAEMON",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Background process running without user interaction",
+      "Invisible Unix helper ending in 'd'",
+      "Long-running service listening for requests"
+    ]
+  },
+  {
+    "word": "PAGING",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Memory management scheme dividing RAM into fixed-size blocks",
+      "How virtual memory maps to physical frames",
+      "Swapping chunks between disk and RAM"
+    ]
+  },
+  {
+    "word": "INODE",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Unix data structure storing file metadata without its name",
+      "Filesystem record holding permissions and block pointers",
+      "What `ls -i` prints the number of"
+    ]
+  },
+  {
+    "word": "SYSCALL",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Interface between user space and kernel space",
+      "How a program asks the OS to read a file",
+      "Trap into ring zero"
+    ]
+  },
+  {
+    "word": "SIGNAL",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Asynchronous notification sent to a process",
+      "What `kill -9` actually sends",
+      "SIGINT or SIGTERM in Unix"
+    ]
+  },
+  {
+    "word": "PIPE",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Unidirectional IPC channel connecting stdout to stdin",
+      "Vertical bar operator in a shell",
+      "Plumbing for Unix command streams"
+    ]
+  },
+  {
+    "word": "FORK",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "System call that duplicates the calling process",
+      "What a parent calls to spawn a child process",
+      "Dining utensil or GitHub repo copy"
+    ]
+  },
+  {
+    "word": "EXEC",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "System call replacing the current process image with a new one",
+      "Often paired with fork to launch programs",
+      "Short for executive or run-in-place"
+    ]
+  },
+  {
+    "word": "WAIT",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "System call to reap a terminated child process",
+      "Prevents zombie processes in Unix",
+      "Pause until a condition is met"
+    ]
+  },
+  {
+    "word": "LOCK",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Synchronization primitive guarding shared state",
+      "Prevents race conditions between threads",
+      "Key's partner or concurrency guard"
+    ]
+  },
+  {
+    "word": "ATOMIC",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Operation that completes indivisibly without interruption",
+      "All-or-nothing CPU instruction",
+      "Subatomic scale or lock-free guarantee"
+    ]
+  },
+  {
+    "word": "FUTEX",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Fast user-space mutex in Linux",
+      "Lock that only enters the kernel on contention",
+      "Hybrid synchronization primitive"
+    ]
+  },
+  {
+    "word": "EPOLL",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Linux I/O event notification mechanism for many file descriptors",
+      "Scalable replacement for select and poll",
+      "Powers high-concurrency event loops on Linux"
+    ]
+  },
+  {
+    "word": "KQUEUE",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "BSD and macOS scalable event notification interface",
+      "Apple's counterpart to Linux epoll",
+      "Kernel event queue for async I/O"
+    ]
+  },
+  {
+    "word": "MMAP",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Maps a file or device directly into virtual memory",
+      "Zero-copy way to treat disk files like arrays",
+      "Memory-mapping system call"
+    ]
+  },
+  {
+    "word": "HEAP",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Region of memory used for dynamic allocation",
+      "Where malloc carves out bytes",
+      "Tree-based priority queue or messy pile"
+    ]
+  },
+  {
+    "word": "STACK",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "LIFO memory region storing function call frames",
+      "Overflowing this means infinite recursion",
+      "Pancake pile or call frame store"
+    ]
+  },
+  {
+    "word": "FRAME",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Single activation record on the call stack",
+      "Unit of data at the link layer",
+      "Picture border or video snapshot"
+    ]
+  },
+  {
+    "word": "CACHE",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Small, fast memory storing frequently accessed data",
+      "L1, L2, and L3 sit next to CPU cores",
+      "Hidden stash or speed-boosting layer"
+    ]
+  },
+  {
+    "word": "FLUSH",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Force buffered data out to disk or memory",
+      "Empty a write buffer immediately",
+      "Poker hand or toilet action"
+    ]
+  },
+  {
+    "word": "DIRTY",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Modified in cache but not yet written back to storage",
+      "Flag on a page that needs syncing to disk",
+      "Needs a wash or a writeback"
+    ]
+  },
+  {
+    "word": "STALE",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Outdated cached data that no longer matches the source",
+      "Old bread or invalidated cache entry",
+      "Read that missed a recent write"
+    ]
+  },
+  {
+    "word": "COHERENT",
+    "length": 8,
+    "domain": "systems",
+    "clues": [
+      "Property where all CPU caches agree on memory values",
+      "MESI protocol keeps multiprocessor caches this",
+      "Logical and consistent"
+    ]
+  },
+  {
+    "word": "PIPELINE",
+    "length": 8,
+    "domain": "systems",
+    "clues": [
+      "CPU technique overlapping fetch, decode, and execute",
+      "Assembly line for instructions",
+      "CI/CD workflow or oil conduit"
+    ]
+  },
+  {
+    "word": "BRANCH",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Instruction that can alter the program counter",
+      "Predictors guess which way this jumps",
+      "Tree limb or Git timeline"
+    ]
+  },
+  {
+    "word": "HAZARD",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Condition preventing the next instruction from executing in a pipeline",
+      "Data, structural, or control stall in a CPU",
+      "Golf obstacle or pipeline stall"
+    ]
+  },
+  {
+    "word": "STALL",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Bubble inserted into a CPU pipeline while waiting",
+      "Temporary pause in instruction throughput",
+      "Engine quit or market booth"
+    ]
+  },
+  {
+    "word": "CLOCK",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Oscillating signal synchronizing digital circuits",
+      "Measured in gigahertz on a CPU",
+      "Wall timepiece or tick source"
+    ]
+  },
+  {
+    "word": "CYCLE",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Single tick of a processor's clock",
+      "Circular dependency in a graph",
+      "Bike ride or CPU heartbeat"
+    ]
+  },
+  {
+    "word": "REGISTER",
+    "length": 8,
+    "domain": "systems",
+    "clues": [
+      "Fastest storage location directly inside the CPU",
+      "RAX, RBX, and RSP in x86-64",
+      "Sign up or cash drawer"
+    ]
+  },
+  {
+    "word": "OPCODE",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Portion of a machine instruction specifying the operation",
+      "Binary verb for the CPU",
+      "What ADD or JMP compiles to"
+    ]
+  },
+  {
+    "word": "ENDIAN",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Byte ordering convention, big or little",
+      "Gulliver's Travels term for byte layout",
+      "Determines whether MSB comes first or last"
+    ]
+  },
+  {
+    "word": "ALIGN",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Arrange data at memory addresses divisible by its size",
+      "Prevents unaligned access penalties",
+      "Line up neatly"
+    ]
+  },
+  {
+    "word": "PADDING",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Extra unused bytes inserted to satisfy struct alignment",
+      "Hidden space between struct fields",
+      "Protective cushioning"
+    ]
+  },
+  {
+    "word": "POINTER",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Variable holding the memory address of another value",
+      "Dereferencing a null one crashes the program",
+      "Hint or hunting dog"
+    ]
+  },
+  {
+    "word": "OFFSET",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Distance in bytes from the start of a structure or buffer",
+      "Index added to a base address",
+      "Counterbalance or displacement"
+    ]
+  },
+  {
+    "word": "SEGMENT",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Contiguous section of a program's memory space",
+      "Faulting on this gives SIGSEGV",
+      "Orange slice or TCP payload chunk"
+    ]
+  },
+  {
+    "word": "SECTOR",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Smallest physical storage unit on a spinning hard drive",
+      "Traditionally 512 bytes on disk",
+      "Slice of a pie chart or disk platter"
+    ]
+  },
+  {
+    "word": "BLOCK",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Fixed-size unit of data read or written by a filesystem",
+      "Suspend a thread until an event occurs",
+      "City square or storage chunk"
+    ]
+  },
+  {
+    "word": "JOURNAL",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Write-ahead log used by filesystems for crash recovery",
+      "Diary that keeps ext4 consistent",
+      "Daily log or academic publication"
+    ]
+  },
+  {
+    "word": "MOUNT",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Attach a filesystem to a directory in the tree",
+      "Make a USB drive accessible at a path",
+      "Climb onto or attach a volume"
+    ]
+  },
+  {
+    "word": "DRIVER",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Kernel module translating OS calls for specific hardware",
+      "Software bridge to a GPU or NIC",
+      "Chauffeur or golf club"
+    ]
+  },
+  {
+    "word": "FIRMWARE",
+    "length": 8,
+    "domain": "systems",
+    "clues": [
+      "Low-level software stored in non-volatile memory on hardware",
+      "Lives between hardware and the OS",
+      "What BIOS and UEFI are"
+    ]
+  },
+  {
+    "word": "BOOT",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Sequence that starts up an operating system",
+      "Pulling a computer up by its own straps",
+      "Winter footwear or car trunk"
+    ]
+  },
+  {
+    "word": "BIOS",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Legacy firmware initializing hardware before the OS loads",
+      "Predecessor to UEFI",
+      "Basic Input/Output System"
+    ]
+  },
+  {
+    "word": "UEFI",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Modern extensible firmware interface replacing BIOS",
+      "Supports GPT disks and Secure Boot",
+      "Unified Extensible Firmware Interface"
+    ]
+  },
+  {
+    "word": "HYPERVISOR",
+    "length": 10,
+    "domain": "systems",
+    "clues": [
+      "Software that creates and runs virtual machines",
+      "KVM, Xen, or ESXi",
+      "OS for operating systems"
+    ]
+  },
+  {
+    "word": "CONTAINER",
+    "length": 9,
+    "domain": "systems",
+    "clues": [
+      "Isolated user-space environment sharing the host kernel",
+      "Docker packages apps inside this",
+      "Shipping box or namespace sandbox"
+    ]
+  },
+  {
+    "word": "CGROUP",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Linux kernel feature limiting CPU and memory per process group",
+      "Resource quota mechanism behind Docker",
+      "Control group in Linux"
+    ]
+  },
+  {
+    "word": "NAMESPACE",
+    "length": 9,
+    "domain": "systems",
+    "clues": [
+      "Kernel isolation for PIDs, mounts, or network stacks",
+      "Gives a container its own view of the system",
+      "Scope preventing identifier collisions"
+    ]
+  },
+  {
+    "word": "SHARD",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Horizontal partition of data across multiple machines",
+      "Split a giant database into pieces",
+      "Broken piece of pottery"
+    ]
+  },
+  {
+    "word": "REPLICA",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Copy of a dataset maintained on another node for fault tolerance",
+      "Read-only follower in a database cluster",
+      "Museum copy or backup node"
+    ]
+  },
+  {
+    "word": "QUORUM",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Minimum number of nodes required to agree on a decision",
+      "Majority vote in Raft or Paxos",
+      "Enough members to hold a meeting"
+    ]
+  },
+  {
+    "word": "LEADER",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Single node elected to coordinate writes in a consensus group",
+      "Raft node that appends to the log",
+      "Front-runner or team captain"
+    ]
+  },
+  {
+    "word": "RAFT",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Understandable consensus algorithm using leader election",
+      "Popular alternative to Paxos",
+      "Inflatable boat or distributed protocol"
+    ]
+  },
+  {
+    "word": "PAXOS",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Classic fault-tolerant consensus protocol by Leslie Lamport",
+      "Greek island or notorious distributed algorithm",
+      "Consensus family with proposers and acceptors"
+    ]
+  },
+  {
+    "word": "GOSSIP",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Peer-to-peer protocol spreading state like rumors",
+      "How Cassandra nodes discover cluster membership",
+      "Juicy chat or epidemic broadcast"
+    ]
+  },
+  {
+    "word": "HEARTBEAT",
+    "length": 9,
+    "domain": "systems",
+    "clues": [
+      "Periodic signal sent to prove a node is still alive",
+      "Missing several of these triggers failover",
+      "Pulse of a distributed cluster"
+    ]
+  },
+  {
+    "word": "LEASE",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Time-bounded lock granted to a distributed client",
+      "Expires automatically if the holder crashes",
+      "Apartment rental agreement"
+    ]
+  },
+  {
+    "word": "EPOCH",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Reference point in time, like Jan 1, 1970 for Unix",
+      "Monotonic counter marking a leadership term",
+      "Geological era or timestamp zero"
+    ]
+  },
+  {
+    "word": "VECTOR",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Logical clock tracking causality across distributed nodes",
+      "Resizable contiguous array in C++",
+      "Quantity with magnitude and direction"
+    ]
+  },
+  {
+    "word": "PACKET",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Formatted unit of data carried by a network",
+      "What routers forward across the internet",
+      "Small envelope of ketchup or bytes"
+    ]
+  },
+  {
+    "word": "ROUTER",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Device forwarding IP packets between networks",
+      "Home Wi-Fi box or BGP powerhouse",
+      "Woodworking tool or packet director"
+    ]
+  },
+  {
+    "word": "SWITCH",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Layer-2 device forwarding Ethernet frames by MAC address",
+      "Control-flow statement with cases",
+      "Light toggle or Nintendo console"
+    ]
+  },
+  {
+    "word": "BRIDGE",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Connects two network segments at the data link layer",
+      "Card game or span over water",
+      "Design pattern decoupling abstraction from implementation"
+    ]
+  },
+  {
+    "word": "GATEWAY",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Network node serving as an entry point to another network",
+      "Default exit for non-local IP traffic",
+      "Archway or API front door"
+    ]
+  },
+  {
+    "word": "PROXY",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Intermediary server forwarding requests on behalf of clients",
+      "Nginx often acts as a reverse one",
+      "Stand-in voter or middleman"
+    ]
+  },
+  {
+    "word": "SUBNET",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Logical subdivision of an IP network",
+      "Defined by a CIDR mask like /24",
+      "Slice of an address space"
+    ]
+  },
+  {
+    "word": "CIDR",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Classless routing notation using slash prefixes",
+      "Replaced Class A, B, and C networks",
+      "Format like 10.0.0.0/8"
+    ]
+  },
+  {
+    "word": "ICMP",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Network protocol used by ping and traceroute",
+      "Reports unreachable hosts and TTL expiry",
+      "Internet Control Message Protocol"
+    ]
+  },
+  {
+    "word": "DHCP",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Protocol that dynamically assigns IP addresses to hosts",
+      "Why your laptop gets an IP on Wi-Fi automatically",
+      "Dynamic Host Configuration Protocol"
+    ]
+  },
+  {
+    "word": "PORT",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "16-bit number identifying a specific network service",
+      "80 for HTTP, 443 for HTTPS",
+      "Harbor for ships or TCP endpoints"
+    ]
+  },
+  {
+    "word": "PING",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Utility testing host reachability and round-trip latency",
+      "Sonar sound or Slack nudge",
+      "Sends ICMP echo requests"
+    ]
+  },
+  {
+    "word": "TRACE",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Follow a request's path across distributed services",
+      "Debug output showing execution steps",
+      "Faint mark or span collection"
+    ]
+  },
+  {
+    "word": "SPAN",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Single timed operation inside a distributed trace",
+      "Bridge length or OpenTelemetry unit",
+      "HTML inline container"
+    ]
+  },
+  {
+    "word": "METRIC",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Numeric measurement tracked over time for observability",
+      "Counter, gauge, or histogram in Prometheus",
+      "System of meters and grams"
+    ]
+  },
+  {
+    "word": "ALERT",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Automated notification when a system breaches a threshold",
+      "What wakes up the on-call engineer",
+      "Wide awake or PagerDuty trigger"
+    ]
+  },
+  {
+    "word": "ONCALL",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Rotation where an engineer responds to production incidents",
+      "Pager duty shift",
+      "Ready to jump in at 3 AM"
+    ]
+  },
+  {
+    "word": "OUTAGE",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Period when a service is unavailable to users",
+      "Downtime event requiring a postmortem",
+      "Power failure or five-nines killer"
+    ]
+  },
+  {
+    "word": "LATENCY",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Time delay between a request and its response",
+      "Measured at p50, p95, and p99",
+      "Lag from cause to effect"
+    ]
+  },
+  {
+    "word": "JITTER",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Variation in packet arrival times",
+      "Random delay added to backoff retries",
+      "Nervous shake or timing variance"
+    ]
+  },
+  {
+    "word": "BACKOFF",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Strategy of waiting progressively longer between retries",
+      "Often exponential with jitter",
+      "Step away from a busy server"
+    ]
+  },
+  {
+    "word": "THROTTLE",
+    "length": 8,
+    "domain": "systems",
+    "clues": [
+      "Intentionally slow down request rate to protect a service",
+      "Rate limiting in action",
+      "Airplane power lever"
+    ]
+  },
+  {
+    "word": "QUEUE",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "FIFO data structure buffering work for consumers",
+      "British line or RabbitMQ primitive",
+      "Where async jobs wait their turn"
+    ]
+  },
+  {
+    "word": "BROKER",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Middleware routing messages between producers and consumers",
+      "Kafka or RabbitMQ plays this role",
+      "Stock trader or message hub"
+    ]
+  },
+  {
+    "word": "TOPIC",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Named channel where pub/sub messages are published",
+      "Kafka stream category",
+      "Subject of conversation"
+    ]
+  },
+  {
+    "word": "STREAM",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Continuous sequence of data elements available over time",
+      "Unbounded flow of events",
+      "Small river or live broadcast"
+    ]
+  },
+  {
+    "word": "BATCH",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Group of records processed together in one job",
+      "Opposite of real-time streaming",
+      "Tray of freshly baked cookies"
+    ]
+  },
+  {
+    "word": "WORKER",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Background process pulling tasks from a queue",
+      "Bee or async job executor",
+      "Thread in a pool doing the heavy lifting"
+    ]
+  },
+  {
+    "word": "POOL",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Pre-allocated collection of reusable threads or connections",
+      "Avoids creation overhead per request",
+      "Swimming spot or billiards game"
+    ]
+  },
+  {
+    "word": "LEAK",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Memory allocated but never freed",
+      "Slowly drives a process toward OOM",
+      "Dripping faucet or secret disclosure"
+    ]
+  },
+  {
+    "word": "ARENA",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Memory allocator freeing an entire region at once",
+      "Bump allocator used in parsers and games",
+      "Gladiator stadium or slab region"
+    ]
+  },
+  {
+    "word": "SLAB",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Kernel allocator caching fixed-size object chunks",
+      "Reduces fragmentation for common structs",
+      "Thick flat piece of stone"
+    ]
+  },
+  {
+    "word": "GARBAGE",
+    "length": 7,
+    "domain": "systems",
+    "clues": [
+      "Unreachable heap memory awaiting collection",
+      "Trash or unreferenced objects",
+      "What a mark-and-sweep collector reclaims"
+    ]
+  },
+  {
+    "word": "SWEEP",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Reclaim unmarked memory blocks",
+      "Clean the floor with a broom"
+    ]
+  },
+  {
+    "word": "ROOT",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Superuser account with UID 0 in Unix",
+      "Top node of a tree or filesystem",
+      "Plant anchor or GC starting point"
+    ]
+  },
+  {
+    "word": "SUDO",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Command to execute a task with elevated privileges",
+      "Make me a sandwich magic word",
+      "Superuser do"
+    ]
+  },
+  {
+    "word": "CHMOD",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Unix command changing file access permissions",
+      "Used to make a script +x",
+      "Change mode utility"
+    ]
+  },
+  {
+    "word": "GREP",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Command-line tool searching text with regular expressions",
+      "Global regular expression print",
+      "Developer's favorite way to find a string"
+    ]
+  },
+  {
+    "word": "CRON",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Time-based job scheduler in Unix-like systems",
+      "Configured with five mysterious stars",
+      "Runs periodic tasks automatically"
+    ]
+  },
+  {
+    "word": "SHELL",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Command-line interpreter like Bash or Zsh",
+      "Sea creature armor or OS outer layer",
+      "Where you type terminal commands"
+    ]
+  },
+  {
+    "word": "STDIN",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Standard input file descriptor, number 0",
+      "Default stream where a program reads text",
+      "Keyboard feed into a CLI"
+    ]
+  },
+  {
+    "word": "STDOUT",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Standard output file descriptor, number 1",
+      "Default stream for normal program output",
+      "Where printf writes by default"
+    ]
+  },
+  {
+    "word": "STDERR",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Standard error file descriptor, number 2",
+      "Separate stream for diagnostic messages",
+      "Unbuffered output for errors"
+    ]
+  },
+  {
+    "word": "CIPHER",
+    "length": 6,
+    "domain": "systems",
+    "clues": [
+      "Algorithm for encrypting and decrypting data",
+      "AES or ChaCha20",
+      "Secret code or zero"
+    ]
+  },
+  {
+    "word": "HASH",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Fixed-size digest produced from arbitrary input",
+      "SHA-256 or breakfast potatoes",
+      "One-way fingerprint of data"
+    ]
+  },
+  {
+    "word": "SALT",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Random data added to a password before hashing",
+      "Defeats rainbow table attacks",
+      "Table seasoning or crypto spice"
+    ]
+  },
+  {
+    "word": "NONCE",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Number used once in a cryptographic protocol",
+      "Prevents replay attacks",
+      "One-time random value"
+    ]
+  },
+  {
+    "word": "TOKEN",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Piece of data representing auth claims or a lexical unit",
+      "JWT or arcade coin",
+      "What a lexer emits"
+    ]
+  },
+  {
+    "word": "SIGN",
+    "length": 4,
+    "domain": "systems",
+    "clues": [
+      "Attach a cryptographic proof of authorship",
+      "Verify integrity with a private key",
+      "Street post or autograph"
+    ]
+  },
+  {
+    "word": "VAULT",
+    "length": 5,
+    "domain": "systems",
+    "clues": [
+      "Secure storage for API keys and secrets",
+      "Bank room or HashiCorp tool",
+      "Leap over a bar"
+    ]
+  },
+  {
+    "word": "TENSOR",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Multidimensional array generalizing scalars, vectors, and matrices",
+      "Core data structure of PyTorch and JAX",
+      "N-dimensional grid of numbers"
+    ]
+  },
+  {
+    "word": "MATRIX",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Two-dimensional array of numbers used in linear algebra",
+      "Keanu Reeves sci-fi classic or 2D tensor",
+      "Rows and columns multiplied in neural nets"
+    ]
+  },
+  {
+    "word": "SCALAR",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Single numerical value with no dimensions",
+      "Zero-rank tensor",
+      "Plain number like learning rate"
+    ]
+  },
+  {
+    "word": "WEIGHT",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Learnable parameter scaling an input in a neural network",
+      "Adjusted by gradient descent during training",
+      "Gym plate or synaptic strength"
+    ]
+  },
+  {
+    "word": "BIAS",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Learnable offset added before an activation function",
+      "Systematic error in a model's predictions",
+      "Unfair leaning or intercept term"
+    ]
+  },
+  {
+    "word": "LAYER",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Building block transforming activations in a neural net",
+      "Cake tier or transformer block",
+      "Linear, conv, or attention stage"
+    ]
+  },
+  {
+    "word": "NEURON",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Basic computational unit combining weighted inputs",
+      "Brain cell or perceptron node",
+      "Fires through an activation function"
+    ]
+  },
+  {
+    "word": "LOSS",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Objective function measuring how wrong predictions are",
+      "Cross-entropy or MSE during training",
+      "What gradient descent tries to minimize"
+    ]
+  },
+  {
+    "word": "GRADIENT",
+    "length": 8,
+    "domain": "ml",
+    "clues": [
+      "Vector of partial derivatives pointing toward steepest ascent",
+      "Backprop computes this for every weight",
+      "Color fade or slope vector"
+    ]
+  },
+  {
+    "word": "DESCENT",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Stepping downhill along the negative gradient",
+      "Optimization walk toward minimum loss",
+      "Airplane landing or valley trek"
+    ]
+  },
+  {
+    "word": "ADAM",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Popular adaptive moment estimation optimizer",
+      "First man or default PyTorch optimizer",
+      "Combines momentum and RMSProp"
+    ]
+  },
+  {
+    "word": "RELU",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Activation function returning max(0, x)",
+      "Rectified linear unit",
+      "Simple kink that beat sigmoid"
+    ]
+  },
+  {
+    "word": "SIGMOID",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "S-shaped activation squashing values between 0 and 1",
+      "Classic logistic curve",
+      "Prone to vanishing gradients"
+    ]
+  },
+  {
+    "word": "SOFTMAX",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Converts raw logits into a probability distribution",
+      "Exponentiate and normalize across classes",
+      "Final layer of a multi-class classifier"
+    ]
+  },
+  {
+    "word": "LOGIT",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Unnormalized raw score output before softmax",
+      "Log-odds prediction",
+      "What a language model head emits per token"
+    ]
+  },
+  {
+    "word": "EMBED",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Map discrete tokens into dense continuous vectors",
+      "Place inside or project into latent space",
+      "First lookup table in a transformer"
+    ]
+  },
+  {
+    "word": "LATENT",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Hidden compressed representation learned by a model",
+      "Dormant or bottleneck space in an autoencoder",
+      "Unobserved internal features"
+    ]
+  },
+  {
+    "word": "ENCODER",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Network mapping raw input into a dense representation",
+      "Left half of the original transformer",
+      "Turns text or images into features"
+    ]
+  },
+  {
+    "word": "DECODER",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Network generating output tokens from representations",
+      "Autoregressive half of GPT models",
+      "Secret ring or sequence generator"
+    ]
+  },
+  {
+    "word": "ATTENTION",
+    "length": 9,
+    "domain": "ml",
+    "clues": [
+      "Mechanism weighting how much each token focuses on others",
+      "All you need, per the 2017 paper",
+      "Scaled dot-product of Q, K, and V"
+    ]
+  },
+  {
+    "word": "QUERY",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "The Q vector in scaled dot-product attention",
+      "Database question or search string",
+      "Matches against keys to score relevance"
+    ]
+  },
+  {
+    "word": "VALUE",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "The V vector aggregated by attention weights",
+      "Worth or dictionary payload",
+      "Weighted sum output of an attention head"
+    ]
+  },
+  {
+    "word": "HEAD",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Single parallel attention subspace in a transformer",
+      "Multi-___ attention splits the model dimension",
+      "Top of a linked list or Git pointer"
+    ]
+  },
+  {
+    "word": "MASK",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Hides future tokens during causal language modeling",
+      "Zeroes out padded positions",
+      "Masquerade wear or bit filter"
+    ]
+  },
+  {
+    "word": "CAUSAL",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Attention where tokens only attend to earlier positions",
+      "Relating to cause and effect",
+      "Prevents peeking at future words"
+    ]
+  },
+  {
+    "word": "CONTEXT",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Window of tokens a language model can attend to at once",
+      "Surrounding text giving meaning",
+      "Measured in thousands of tokens"
+    ]
+  },
+  {
+    "word": "PROMPT",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Input text instructing a generative model",
+      "On time or terminal cursor",
+      "What you engineer to steer an LLM"
+    ]
+  },
+  {
+    "word": "SAMPLE",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Draw a token from a model's output distribution",
+      "Free cheese cube or data point",
+      "Controlled by temperature and top-p"
+    ]
+  },
+  {
+    "word": "GREEDY",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Decoding strategy always picking the highest-probability token",
+      "Algorithm making locally optimal choices",
+      "Wanting it all right now"
+    ]
+  },
+  {
+    "word": "BEAM",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Search keeping the top-k partial sequences at each step",
+      "Sun ray or gymnastics bar",
+      "Widens greedy decoding"
+    ]
+  },
+  {
+    "word": "TOPK",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Sampling restricted to the k most likely next tokens",
+      "Truncates the long tail of logits",
+      "Simple nucleus alternative"
+    ]
+  },
+  {
+    "word": "FINE",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "___-tuning adapts a pretrained model to a specific task",
+      "High quality or parking penalty",
+      "Opposite of coarse"
+    ]
+  },
+  {
+    "word": "LORA",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Low-rank adaptation for parameter-efficient fine-tuning",
+      "Trains tiny adapter matrices instead of all weights",
+      "Popular PEFT method"
+    ]
+  },
+  {
+    "word": "PRUNE",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Remove unimportant weights to shrink a neural network",
+      "Dried plum or trim a decision tree",
+      "Sparsify a model for speed"
+    ]
+  },
+  {
+    "word": "DISTILL",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Train a smaller student model to mimic a larger teacher",
+      "Purify liquid or compress knowledge",
+      "How tiny models inherit big-model smarts"
+    ]
+  },
+  {
+    "word": "QUANT",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Short for quantizing weights to INT8 or INT4",
+      "Wall Street math whiz or bit-width reducer",
+      "Shrinks VRAM footprint"
+    ]
+  },
+  {
+    "word": "FLOAT",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Floating-point number like FP16 or BF16",
+      "Stay on top of water or CSS layout",
+      "Standard representation for neural weights"
+    ]
+  },
+  {
+    "word": "STRIDE",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Step size a convolution filter moves across an input",
+      "Long confident step",
+      "Controls output spatial size"
+    ]
+  },
+  {
+    "word": "POOLING",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Downsampling feature maps via max or average",
+      "Combining resources or shrinking activations",
+      "Reduces spatial dimensions in CNNs"
+    ]
+  },
+  {
+    "word": "DROPOUT",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Regularization randomly zeroing activations during training",
+      "Prevents co-adaptation of neurons",
+      "Left school early or anti-overfit trick"
+    ]
+  },
+  {
+    "word": "OVERFIT",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Memorizing training data and failing to generalize",
+      "Low train loss, high validation loss",
+      "Too tight a fit to noise"
+    ]
+  },
+  {
+    "word": "UNDERFIT",
+    "length": 8,
+    "domain": "ml",
+    "clues": [
+      "Model too simple to capture the underlying pattern",
+      "High bias on both train and test sets",
+      "Needs more capacity"
+    ]
+  },
+  {
+    "word": "SPLIT",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Divide data into train, validation, and test sets",
+      "Banana dessert or string method",
+      "Partition a decision tree node"
+    ]
+  },
+  {
+    "word": "FOLD",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "One partition in k-___ cross-validation",
+      "Crease paper or give up in poker",
+      "Subset held out for validation"
+    ]
+  },
+  {
+    "word": "LABEL",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Ground-truth target attached to a training example",
+      "Clothing tag or supervised answer",
+      "What a classifier predicts"
+    ]
+  },
+  {
+    "word": "FEATURE",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Individual measurable input variable for a model",
+      "Software capability or dataset column",
+      "Engineered before feeding to XGBoost"
+    ]
+  },
+  {
+    "word": "TARGET",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Dependent variable a supervised model tries to predict",
+      "Bullseye or y-value",
+      "Ground truth output"
+    ]
+  },
+  {
+    "word": "CLASS",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Discrete category in a classification problem",
+      "OOP blueprint or school period",
+      "Cat or dog in ImageNet"
+    ]
+  },
+  {
+    "word": "CLUSTER",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Group of similar points found by unsupervised learning",
+      "K-means partitions data into these",
+      "Bunch of grapes or server fleet"
+    ]
+  },
+  {
+    "word": "CENTROID",
+    "length": 8,
+    "domain": "ml",
+    "clues": [
+      "Mean position of all points in a cluster",
+      "Center of mass in k-means",
+      "Updated every iteration of Lloyd's algorithm"
+    ]
+  },
+  {
+    "word": "RECALL",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Fraction of actual positives correctly identified",
+      "Sensitivity or memory retrieval",
+      "Paired with precision in F1"
+    ]
+  },
+  {
+    "word": "FSCORE",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Harmonic mean of precision and recall",
+      "Balances false positives and false negatives",
+      "Often written with a 1"
+    ]
+  },
+  {
+    "word": "PRIOR",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Initial probability belief before seeing evidence",
+      "Previous or Bayesian starting point",
+      "Updated into a posterior"
+    ]
+  },
+  {
+    "word": "BAYES",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Theorem relating conditional probabilities",
+      "Reverend behind naive classifiers",
+      "Foundation of probabilistic inference"
+    ]
+  },
+  {
+    "word": "MARKOV",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Memoryless chain where future depends only on present",
+      "Russian mathematician behind MDPs",
+      "Basis of hidden state models"
+    ]
+  },
+  {
+    "word": "AGENT",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Entity that observes an environment and takes actions",
+      "Secret spy or RL/LLM actor",
+      "Loops over plan, act, and observe"
+    ]
+  },
+  {
+    "word": "POLICY",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Mapping from states to actions in reinforcement learning",
+      "Insurance contract or RL strategy",
+      "Optimized by PPO"
+    ]
+  },
+  {
+    "word": "REWARD",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Scalar feedback signal guiding an RL agent",
+      "Prize for good behavior",
+      "What RL maximizes over time"
+    ]
+  },
+  {
+    "word": "STATE",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Snapshot of the environment observed by an agent",
+      "React component data or MDP node",
+      "Condition of a system"
+    ]
+  },
+  {
+    "word": "ACTION",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Choice an RL agent makes at a given timestep",
+      "Director's cue or Redux payload",
+      "Transitions the environment state"
+    ]
+  },
+  {
+    "word": "ROLLOUT",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Simulated trajectory of states and actions in RL",
+      "Gradual feature release",
+      "Episode collected for policy updates"
+    ]
+  },
+  {
+    "word": "CRITIC",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Value network estimating expected return in actor-___",
+      "Movie reviewer or RL baseline",
+      "Judges how good a state is"
+    ]
+  },
+  {
+    "word": "ACTOR",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Policy network selecting actions in RL",
+      "Stage performer or concurrency model",
+      "Paired with a critic"
+    ]
+  },
+  {
+    "word": "DIFFUSE",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Gradually add or remove Gaussian noise in generative models",
+      "Spread out softly",
+      "Core idea behind Stable Diffusion"
+    ]
+  },
+  {
+    "word": "NOISE",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Random perturbation added during diffusion or data augmentation",
+      "Unwanted static or Gaussian sample",
+      "Signal's nemesis"
+    ]
+  },
+  {
+    "word": "DENOISE",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Predict and subtract noise to recover a clean image",
+      "Reverse step of a diffusion model",
+      "Clear up static"
+    ]
+  },
+  {
+    "word": "CLIP",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Contrastive model aligning images and text embeddings",
+      "Paper fastener or short video",
+      "OpenAI vision-language bridge"
+    ]
+  },
+  {
+    "word": "CORPUS",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Large structured collection of text used for training",
+      "Body of literature for NLP",
+      "Latin for body"
+    ]
+  },
+  {
+    "word": "NGRAM",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Contiguous sequence of n words or characters",
+      "Classic statistical language model unit",
+      "Bigram and trigram are examples"
+    ]
+  },
+  {
+    "word": "STEM",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Reduce a word to its root form in NLP",
+      "Plant stalk or Porter algorithm output",
+      "Running becomes run"
+    ]
+  },
+  {
+    "word": "PARSE",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Analyze text or code into a structured syntax tree",
+      "Break a sentence into grammatical parts"
+    ]
+  },
+  {
+    "word": "REGEX",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Pattern language for matching text strings",
+      "Now you have two problems, per the joke",
+      "Short for regular expression"
+    ]
+  },
+  {
+    "word": "SEARCH",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Traverse a space of states to find a goal",
+      "Binary, breadth-first, or vector",
+      "Look for a match"
+    ]
+  },
+  {
+    "word": "GRAPH",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Structure of nodes connected by edges",
+      "Chart or network topology",
+      "What GNNs operate on"
+    ]
+  },
+  {
+    "word": "NODE",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Vertex in a graph or tree",
+      "JavaScript runtime or cluster machine",
+      "Point connected by edges"
+    ]
+  },
+  {
+    "word": "EDGE",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Connection between two nodes in a graph",
+      "Border of a blade or CDN location",
+      "Directed or undirected link"
+    ]
+  },
+  {
+    "word": "TREE",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Acyclic connected graph with a root and leaves",
+      "Decision ___ or binary search",
+      "Forest component"
+    ]
+  },
+  {
+    "word": "FOREST",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Ensemble of many decision trees voting together",
+      "Random ___ reduces variance",
+      "Woods full of trees"
+    ]
+  },
+  {
+    "word": "BOOST",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Sequentially train weak learners to fix prior errors",
+      "Give a lift or XGBoost core idea",
+      "Gradient ___ed trees"
+    ]
+  },
+  {
+    "word": "RIDGE",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Linear regression with L2 weight penalty",
+      "Mountain crest or regularized model",
+      "Shrinks coefficients smoothly"
+    ]
+  },
+  {
+    "word": "LASSO",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Linear regression with L1 penalty inducing sparsity",
+      "Cowboy rope or feature selector",
+      "Drives small weights to exact zero"
+    ]
+  },
+  {
+    "word": "SPLINE",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Piecewise polynomial curve fitting smooth data",
+      "Flexible drawing strip or GAM basis",
+      "Smoothly joined segments"
+    ]
+  },
+  {
+    "word": "MARGIN",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Gap between the decision boundary and nearest data points",
+      "Page border or SVM objective",
+      "Maximized by support vector machines"
+    ]
+  },
+  {
+    "word": "COSINE",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Similarity metric based on the angle between two vectors",
+      "Trig function or embedding distance",
+      "Ignores vector magnitude"
+    ]
+  },
+  {
+    "word": "NORM",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Measure of a vector's length, like L1 or L2",
+      "Social standard or Layer___",
+      "Stabilizes deep network activations"
+    ]
+  },
+  {
+    "word": "SCALE",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Resize features or grow model size and compute",
+      "Fish armor or weighing device",
+      "Key law of modern LLMs"
+    ]
+  },
+  {
+    "word": "BENCH",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Short for benchmark evaluating model performance",
+      "Park seat or MMLU suite",
+      "Standardized test for AI"
+    ]
+  },
+  {
+    "word": "EVAL",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "Systematic test measuring model accuracy or safety",
+      "Short for evaluation",
+      "What you run before shipping a prompt"
+    ]
+  },
+  {
+    "word": "AGENTIC",
+    "length": 7,
+    "domain": "ml",
+    "clues": [
+      "Describing AI systems that plan and use tools autonomously",
+      "Multi-step tool-calling workflow",
+      "Beyond single-turn chat"
+    ]
+  },
+  {
+    "word": "CHUNK",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Slice of a document embedded for retrieval",
+      "Thick piece or RAG text window",
+      "Split with overlap for search"
+    ]
+  },
+  {
+    "word": "INDEX",
+    "length": 5,
+    "domain": "ml",
+    "clues": [
+      "Data structure enabling fast lookup or vector search",
+      "Book back matter or HNSW graph",
+      "Array position"
+    ]
+  },
+  {
+    "word": "RERANK",
+    "length": 6,
+    "domain": "ml",
+    "clues": [
+      "Rescore top retrieved candidates with a stronger model",
+      "Second-stage precision boost in RAG",
+      "Sort search hits again"
+    ]
+  },
+  {
+    "word": "TOOL",
+    "length": 4,
+    "domain": "ml",
+    "clues": [
+      "External function an LLM can invoke to take action",
+      "Hammer or function-calling schema",
+      "Lets a model search or run code"
+    ]
+  },
+  {
+    "word": "REACT",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Component-based UI library built by Meta",
+      "Respond to a stimulus or render JSX",
+      "Hooks and virtual DOM framework"
+    ]
+  },
+  {
+    "word": "PROPS",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Read-only inputs passed from parent to child components",
+      "Theater accessories or React parameters",
+      "Short for properties"
+    ]
+  },
+  {
+    "word": "HOOK",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Function like useEffect tapping into React lifecycle",
+      "Pirate hand or Git trigger",
+      "Starts with 'use' by convention"
+    ]
+  },
+  {
+    "word": "EFFECT",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Side-channel work like fetching data after render",
+      "Result of a cause or use___",
+      "Syncs a component with external systems"
+    ]
+  },
+  {
+    "word": "MEMO",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Cache a computed result or component render",
+      "Office note or React optimization",
+      "Avoids redundant recalculation"
+    ]
+  },
+  {
+    "word": "RENDER",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Turn component state into DOM elements or pixels",
+      "Produce a 3D frame or HTML tree",
+      "Paint the UI"
+    ]
+  },
+  {
+    "word": "EVENT",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "User action like click or keydown fired by the browser",
+      "Calendar item or DOM trigger",
+      "Bubbles up the tree"
+    ]
+  },
+  {
+    "word": "BUBBLE",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Propagation of an event from target up to ancestors",
+      "Soap sphere or DOM event phase",
+      "Stopped with stopPropagation"
+    ]
+  },
+  {
+    "word": "FOCUS",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "State of the element currently receiving keyboard input",
+      "Camera sharpness or :___ CSS pseudo-class",
+      "Pay close attention"
+    ]
+  },
+  {
+    "word": "BLUR",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Event fired when an element loses keyboard focus",
+      "Soften an image or CSS filter",
+      "Opposite of focus"
+    ]
+  },
+  {
+    "word": "HOVER",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Pointer resting over an element without clicking",
+      "Float in midair or :___ CSS state",
+      "Triggers tooltips"
+    ]
+  },
+  {
+    "word": "GRID",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Two-dimensional CSS layout system of rows and columns",
+      "Power network or crossword board",
+      "display: ___"
+    ]
+  },
+  {
+    "word": "FLEX",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "One-dimensional CSS layout model for aligning items",
+      "Show off muscles or display: ___",
+      "Makes centering a div easy"
+    ]
+  },
+  {
+    "word": "STYLE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Visual presentation rules applied to HTML elements",
+      "Fashion sense or CSS attribute",
+      "Defines colors and fonts"
+    ]
+  },
+  {
+    "word": "MEDIA",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "CSS query adapting layout to screen size",
+      "Press or audio/video assets",
+      "@___ (max-width: 768px)"
+    ]
+  },
+  {
+    "word": "FONT",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Typeface family like Inter or JetBrains Mono",
+      "Lettering style in CSS",
+      "Source or basin"
+    ]
+  },
+  {
+    "word": "COLOR",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "CSS property setting foreground text hue",
+      "Hex, RGB, or HSL value",
+      "Paint shade"
+    ]
+  },
+  {
+    "word": "PIXEL",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Smallest addressable dot on a digital display",
+      "CSS px unit or Google phone",
+      "Picture element"
+    ]
+  },
+  {
+    "word": "CANVAS",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "HTML element for scriptable 2D or WebGL drawing",
+      "Painter's cloth or infinite board",
+      "Rendered via a 2D context"
+    ]
+  },
+  {
+    "word": "ROUTE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Mapping from a URL path to a page or handler",
+      "Road trip path or Express endpoint",
+      "What a SPA router matches"
+    ]
+  },
+  {
+    "word": "FETCH",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Browser API for making HTTP requests",
+      "Dog game or async network call",
+      "Returns a Promise of a Response"
+    ]
+  },
+  {
+    "word": "ASYNC",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Keyword marking a function that returns a Promise",
+      "Non-blocking execution style",
+      "Paired with await"
+    ]
+  },
+  {
+    "word": "AWAIT",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Pause an async function until a Promise settles",
+      "Wait for an API response cleanly",
+      "Syntactic sugar over .then()"
+    ]
+  },
+  {
+    "word": "PROMISE",
+    "length": 7,
+    "domain": "web",
+    "clues": [
+      "Object representing the eventual completion of an async op",
+      "Vow or JS future",
+      "Can be pending, fulfilled, or rejected"
+    ]
+  },
+  {
+    "word": "JSON",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Lightweight text format for structured data exchange",
+      "JavaScript Object Notation",
+      "Keys in double quotes"
+    ]
+  },
+  {
+    "word": "CORS",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Browser security policy controlling cross-origin requests",
+      "Cross-Origin Resource Sharing",
+      "Frequent source of preflight headaches"
+    ]
+  },
+  {
+    "word": "COOKIE",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Small key-value stored by the browser and sent with requests",
+      "Baked treat or session carrier",
+      "Can be HttpOnly and Secure"
+    ]
+  },
+  {
+    "word": "LOCAL",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "___Storage persists key-value pairs across reloads",
+      "Neighborhood pub or scoped variable",
+      "Opposite of remote"
+    ]
+  },
+  {
+    "word": "BUNDLE",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Combined JavaScript output produced by Vite or Webpack",
+      "Stack of sticks or production JS file",
+      "Tree-shaken and minified"
+    ]
+  },
+  {
+    "word": "VITE",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Fast modern frontend build tool and dev server",
+      "French for fast",
+      "Uses native ESM in development"
+    ]
+  },
+  {
+    "word": "TYPE",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Compile-time shape of a value in TypeScript",
+      "Keyboard action or static annotation",
+      "Catches bugs before runtime"
+    ]
+  },
+  {
+    "word": "ENUM",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Named set of constant values",
+      "Short for enumeration",
+      "Status.PENDING or Direction.ACROSS"
+    ]
+  },
+  {
+    "word": "TUPLE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Fixed-length array with typed elements at each position",
+      "Database row or [number, number]",
+      "Ordered pair or triple"
+    ]
+  },
+  {
+    "word": "UNION",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Type allowing one of several shapes, joined by |",
+      "Labor group or set combination",
+      "string | number in TypeScript"
+    ]
+  },
+  {
+    "word": "GUARD",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Runtime check narrowing a TypeScript type",
+      "Security officer or typeof check",
+      "Early return protecting a function"
+    ]
+  },
+  {
+    "word": "LINT",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Static analysis catching style and bug issues",
+      "Dryer fuzz or ESLint check",
+      "Keeps codebases tidy"
+    ]
+  },
+  {
+    "word": "BUILD",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Compile and package source code for deployment",
+      "Construct a house or run `npm run ___`",
+      "Produces the dist folder"
+    ]
+  },
+  {
+    "word": "DEPLOY",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Release built code to a live server or CDN",
+      "Ship to production",
+      "Push live on Vercel"
+    ]
+  },
+  {
+    "word": "COMMIT",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Snapshot of staged changes saved in Git history",
+      "Make a promise or `git ___`",
+      "Has a SHA hash and message"
+    ]
+  },
+  {
+    "word": "MERGE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Combine two Git branches into one history",
+      "Highway lane join or PR finish",
+      "May cause conflicts"
+    ]
+  },
+  {
+    "word": "REBASE",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Replay commits onto a new base branch",
+      "Keeps Git history linear",
+      "Rewrites commit hashes"
+    ]
+  },
+  {
+    "word": "STASH",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Temporarily shelve uncommitted Git changes",
+      "Hidden supply or `git ___`",
+      "Pop it back later"
+    ]
+  },
+  {
+    "word": "CLONE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Create a local copy of a remote Git repository",
+      "Sci-fi duplicate or `git ___`",
+      "First step to contribute"
+    ]
+  },
+  {
+    "word": "DIFF",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Line-by-line comparison between two file versions",
+      "Red and green lines in a PR",
+      "Short for difference"
+    ]
+  },
+  {
+    "word": "PATCH",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Small file describing changes to apply to source code",
+      "Cloth mend or semver third number",
+      "Quick bug fix"
+    ]
+  },
+  {
+    "word": "BLAME",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Git command showing who last modified each line",
+      "Point fingers or `git ___`",
+      "Useful for finding commit context"
+    ]
+  },
+  {
+    "word": "CHERRY",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "___-pick copies a single commit onto another branch",
+      "Pie fruit or selective Git merge",
+      "Red topping on a sundae"
+    ]
+  },
+  {
+    "word": "ISSUE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Tracked bug report or feature request in a repo",
+      "Magazine edition or GitHub ticket",
+      "Closed by a PR"
+    ]
+  },
+  {
+    "word": "REVIEW",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Peer inspection of code before merging",
+      "Restaurant critique or PR approval",
+      "LGTM is the dream outcome"
+    ]
+  },
+  {
+    "word": "MOCK",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Fake implementation used to isolate code in tests",
+      "Tease or Jest stub",
+      "Simulates an API response"
+    ]
+  },
+  {
+    "word": "STUB",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Canned return value replacing a dependency in a test",
+      "Ticket remnant or test double",
+      "Toe injury or minimal function"
+    ]
+  },
+  {
+    "word": "ASSERT",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Verify that a condition holds true in a test",
+      "State firmly or expect() check",
+      "Fails the test if false"
+    ]
+  },
+  {
+    "word": "SUITE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Collection of related unit or integration tests",
+      "Hotel room or Vitest describe block",
+      "Runs together in CI"
+    ]
+  },
+  {
+    "word": "DEBUG",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Hunt down and fix defects in code",
+      "Step through breakpoints",
+      "Remove a moth from a relay"
+    ]
+  },
+  {
+    "word": "BREAK",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Pause execution at a debugger point or exit a loop",
+      "Coffee pause or switch statement keyword",
+      "Halt a for-loop early"
+    ]
+  },
+  {
+    "word": "WATCH",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Re-run tests or builds automatically when files change",
+      "Wrist timepiece or dev mode flag",
+      "Observe a variable in a debugger"
+    ]
+  },
+  {
+    "word": "SCHEMA",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Formal blueprint describing database or JSON structure",
+      "Zod or SQL table definition",
+      "Rules for valid data"
+    ]
+  },
+  {
+    "word": "TABLE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Structured set of rows and columns in a relational DB",
+      "Furniture piece or SQL entity",
+      "Queried with SELECT"
+    ]
+  },
+  {
+    "word": "JOIN",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Combine rows from two SQL tables on a matching key",
+      "Sign up for a club or INNER ___",
+      "Links foreign keys"
+    ]
+  },
+  {
+    "word": "WHERE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "SQL clause filtering rows by a condition",
+      "Location question or SELECT filter",
+      "Narrows down query results"
+    ]
+  },
+  {
+    "word": "GROUP",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "SQL clause aggregating rows with matching values",
+      "Band of people or ___ BY",
+      "Paired with COUNT or SUM"
+    ]
+  },
+  {
+    "word": "LIMIT",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "SQL clause capping the number of returned rows",
+      "Speed maximum or pagination cap",
+      "Top-N restriction"
+    ]
+  },
+  {
+    "word": "VIEW",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Saved virtual table defined by a SQL query",
+      "Scenic outlook or MVC layer",
+      "Read-only query abstraction"
+    ]
+  },
+  {
+    "word": "ACID",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Low-pH chemical or DB transaction guarantee",
+      "Keeps financial ledgers safe"
+    ]
+  },
+  {
+    "word": "REDIS",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "In-memory key-value store used for caching and queues",
+      "Sub-millisecond data structure server",
+      "Remote Dictionary Server"
+    ]
+  },
+  {
+    "word": "GRAPHQL",
+    "length": 7,
+    "domain": "web",
+    "clues": [
+      "Query language letting clients ask for exact fields",
+      "Typed alternative to REST",
+      "Single endpoint with schemas"
+    ]
+  },
+  {
+    "word": "REST",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Architectural style using HTTP verbs on resources",
+      "Take a nap or GET/POST/PUT/DELETE",
+      "Representational State Transfer"
+    ]
+  },
+  {
+    "word": "WEBHOOK",
+    "length": 7,
+    "domain": "web",
+    "clues": [
+      "HTTP callback triggered when an external event occurs",
+      "Reverse API push notification",
+      "Stripe uses these for payment events"
+    ]
+  },
+  {
+    "word": "OAUTH",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Open standard for delegated access authorization",
+      "Sign in with Google protocol",
+      "Issues access and refresh tokens"
+    ]
+  },
+  {
+    "word": "LEXER",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Tokenizer splitting source code into meaningful symbols",
+      "First stage of a compiler",
+      "Turns characters into tokens"
+    ]
+  },
+  {
+    "word": "MACRO",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Compile-time rule expanding code into more code",
+      "Excel shortcut or Rust ! syntax",
+      "Big-picture lens"
+    ]
+  },
+  {
+    "word": "TRAIT",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Shared behavior interface in Rust or Scala",
+      "Personality quirk or typeclass",
+      "Implemented via `impl`"
+    ]
+  },
+  {
+    "word": "CRATE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Compilation unit and package in Rust",
+      "Wooden shipping box or Cargo package",
+      "Published on crates.io"
+    ]
+  },
+  {
+    "word": "BORROW",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Temporarily reference a value without taking ownership in Rust",
+      "Loan a book or &T reference"
+    ]
+  },
+  {
+    "word": "SLICE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Dynamically sized view into a contiguous sequence",
+      "Pizza piece or Go/Rust array view",
+      "Array method returning a subarray"
+    ]
+  },
+  {
+    "word": "STRUCT",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Composite data type grouping named fields",
+      "C or Rust record type",
+      "Lightweight data container"
+    ]
+  },
+  {
+    "word": "LAMBDA",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Anonymous inline function or AWS serverless compute",
+      "Greek letter λ",
+      "Calculus behind functional programming"
+    ]
+  },
+  {
+    "word": "CLOSURE",
+    "length": 7,
+    "domain": "web",
+    "clues": [
+      "Function bundled with references to its lexical scope",
+      "Emotional resolution or captured env",
+      "Remembers outer variables"
+    ]
+  },
+  {
+    "word": "CURRY",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Transform a multi-argument function into a chain of single-arg ones",
+      "Spicy dish or Haskell technique",
+      "Named after Haskell ___"
+    ]
+  },
+  {
+    "word": "MONAD",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Design pattern chaining computations with context like Option",
+      "Just a monoid in the category of endofunctors",
+      "FlatMap abstraction"
+    ]
+  },
+  {
+    "word": "PURE",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Function with no side effects and deterministic output",
+      "Untainted or referentially transparent",
+      "Same input always gives same output"
+    ]
+  },
+  {
+    "word": "FILTER",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Keep only elements matching a predicate",
+      "Coffee strainer or photo effect",
+      "Narrows an array"
+    ]
+  },
+  {
+    "word": "REDUCE",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Fold a collection down into a single accumulated value",
+      "Shrink or array.fold",
+      "Turns a list into a sum"
+    ]
+  },
+  {
+    "word": "ARRAY",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Ordered collection of elements indexed by integers",
+      "Impressive display or JS list",
+      "Contiguous sequence of items"
+    ]
+  },
+  {
+    "word": "STRING",
+    "length": 6,
+    "domain": "web",
+    "clues": [
+      "Sequence of characters representing text",
+      "Guitar wire or quoted literal",
+      "Immutable in JS and Python"
+    ]
+  },
+  {
+    "word": "BOOL",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Binary truth type: true or false",
+      "Short for Boolean",
+      "Named after George Boole"
+    ]
+  },
+  {
+    "word": "NULL",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Intentional absence of any object value",
+      "Billion-dollar mistake",
+      "Empty pointer"
+    ]
+  },
+  {
+    "word": "VOID",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Return type indicating a function produces no value",
+      "Empty space or C/TS keyword",
+      "Nothingness"
+    ]
+  },
+  {
+    "word": "LOOP",
+    "length": 4,
+    "domain": "web",
+    "clues": [
+      "Control structure repeating a block of code",
+      "Rollercoaster circle or while/for",
+      "Infinite if the exit never triggers"
+    ]
+  },
+  {
+    "word": "SCOPE",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "Region of code where a variable binding is visible",
+      "Telescope or lexical boundary",
+      "Determines identifier lookup"
+    ]
+  },
+  {
+    "word": "HOIST",
+    "length": 5,
+    "domain": "web",
+    "clues": [
+      "JS behavior moving declarations to the top of their scope",
+      "Lift with a crane or var quirk",
+      "Raise a flag"
+    ]
+  },
+  {
+    "word": "CODE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Instructions written for a computer",
+      "Secret cipher or source text",
+      "What developers ship"
+    ]
+  },
+  {
+    "word": "DATA",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Facts and figures processed by software",
+      "Star Trek android or raw information",
+      "Stored in databases"
+    ]
+  },
+  {
+    "word": "FILE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Named collection of bytes stored on disk",
+      "Office folder or nail tool",
+      "Opened, read, and closed"
+    ]
+  },
+  {
+    "word": "PATH",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Location of a file in a directory hierarchy",
+      "Forest trail or env variable",
+      "Slash-separated route"
+    ]
+  },
+  {
+    "word": "LINK",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Clickable URL or pointer connecting two nodes",
+      "Chain piece or Zelda hero",
+      "Hypertext jump"
+    ]
+  },
+  {
+    "word": "PAGE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Single web document or fixed-size memory block",
+      "Book leaf or on-call alert",
+      "Loaded by a browser"
+    ]
+  },
+  {
+    "word": "SITE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Collection of web pages under one domain",
+      "Construction location or URL destination",
+      "Where a web app lives"
+    ]
+  },
+  {
+    "word": "HOST",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Machine connected to a network with an IP address",
+      "Party organizer or server machine",
+      "Domain part of a URL"
+    ]
+  },
+  {
+    "word": "SYNC",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Keep two copies of data identical over time",
+      "Short for synchronize",
+      "Opposite of async"
+    ]
+  },
+  {
+    "word": "LOAD",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Amount of work a system is currently handling",
+      "Fetch into memory or laundry batch",
+      "Balanced across servers"
+    ]
+  },
+  {
+    "word": "SAVE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Persist current work to storage",
+      "Ctrl+S action or goalie stop",
+      "Keep from losing progress"
+    ]
+  },
+  {
+    "word": "SEND",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Transmit data over a network or channel",
+      "Mail a letter or fire a request",
+      "Opposite of receive"
+    ]
+  },
+  {
+    "word": "READ",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Retrieve data from memory, disk, or a stream",
+      "Peruse a book or GET operation",
+      "First letter of R/W"
+    ]
+  },
+  {
+    "word": "WRITE",
+    "length": 5,
+    "domain": "bridge",
+    "clues": [
+      "Store data to memory, disk, or a database",
+      "Author text or POST/PUT op",
+      "Second letter of R/W"
+    ]
+  },
+  {
+    "word": "OPEN",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Acquire a handle to a file or network connection",
+      "Not closed or ___ source",
+      "Unlock for access"
+    ]
+  },
+  {
+    "word": "CLOSE",
+    "length": 5,
+    "domain": "bridge",
+    "clues": [
+      "Release a file descriptor or socket",
+      "Shut a door or finish a PR",
+      "Nearby or terminate"
+    ]
+  },
+  {
+    "word": "PUSH",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Upload local Git commits to a remote repository",
+      "Add to a stack or shove",
+      "Opposite of pull"
+    ]
+  },
+  {
+    "word": "PULL",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Fetch and merge changes from a remote repo",
+      "Tug a rope or ___ request",
+      "Opposite of push"
+    ]
+  },
+  {
+    "word": "SORT",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Arrange items in a defined order",
+      "Type or quicksort action",
+      "Put A before Z"
+    ]
+  },
+  {
+    "word": "FIND",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Locate a matching item or file",
+      "Ctrl+F or Unix search tool",
+      "Discover"
+    ]
+  },
+  {
+    "word": "MOVE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Transfer ownership or relocate a file",
+      "Chess turn or `mv` command",
+      "Change position"
+    ]
+  },
+  {
+    "word": "COPY",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Duplicate data to a new location",
+      "Ctrl+C or `cp` command",
+      "Clone bytes"
+    ]
+  },
+  {
+    "word": "EDIT",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Modify text or source code",
+      "Revise a draft",
+      "What an IDE is for"
+    ]
+  },
+  {
+    "word": "UNDO",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Revert the most recent action",
+      "Ctrl+Z lifesaver",
+      "Step back in history"
+    ]
+  },
+  {
+    "word": "REDO",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Reapply an undone change",
+      "Ctrl+Y or Ctrl+Shift+Z",
+      "Do it again"
+    ]
+  },
+  {
+    "word": "ZOOM",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Scale a viewport in or out",
+      "Video call app or camera lens",
+      "Magnify the canvas"
+    ]
+  },
+  {
+    "word": "DRAG",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Click and move an item across the screen",
+      "Aerodynamic resistance or pan gesture",
+      "Paired with drop"
+    ]
+  },
+  {
+    "word": "DROP",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Delete a SQL table or release a dragged item",
+      "Water bead or ___ TABLE",
+      "Let fall"
+    ]
+  },
+  {
+    "word": "CLICK",
+    "length": 5,
+    "domain": "bridge",
+    "clues": [
+      "Press a mouse button on a UI element",
+      "Sharp snap sound or user tap",
+      "Triggers an onClick handler"
+    ]
+  },
+  {
+    "word": "KEYS",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Identifiers in a dictionary or buttons on a board",
+      "Unlock doors or map lookups",
+      "Primary and foreign in SQL"
+    ]
+  },
+  {
+    "word": "LIST",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Ordered sequence of items",
+      "Shopping checklist or Python array",
+      "Enumerate elements"
+    ]
+  },
+  {
+    "word": "ITEM",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Single element inside a list or cart",
+      "Individual entry",
+      "One thing in a collection"
+    ]
+  },
+  {
+    "word": "NAME",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Identifier given to a variable, file, or user",
+      "One of the two hard things in CS",
+      "What you call something"
+    ]
+  },
+  {
+    "word": "TEXT",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Human-readable character data",
+      "SMS message or string content",
+      "Plain prose"
+    ]
+  },
+  {
+    "word": "LINE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Single row of text ending in a newline",
+      "Queue or geometric segment",
+      "Measured in LOC"
+    ]
+  },
+  {
+    "word": "WORD",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Unit of language or CPU's native data size",
+      "Crossword entry or 64-bit chunk",
+      "Spoken or written unit"
+    ]
+  },
+  {
+    "word": "CHAR",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Single character data type",
+      "Burn slightly or 1-byte letter",
+      "Element of a string"
+    ]
+  },
+  {
+    "word": "BYTE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Group of eight bits",
+      "Basic addressable unit of memory",
+      "Sounds like a mouthful"
+    ]
+  },
+  {
+    "word": "BITS",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Binary digits, 0s and 1s",
+      "Small pieces or flags",
+      "Eight of these make a byte"
+    ]
+  },
+  {
+    "word": "FLAG",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Boolean switch or CLI option like --verbose",
+      "Banner or bitmask indicator",
+      "Marks a feature on or off"
+    ]
+  },
+  {
+    "word": "MODE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Operating state like dark, insert, or normal",
+      "Most frequent statistical value",
+      "Way of functioning"
+    ]
+  },
+  {
+    "word": "TASK",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Unit of work scheduled for execution",
+      "To-do item or async job",
+      "Background assignment"
+    ]
+  },
+  {
+    "word": "JOBS",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Scheduled tasks or Steve of Apple",
+      "Background processes in a shell",
+      "CI pipeline units"
+    ]
+  },
+  {
+    "word": "TIME",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Dimension measured by clocks and timestamps",
+      "Big-O ___ complexity",
+      "What a stopwatch tracks"
+    ]
+  },
+  {
+    "word": "DATE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Calendar day or romantic outing",
+      "ISO 8601 formatted string",
+      "Palm fruit or timestamp"
+    ]
+  },
+  {
+    "word": "STEP",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Single advance in a debugger or algorithm",
+      "Stair tread or iteration",
+      "Move one instruction forward"
+    ]
+  },
+  {
+    "word": "FLOW",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Smooth state of deep focus or data movement",
+      "River current or control ___",
+      "Uninterrupted momentum"
+    ]
+  },
+  {
+    "word": "PACE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Speed of progress, like minutes per word",
+      "Walking tempo",
+      "Steady rhythm"
+    ]
+  },
+  {
+    "word": "GOAL",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Target state an agent or user wants to reach",
+      "Soccer score or objective",
+      "Finish line"
+    ]
+  },
+  {
+    "word": "PLAN",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Query execution strategy or project roadmap",
+      "Blueprint before coding",
+      "EXPLAIN shows this in SQL"
+    ]
+  },
+  {
+    "word": "TEST",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Automated check verifying code behavior",
+      "Exam or unit verification",
+      "Green means passing"
+    ]
+  },
+  {
+    "word": "PASS",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Succeed in a test or hand an argument to a function",
+      "Mountain gap or football throw",
+      "Opposite of fail"
+    ]
+  },
+  {
+    "word": "FAIL",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Terminate with an error or broken assertion",
+      "Red X in CI",
+      "Opposite of pass"
+    ]
+  },
+  {
+    "word": "EXIT",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Terminate a process with a status code",
+      "Leave a program"
+    ]
+  },
+  {
+    "word": "QUIT",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Close an application, like :q in Vim",
+      "Give up or stop running",
+      "End the session"
+    ]
+  },
+  {
+    "word": "HELP",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "CLI flag --___ printing usage instructions",
+      "Assistance or man page",
+      "What you type when stuck"
+    ]
+  },
+  {
+    "word": "INFO",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Standard log level for normal operational messages",
+      "Short for information",
+      "Between debug and warn"
+    ]
+  },
+  {
+    "word": "WARN",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Log level for recoverable potential problems",
+      "Caution ahead",
+      "Yellow alert in console"
+    ]
+  },
+  {
+    "word": "LOGS",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Chronological records of system events",
+      "Timber pieces or stdout history",
+      "First place to look during an outage"
+    ]
+  },
+  {
+    "word": "CORE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Independent processing unit inside a CPU",
+      "Apple center or ___ dump",
+      "Essential heart"
+    ]
+  },
+  {
+    "word": "CHIP",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Integrated circuit etched on silicon",
+      "Potato snack or M-series processor",
+      "Microchip"
+    ]
+  },
+  {
+    "word": "DISK",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Non-volatile storage drive like SSD or HDD",
+      "Frisbee shape or persistent medium",
+      "Slower than RAM"
+    ]
+  },
+  {
+    "word": "WIRE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Physical cable or network transport layer",
+      "Copper strand or on-the-___ format",
+      "Carries electrical signals"
+    ]
+  },
+  {
+    "word": "WAVE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Oscillating signal or hand greeting",
+      "Ocean swell or sine ___",
+      "Radio carrier"
+    ]
+  },
+  {
+    "word": "CELL",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Single square in a crossword or spreadsheet",
+      "Biological unit or battery",
+      "Holds one letter"
+    ]
+  },
+  {
+    "word": "CLUE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Hint leading to a crossword answer",
+      "Detective's lead or board game",
+      "Cycle for an alternate one"
+    ]
+  },
+  {
+    "word": "STAR",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Frontier marker that expands the board when solved",
+      "Celestial body or GitHub bookmark",
+      "Wildcard character *"
+    ]
+  },
+  {
+    "word": "SEED",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Initial value initializing a random number generator",
+      "Plant starter or opening cluster",
+      "Makes randomness reproducible"
+    ]
+  },
+  {
+    "word": "ZERO",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "First index in most programming languages",
+      "Nothing or origin coordinate",
+      "Falsy integer"
+    ]
+  },
+  {
+    "word": "TRUE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Boolean value representing truth",
+      "Not false",
+      "Passes an if-check"
+    ]
+  },
+  {
+    "word": "FAST",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Low-latency and high-throughput",
+      "Quick or skip meals",
+      "O(1) is this"
+    ]
+  },
+  {
+    "word": "SLOW",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "High-latency or O(n^2) on large inputs",
+      "Unrushed or sluggish",
+      "Needs profiling"
+    ]
+  },
+  {
+    "word": "SAFE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Memory-___ languages prevent dangling pointers",
+      "Vault or protected from bugs",
+      "Thread-___"
+    ]
+  },
+  {
+    "word": "CLEAN",
+    "length": 5,
+    "domain": "bridge",
+    "clues": [
+      "Readable, well-structured, and maintainable code",
+      "Wash or `git ___`",
+      "Free of clutter"
+    ]
+  },
+  {
+    "word": "DARK",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Preferred IDE color theme for most developers",
+      "Low light or ___ mode",
+      "Easy on the eyes at night"
+    ]
+  },
+  {
+    "word": "LIGHT",
+    "length": 5,
+    "domain": "bridge",
+    "clues": [
+      "Lightweight or bright UI theme",
+      "Photon beam or not heavy",
+      "Opposite of dark"
+    ]
+  },
+  {
+    "word": "BASE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Number system radix like 2, 10, or 16",
+      "Foundation or Git ___ branch",
+      "Starting point"
+    ]
+  },
+  {
+    "word": "MAIN",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Default primary Git branch or program entry point",
+      "Principal or `int ___()`",
+      "Where execution begins"
+    ]
+  },
+  {
+    "word": "TAIL",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Unix command showing the last lines of a file",
+      "Follow logs with -f",
+      "End of a list or animal"
+    ]
+  },
+  {
+    "word": "ECHO",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Shell command printing text to stdout",
+      "Bouncing sound wave",
+      "Repeat back"
+    ]
+  },
+  {
+    "word": "UNIQ",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Unix utility filtering adjacent duplicate lines",
+      "Often piped right after sort",
+      "Short for unique"
+    ]
+  },
+  {
+    "word": "MAKE",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Classic build automation tool using a Makefile",
+      "Create or `___ install`",
+      "Runs build targets"
+    ]
+  },
+  {
+    "word": "PACK",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Bundle files or compress data tightly",
+      "Backpack or wolf group",
+      "Package for shipping"
+    ]
+  },
+  {
+    "word": "SHIP",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Deliver finished software to users",
+      "Ocean vessel or deploy to prod",
+      "Launch it"
+    ]
+  },
+  {
+    "word": "BETA",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Pre-release software stage for early testers",
+      "Second Greek letter",
+      "After alpha"
+    ]
+  },
+  {
+    "word": "PROD",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Live environment serving real users",
+      "Poke gently or production",
+      "Never test directly here"
+    ]
+  },
+  {
+    "word": "DEMO",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Live showcase of a working prototype",
+      "Short for demonstration",
+      "Walkthrough for stakeholders"
+    ]
+  },
+  {
+    "word": "USER",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Person interacting with a software system",
+      "Account holder or end-___",
+      "Who we build for"
+    ]
+  },
+  {
+    "word": "TEAM",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Group of engineers collaborating on a product",
+      "Squad or crew",
+      "Works together on a repo"
+    ]
+  },
+  {
+    "word": "SPEC",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Detailed technical specification document",
+      "Short for specification",
+      "Blueprint for implementation"
+    ]
+  },
+  {
+    "word": "DOCS",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Written guides and API references",
+      "Short for documentation",
+      "RTFM points here"
+    ]
+  },
+  {
+    "word": "BUGS",
+    "length": 4,
+    "domain": "bridge",
+    "clues": [
+      "Unintended defects in software",
+      "Insects or Jira tickets",
+      "What tests catch"
+    ]
+  }
+]

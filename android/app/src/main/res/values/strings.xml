@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Infinite Crossword</string>
+    <string name="title_activity_main">Infinite Crossword</string>
+    <string name="package_name">com.infinitetech.crossword</string>
+    <string name="custom_url_scheme">com.infinitetech.crossword</string>
+</resources>

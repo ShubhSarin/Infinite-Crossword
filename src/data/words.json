@@ -1,0 +1,7902 @@
+[
+  {
+    "word": "ANCHOR",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Heavy iron hook that keeps a ship in place",
+      "Evening news presenter",
+      "Source of stability in a storm"
+    ]
+  },
+  {
+    "word": "BRIDGE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Structure spanning a river or valley",
+      "Classic trick-taking card game",
+      "Part of a song connecting verse and chorus"
+    ]
+  },
+  {
+    "word": "CANDLE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Wax cylinder with a burning wick",
+      "What you blow out on a birthday cake",
+      "Pre-electric source of warm light"
+    ]
+  },
+  {
+    "word": "MIRROR",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Glass surface that reflects your image",
+      "Look closely at yourself in this",
+      "Wall fixture above a bathroom sink"
+    ]
+  },
+  {
+    "word": "POCKET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Small sewn pouch inside a jacket or jeans",
+      "Where loose change and keys hide",
+      "Corner hole on a billiards table"
+    ]
+  },
+  {
+    "word": "WINDOW",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Glass opening in a wall letting daylight in",
+      "Pane you look out of on a rainy day",
+      "Brief opportunity of time"
+    ]
+  },
+  {
+    "word": "LADDER",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Wooden or metal rungs used for climbing",
+      "Snakes and ___ board game",
+      "Career climb metaphor"
+    ]
+  },
+  {
+    "word": "BLANKET",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Warm woven cover for a bed or couch",
+      "Thick layer of fresh snow",
+      "Picnic ground cloth"
+    ]
+  },
+  {
+    "word": "PILLOW",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Soft cushion supporting your head at night",
+      "Weapon in a slumber party fight",
+      "Fluffy cloud for your bed"
+    ]
+  },
+  {
+    "word": "KEYCHAIN",
+    "length": 8,
+    "domain": "everyday",
+    "clues": [
+      "Metal ring keeping house and car keys together",
+      "Souvenir dangling from your ignition",
+      "Pocket jingle maker"
+    ]
+  },
+  {
+    "word": "CLOCK",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Wall device ticking through the hours",
+      "What you race against before a deadline",
+      "Has a face and two hands"
+    ]
+  },
+  {
+    "word": "WATCH",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Timepiece strapped to your wrist",
+      "Keep an eye on",
+      "Night guard shift"
+    ]
+  },
+  {
+    "word": "WALLET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Folding leather case for cash and cards",
+      "Lives in a back pocket or purse",
+      "Gets lighter after shopping"
+    ]
+  },
+  {
+    "word": "UMBRELLA",
+    "length": 8,
+    "domain": "everyday",
+    "clues": [
+      "Folding canopy carried in the rain",
+      "Beach shade or storm shield",
+      "Often forgotten on the bus"
+    ]
+  },
+  {
+    "word": "LANTERN",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Portable lamp with a protective glass frame",
+      "Jack-o'-___ on Halloween",
+      "Campground glow bearer"
+    ]
+  },
+  {
+    "word": "COMPASS",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Magnetic needle pointing north",
+      "Tool for drawing perfect circles",
+      "Hiker's navigation essential"
+    ]
+  },
+  {
+    "word": "HAMMER",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Heavy-headed tool for driving nails",
+      "Auctioneer's gavel cousin",
+      "Thor's signature weapon"
+    ]
+  },
+  {
+    "word": "WRENCH",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Tool for gripping and turning nuts and bolts",
+      "Throw a ___ in the works",
+      "Plumber's trusty metal helper"
+    ]
+  },
+  {
+    "word": "SHOVEL",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Broad blade on a handle for digging",
+      "Used to clear a snowy driveway",
+      "Sandcastle builder's scoop"
+    ]
+  },
+  {
+    "word": "BUCKET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Round open container with a handle",
+      "___ list of lifetime dreams",
+      "Carries water from a well"
+    ]
+  },
+  {
+    "word": "BASKET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Woven container for picnic food or laundry",
+      "Two points in basketball",
+      "Don't put all your eggs in one"
+    ]
+  },
+  {
+    "word": "BOTTLE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Narrow-necked glass or plastic vessel",
+      "Message in a ___",
+      "Where a genie might hide"
+    ]
+  },
+  {
+    "word": "TEAPOT",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Short and stout vessel with a handle and spout",
+      "Tempest in a ___",
+      "Steeps Earl Grey or chamomile"
+    ]
+  },
+  {
+    "word": "KETTLE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Pot that whistles when water boils",
+      "A different ___ of fish",
+      "Kitchen countertop water heater"
+    ]
+  },
+  {
+    "word": "SPOON",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Curved utensil for soup and cereal",
+      "Born with a silver ___",
+      "Stirring tool for coffee"
+    ]
+  },
+  {
+    "word": "KNIFE",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Sharp blade used for slicing bread",
+      "Swiss Army pocket tool",
+      "Fork's dining partner"
+    ]
+  },
+  {
+    "word": "PLATE",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Flat dish for serving dinner",
+      "Tectonic slab beneath continents",
+      "Home ___ in baseball"
+    ]
+  },
+  {
+    "word": "NAPKIN",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Folded cloth or paper placed on your lap",
+      "Sketchpad for sudden restaurant ideas",
+      "Wipes crumbs from your chin"
+    ]
+  },
+  {
+    "word": "CURTAIN",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Hanging fabric blocking sunlight at a window",
+      "Final ___ at the end of a play",
+      "Shower splash barrier"
+    ]
+  },
+  {
+    "word": "CARPET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Woven floor covering from wall to wall",
+      "Red ___ at a movie premiere",
+      "Aladdin's flying ride"
+    ]
+  },
+  {
+    "word": "GARDEN",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Plot of land where flowers or vegetables grow",
+      "Backyard green sanctuary",
+      "Botanical ___"
+    ]
+  },
+  {
+    "word": "FENCE",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Wooden or wire barrier around a yard",
+      "Sit on the ___ when undecided",
+      "Duel with foils"
+    ]
+  },
+  {
+    "word": "PORCH",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Covered shelter projecting from a house entrance",
+      "Rocking chair hangout spot",
+      "Where delivery packages wait"
+    ]
+  },
+  {
+    "word": "ATTIC",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Storage room directly beneath a pitched roof",
+      "Dusty home of old photo albums",
+      "Top floor hideaway"
+    ]
+  },
+  {
+    "word": "CELLAR",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Underground room for storing wine or supplies",
+      "Cool basement vault",
+      "Storm shelter below the house"
+    ]
+  },
+  {
+    "word": "CHIMNEY",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Brick flue carrying fireplace smoke outside",
+      "Santa's traditional entry route",
+      "Rooftop smoke stack"
+    ]
+  },
+  {
+    "word": "CABIN",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Small rustic wooden house in the woods",
+      "Passenger area of an airplane",
+      "Log ___ retreat"
+    ]
+  },
+  {
+    "word": "CASTLE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Fortified stone residence of royalty",
+      "Sand sculpture at the beach",
+      "Chess move protecting the king"
+    ]
+  },
+  {
+    "word": "PALACE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Grand official home of a monarch",
+      "Buckingham or Versailles",
+      "Lavish royal residence"
+    ]
+  },
+  {
+    "word": "TOWER",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Tall narrow structure rising above its surroundings",
+      "Eiffel or Leaning ___ of Pisa",
+      "Rapunzel's high-rise"
+    ]
+  },
+  {
+    "word": "STATUE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Carved or cast likeness of a person",
+      "Lady Liberty in New York Harbor",
+      "Frozen game of tag"
+    ]
+  },
+  {
+    "word": "FOUNTAIN",
+    "length": 8,
+    "domain": "everyday",
+    "clues": [
+      "Ornamental jet of water in a plaza",
+      "Where tourists toss coins for luck",
+      "___ pen with liquid ink"
+    ]
+  },
+  {
+    "word": "MARKET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Open-air gathering of stalls selling goods",
+      "Farmers' ___ on Saturday morning",
+      "Stock exchange arena"
+    ]
+  },
+  {
+    "word": "BAKERY",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Shop filled with the scent of fresh bread",
+      "Where croissants and sourdough are made",
+      "Pastry lover's paradise"
+    ]
+  },
+  {
+    "word": "LIBRARY",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Quiet building filled with borrowable books",
+      "Shushing zone of knowledge",
+      "Check out a novel here"
+    ]
+  },
+  {
+    "word": "SCHOOL",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Place of learning for students",
+      "Group of fish swimming together",
+      "Old ___ classic style"
+    ]
+  },
+  {
+    "word": "OFFICE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Room where desk work gets done",
+      "Box ___ at a movie theater",
+      "Post ___ for mailing letters"
+    ]
+  },
+  {
+    "word": "TUNNEL",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Underground passage carved through a hill",
+      "Light at the end of the ___",
+      "Subway train corridor"
+    ]
+  },
+  {
+    "word": "HARBOR",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Sheltered bay where ships dock safely",
+      "Pearl ___ or Sydney ___",
+      "Hold onto a secret feeling"
+    ]
+  },
+  {
+    "word": "TICKET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Printed pass granting entry to a show or train",
+      "Parking fine under a wiper",
+      "Golden ___ to the factory"
+    ]
+  },
+  {
+    "word": "LETTER",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Written message sent in an envelope",
+      "Single symbol of the alphabet",
+      "Chain ___ or love note"
+    ]
+  },
+  {
+    "word": "STAMP",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Adhesive square paying for postage",
+      "Bring your foot down hard",
+      "Rubber ink mark"
+    ]
+  },
+  {
+    "word": "PENCIL",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Wooden writing tool with a graphite core",
+      "Comes with a pink eraser tip",
+      "No. 2 test-taking classic"
+    ]
+  },
+  {
+    "word": "PAPER",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Thin sheet made from wood pulp",
+      "Beats rock in a hand game",
+      "Morning news edition"
+    ]
+  },
+  {
+    "word": "JOURNAL",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Daily notebook for personal thoughts",
+      "Academic magazine",
+      "Travel diary"
+    ]
+  },
+  {
+    "word": "NOVEL",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Long fictional story published as a book",
+      "New and original",
+      "Page-turner on a flight"
+    ]
+  },
+  {
+    "word": "CHAPTER",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Numbered section of a book",
+      "New phase in life",
+      "Local branch of a club"
+    ]
+  },
+  {
+    "word": "RIDDLE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Clever word puzzle asking for a hidden answer",
+      "Sphinx's favorite question",
+      "Wrapped in a mystery"
+    ]
+  },
+  {
+    "word": "PUZZLE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Game testing ingenuity, like a jigsaw or crossword",
+      "Baffle or perplex",
+      "Piece it all together"
+    ]
+  },
+  {
+    "word": "SECRET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Information kept hidden from others",
+      "Whispered in confidence",
+      "___ garden or ___ recipe"
+    ]
+  },
+  {
+    "word": "MEMORY",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Ability to recall past experiences",
+      "Nostalgic mental snapshot",
+      "Matching card game"
+    ]
+  },
+  {
+    "word": "DREAM",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Series of images unfolding during sleep",
+      "Cherished ambition for the future",
+      "Day___ in class"
+    ]
+  },
+  {
+    "word": "SMILE",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Upward curve of the lips showing happiness",
+      "Say cheese for the camera",
+      "Universal friendly greeting"
+    ]
+  },
+  {
+    "word": "LAUGH",
+    "length": 5,
+    "domain": "everyday",
+    "clues": [
+      "Joyful sound sparked by a good joke",
+      "Best medicine, proverbially",
+      "Chuckle out loud"
+    ]
+  },
+  {
+    "word": "WHISPER",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Speak very softly using breath instead of voice",
+      "Quiet rumor in a library",
+      "Gentle rustle of leaves"
+    ]
+  },
+  {
+    "word": "SHADOW",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Dark shape cast when an object blocks light",
+      "Follow someone closely",
+      "Groundhog's February forecast"
+    ]
+  },
+  {
+    "word": "SILENCE",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Complete absence of sound",
+      "Golden, according to the proverb",
+      "Moment of quiet respect"
+    ]
+  },
+  {
+    "word": "RHYTHM",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Strong, regular repeated pattern of beats",
+      "What dancers move to",
+      "Heartbeat cadence"
+    ]
+  },
+  {
+    "word": "BALANCE",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Even distribution of weight keeping you upright",
+      "Remaining amount in a bank account",
+      "Tightrope walker's skill"
+    ]
+  },
+  {
+    "word": "COURAGE",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Strength to face fear or difficulty",
+      "What the Cowardly Lion sought",
+      "Bravery under pressure"
+    ]
+  },
+  {
+    "word": "WISDOM",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Sound judgment gained from experience",
+      "___ tooth at the back of the jaw",
+      "Owl's legendary trait"
+    ]
+  },
+  {
+    "word": "WONDER",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Feeling of awe and curiosity",
+      "Seven ___s of the Ancient World",
+      "Ponder aloud"
+    ]
+  },
+  {
+    "word": "JOURNEY",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Long trip from one place to another",
+      "Starts with a single step",
+      "Personal path of growth"
+    ]
+  },
+  {
+    "word": "HORIZON",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Line where the earth seems to meet the sky",
+      "Broaden your ___s",
+      "Where the sun rises and sets"
+    ]
+  },
+  {
+    "word": "DESTINY",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Events believed to be meant to happen",
+      "Fate or calling",
+      "Written in the stars"
+    ]
+  },
+  {
+    "word": "FORTUNE",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Great wealth or stroke of luck",
+      "Paper message inside a crisp cookie",
+      "Wheel of ___"
+    ]
+  },
+  {
+    "word": "TREASURE",
+    "length": 8,
+    "domain": "everyday",
+    "clues": [
+      "Collection of gold, jewels, or cherished things",
+      "Marked by an X on a pirate map",
+      "Hold very dear"
+    ]
+  },
+  {
+    "word": "DIAMOND",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Hardest natural gemstone",
+      "Baseball infield shape",
+      "Red suit in a deck of cards"
+    ]
+  },
+  {
+    "word": "EMERALD",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Rich green precious stone",
+      "Wizard of Oz city color",
+      "Ireland's nickname Isle"
+    ]
+  },
+  {
+    "word": "SILVER",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Shiny gray-white precious metal",
+      "Second-place Olympic medal",
+      "Every cloud has this lining"
+    ]
+  },
+  {
+    "word": "GOLDEN",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Shining like pure yellow metal",
+      "___ retriever or ___ hour",
+      "___ Gate Bridge"
+    ]
+  },
+  {
+    "word": "VELVET",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Soft, plush fabric with a smooth pile",
+      "Red ___ cake",
+      "VIP rope material"
+    ]
+  },
+  {
+    "word": "COTTON",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Soft white fiber spun into t-shirts",
+      "___ candy at a carnival",
+      "Fluffy cloud lookalike"
+    ]
+  },
+  {
+    "word": "LEATHER",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Tanned animal hide used for boots and jackets",
+      "Classic baseball glove material",
+      "Saddle and belt craft"
+    ]
+  },
+  {
+    "word": "TIMBER",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Wood prepared for building",
+      "Lumberjack's falling-tree shout",
+      "Forest harvest"
+    ]
+  },
+  {
+    "word": "MARBLE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Polished veined stone used in sculptures",
+      "Small glass sphere in a kids' game",
+      "Taj Mahal building stone"
+    ]
+  },
+  {
+    "word": "CRYSTAL",
+    "length": 7,
+    "domain": "everyday",
+    "clues": [
+      "Clear mineral with geometric faces",
+      "___ ball for fortune tellers",
+      "___ clear explanation"
+    ]
+  },
+  {
+    "word": "BRONZE",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Alloy of copper and tin",
+      "Third-place Olympic medal",
+      "Ancient historical age"
+    ]
+  },
+  {
+    "word": "COPPER",
+    "length": 6,
+    "domain": "everyday",
+    "clues": [
+      "Reddish-brown metal used in pennies and wires",
+      "Turns green on the Statue of Liberty",
+      "Conductive element"
+    ]
+  },
+  {
+    "word": "OCEAN",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Vast body of salt water covering most of Earth",
+      "Pacific, Atlantic, or Indian",
+      "Home to whales and coral reefs"
+    ]
+  },
+  {
+    "word": "RIVER",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Large natural stream of water flowing to the sea",
+      "Nile, Amazon, or Thames",
+      "Carves canyons over millennia"
+    ]
+  },
+  {
+    "word": "ISLAND",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Piece of land completely surrounded by water",
+      "Tropical vacation getaway",
+      "No man is one, per John Donne"
+    ]
+  },
+  {
+    "word": "DESERT",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Arid region with very little rainfall",
+      "Sahara or Mojave",
+      "Home to cacti and sand dunes"
+    ]
+  },
+  {
+    "word": "FOREST",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Large area densely covered with trees",
+      "Can't see it for the trees",
+      "Rain___ or Sherwood"
+    ]
+  },
+  {
+    "word": "VALLEY",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Low land nestled between hills or mountains",
+      "Green ___ or Silicon ___",
+      "Carved by glaciers or rivers"
+    ]
+  },
+  {
+    "word": "CANYON",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Deep gorge with steep rocky cliffs",
+      "Arizona's Grand attraction",
+      "Echo chamber in the desert"
+    ]
+  },
+  {
+    "word": "GLACIER",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Slow-moving river of compacted ice",
+      "Calves icebergs into the sea",
+      "Frozen giant of the Alps"
+    ]
+  },
+  {
+    "word": "VOLCANO",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Mountain vent that erupts with molten lava",
+      "Mount Vesuvius or Etna",
+      "Classic baking-soda science fair project"
+    ]
+  },
+  {
+    "word": "SUMMIT",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Highest peak of a mountain",
+      "High-level meeting of world leaders",
+      "Climber's ultimate goal"
+    ]
+  },
+  {
+    "word": "MEADOW",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Open field of grass and wildflowers",
+      "Peaceful grazing pasture",
+      "Sound of Music hillside"
+    ]
+  },
+  {
+    "word": "JUNGLE",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Dense, tangled tropical forest",
+      "Concrete ___ of a big city",
+      "King of the ___"
+    ]
+  },
+  {
+    "word": "TUNDRA",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Treeless Arctic plain with permanently frozen subsoil",
+      "Chilly home of caribou",
+      "Northernmost biome"
+    ]
+  },
+  {
+    "word": "CORAL",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Colorful marine organism building underwater reefs",
+      "Pinkish-orange shade",
+      "Great Barrier builder"
+    ]
+  },
+  {
+    "word": "PEBBLE",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Small, smooth stone rounded by water",
+      "Skips across a calm pond",
+      "Annoying guest inside a shoe"
+    ]
+  },
+  {
+    "word": "FOSSIL",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Preserved remains of ancient life in rock",
+      "Dinosaur footprint in stone",
+      "___ fuel"
+    ]
+  },
+  {
+    "word": "AMBER",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Fossilized tree resin, warm golden-orange",
+      "Traffic light warning color",
+      "Preserved prehistoric mosquitoes in Jurassic Park"
+    ]
+  },
+  {
+    "word": "QUARTZ",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Common crystalline mineral used in watches",
+      "Rose or smoky gemstone",
+      "Sand is mostly made of this"
+    ]
+  },
+  {
+    "word": "PLANET",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Large celestial body orbiting a star",
+      "Earth, Mars, or Saturn",
+      "Eight of these circle our Sun"
+    ]
+  },
+  {
+    "word": "GALAXY",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Vast system of billions of stars and dust",
+      "Milky Way or Andromeda",
+      "Far, far away in Star Wars"
+    ]
+  },
+  {
+    "word": "COMET",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Icy solar system visitor with a glowing tail",
+      "Halley's appears every 76 years",
+      "One of Santa's reindeer"
+    ]
+  },
+  {
+    "word": "METEOR",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Streak of light as space rock burns in the sky",
+      "Shooting star",
+      "August Perseid shower"
+    ]
+  },
+  {
+    "word": "NEBULA",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Giant interstellar cloud of gas and dust",
+      "Stellar nursery in deep space",
+      "Orion or Crab in telescopes"
+    ]
+  },
+  {
+    "word": "ECLIPSE",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Celestial event when one body shadows another",
+      "Total solar spectacle",
+      "Outshine a rival"
+    ]
+  },
+  {
+    "word": "ORBIT",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Curved path of a moon or satellite around a planet",
+      "Go around in space",
+      "Sphere of influence"
+    ]
+  },
+  {
+    "word": "GRAVITY",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Invisible force pulling apples and planets together",
+      "What Newton famously pondered",
+      "Seriousness of a situation"
+    ]
+  },
+  {
+    "word": "MAGNET",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Object that attracts iron and sticks to fridges",
+      "Has north and south poles",
+      "Tourist ___"
+    ]
+  },
+  {
+    "word": "PRISM",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Glass triangle splitting white light into a rainbow",
+      "Pink Floyd album cover icon",
+      "Optical refractor"
+    ]
+  },
+  {
+    "word": "PHOTON",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Elementary particle of light",
+      "Travels at 300,000 km per second",
+      "Quantum packet of brightness"
+    ]
+  },
+  {
+    "word": "OXYGEN",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Breathable gas making up 21% of Earth's air",
+      "Element number 8, symbol O",
+      "What trees release"
+    ]
+  },
+  {
+    "word": "CARBON",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Element forming diamonds, graphite, and all life",
+      "___ footprint",
+      "Element number 6"
+    ]
+  },
+  {
+    "word": "HELIUM",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Lighter-than-air gas filling party balloons",
+      "Makes your voice squeaky",
+      "Second element on the periodic table"
+    ]
+  },
+  {
+    "word": "THUNDER",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Deep booming sound following a lightning flash",
+      "Steal someone's ___",
+      "Storm's drumroll"
+    ]
+  },
+  {
+    "word": "BREEZE",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Gentle, refreshing wind",
+      "A walk in the park or a ___",
+      "Ocean air on a warm day"
+    ]
+  },
+  {
+    "word": "MONSOON",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Seasonal prevailing wind bringing heavy rains",
+      "South Asian rainy season",
+      "Dramatic summer downpour"
+    ]
+  },
+  {
+    "word": "RAINBOW",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Seven-colored arch appearing after a shower",
+      "Pot of gold sits at its end",
+      "Somewhere over the ___"
+    ]
+  },
+  {
+    "word": "AURORA",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Shimmering northern or southern polar lights",
+      "Sleeping Beauty's name",
+      "Solar wind painting the night sky"
+    ]
+  },
+  {
+    "word": "TORNADO",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Violently rotating funnel cloud touching ground",
+      "Twister on the Great Plains",
+      "Carried Dorothy to Oz"
+    ]
+  },
+  {
+    "word": "DRIZZLE",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Light, misty rain",
+      "Pour olive oil lightly over salad",
+      "Fine gray-day sprinkle"
+    ]
+  },
+  {
+    "word": "FROST",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Thin white coating of ice crystals on cold mornings",
+      "Poet Robert ___",
+      "Decorate a cake with icing"
+    ]
+  },
+  {
+    "word": "AUTUMN",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Season when leaves turn amber and fall",
+      "Harvest time between summer and winter",
+      "Fall's poetic name"
+    ]
+  },
+  {
+    "word": "SPRING",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Season of blooming flowers",
+      "Coiled wire that bounces back",
+      "Natural freshwater source"
+    ]
+  },
+  {
+    "word": "SUMMER",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Warmest season of the year",
+      "Beach and ice cream months",
+      "Long sunny days"
+    ]
+  },
+  {
+    "word": "WINTER",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Coldest season of snow and fireplaces",
+      "Hibernation time for bears",
+      "___ wonderland"
+    ]
+  },
+  {
+    "word": "FALCON",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Fast-diving bird of prey",
+      "Millennium ___ in Star Wars",
+      "Peregrine speedster"
+    ]
+  },
+  {
+    "word": "EAGLE",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Majestic bird of prey with keen eyesight",
+      "Two under par in golf",
+      "Bald ___ symbol"
+    ]
+  },
+  {
+    "word": "DOLPHIN",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Playful, intelligent marine mammal",
+      "Uses echolocation to navigate",
+      "Leaps alongside boats"
+    ]
+  },
+  {
+    "word": "PANTHER",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Sleek black big cat",
+      "Pink cartoon sleuth or Wakandan hero",
+      "Stealthy jungle prowler"
+    ]
+  },
+  {
+    "word": "TIGER",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Largest striped big cat",
+      "Burning bright in Blake's poem",
+      "Eye of the ___"
+    ]
+  },
+  {
+    "word": "PANDA",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Black-and-white bamboo-eating bear",
+      "Giant icon of wildlife conservation",
+      "Kung Fu martial artist"
+    ]
+  },
+  {
+    "word": "KOALA",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Australian marsupial napping in eucalyptus trees",
+      "Fuzzy gray tree hugger",
+      "Often mistakenly called a bear"
+    ]
+  },
+  {
+    "word": "PENGUIN",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Flightless tuxedoed bird of the Southern Hemisphere",
+      "Waddles on Antarctic ice",
+      "Linux mascot Tux"
+    ]
+  },
+  {
+    "word": "OCTOPUS",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Clever eight-armed sea creature",
+      "Master of camouflage and ink clouds",
+      "Has three hearts"
+    ]
+  },
+  {
+    "word": "TURTLE",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Slow-moving reptile carrying its own shell",
+      "Wins the race against the hare",
+      "Ninja sewer hero"
+    ]
+  },
+  {
+    "word": "MONARCH",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Migratory orange-and-black butterfly",
+      "King or queen",
+      "Flies thousands of miles to Mexico"
+    ]
+  },
+  {
+    "word": "FIREFLY",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Summer beetle that flashes warm light at dusk",
+      "Lightning bug in a jar",
+      "Bioluminescent backyard dancer"
+    ]
+  },
+  {
+    "word": "SPARROW",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Small brown songbird found in city parks",
+      "Captain Jack ___",
+      "Common backyard chirper"
+    ]
+  },
+  {
+    "word": "PELICAN",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Coastal bird with a huge throat pouch for fishing",
+      "Scoops up saltwater snacks",
+      "Big-billed seabird"
+    ]
+  },
+  {
+    "word": "FLAMINGO",
+    "length": 8,
+    "domain": "nature",
+    "clues": [
+      "Tall pink wading bird that balances on one leg",
+      "Lawn ornament classic",
+      "Gets its color from shrimp"
+    ]
+  },
+  {
+    "word": "GIRAFFE",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Tallest land animal with a spotted long neck",
+      "Nibbles acacia treetops",
+      "Savanna skyscraper"
+    ]
+  },
+  {
+    "word": "CHEETAH",
+    "length": 7,
+    "domain": "nature",
+    "clues": [
+      "Fastest land mammal on Earth",
+      "Spotted sprinter reaching 70 mph",
+      "Tear-marked savanna hunter"
+    ]
+  },
+  {
+    "word": "BADGER",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Striped burrowing mammal",
+      "Pester persistently",
+      "Hufflepuff house mascot"
+    ]
+  },
+  {
+    "word": "OTTER",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Playful river mammal that holds hands while sleeping",
+      "Cracks clams on its belly",
+      "Sleek aquatic swimmer"
+    ]
+  },
+  {
+    "word": "BEAVER",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Flat-tailed rodent famous for building wooden dams",
+      "Eager ___",
+      "Nature's hydraulic engineer"
+    ]
+  },
+  {
+    "word": "ORCHID",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Exotic, delicate flowering plant",
+      "Prized windowsill bloom",
+      "Vanilla comes from one of these"
+    ]
+  },
+  {
+    "word": "WILLOW",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Graceful tree with long drooping branches",
+      "Weeping ___ beside a pond",
+      "Flexible wood for baskets"
+    ]
+  },
+  {
+    "word": "BAMBOO",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Fast-growing hollow tropical grass",
+      "Panda's favorite meal",
+      "Strong natural scaffolding"
+    ]
+  },
+  {
+    "word": "CACTUS",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Spiky desert plant storing water inside",
+      "Saguaro silhouette",
+      "Low-maintenance prickly houseplant"
+    ]
+  },
+  {
+    "word": "CLOVER",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Small green plant; four leaves bring luck",
+      "Shamrock relative",
+      "Bee's sweet pasture"
+    ]
+  },
+  {
+    "word": "BONSAI",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Japanese art of growing miniature trees in pots",
+      "Tiny pruned maple or pine",
+      "Patience in a ceramic tray"
+    ]
+  },
+  {
+    "word": "ACORN",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Small nut that grows into a mighty oak",
+      "Squirrel's autumn treasure",
+      "Little capped seed"
+    ]
+  },
+  {
+    "word": "PETAL",
+    "length": 5,
+    "domain": "nature",
+    "clues": [
+      "Colorful soft leaf of a flower blossom",
+      "She loves me, she loves me not",
+      "Rose ___"
+    ]
+  },
+  {
+    "word": "POLLEN",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Fine yellow powder carried by bees",
+      "Springtime allergy trigger",
+      "Helps flowers reproduce"
+    ]
+  },
+  {
+    "word": "NECTAR",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Sweet liquid produced by flowers",
+      "Hummingbird fuel",
+      "Drink of the gods"
+    ]
+  },
+  {
+    "word": "RIPPLE",
+    "length": 6,
+    "domain": "nature",
+    "clues": [
+      "Small wave spreading across calm water",
+      "___ effect of a small action",
+      "Ice cream fudge swirl"
+    ]
+  },
+  {
+    "word": "SONATA",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Classical musical composition for solo instrument",
+      "Beethoven's Moonlight masterpiece",
+      "Multi-movement piano work"
+    ]
+  },
+  {
+    "word": "OPERA",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Dramatic stage art combining singing and orchestra",
+      "Sydney's iconic sail-roofed house",
+      "Phantom of the ___"
+    ]
+  },
+  {
+    "word": "BALLET",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Graceful classical dance performed on pointe",
+      "Swan Lake or The Nutcracker",
+      "Tutu and pirouette art"
+    ]
+  },
+  {
+    "word": "JAZZ",
+    "length": 4,
+    "domain": "culture",
+    "clues": [
+      "Improvisational music genre born in New Orleans",
+      "Miles Davis and Ella Fitzgerald",
+      "Smooth saxophone rhythms"
+    ]
+  },
+  {
+    "word": "BLUES",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Soulful music born in the American South",
+      "Feeling down or B.B. King's genre",
+      "Twelve-bar guitar lament"
+    ]
+  },
+  {
+    "word": "GUITAR",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Six-stringed instrument strummed or picked",
+      "Acoustic or electric rock staple",
+      "Air ___ solo"
+    ]
+  },
+  {
+    "word": "VIOLIN",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Four-stringed wooden instrument played with a bow",
+      "Stradivarius treasure",
+      "Fiddle's classical twin"
+    ]
+  },
+  {
+    "word": "PIANO",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Keyboard instrument with 88 black and white keys",
+      "Grand or upright parlor centerpiece",
+      "Italian for soft"
+    ]
+  },
+  {
+    "word": "TRUMPET",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Bright brass horn with three valves",
+      "Louis Armstrong's signature instrument",
+      "Announce loudly"
+    ]
+  },
+  {
+    "word": "DRUMS",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Percussion kit keeping the beat in a band",
+      "Snare, tom, and bass",
+      "March to your own ___"
+    ]
+  },
+  {
+    "word": "CHORUS",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Catchy repeated section of a song",
+      "Group of singers performing together",
+      "Greek drama commentators"
+    ]
+  },
+  {
+    "word": "MELODY",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Memorable sequence of musical notes",
+      "The tune you hum in the shower",
+      "Harmony's partner"
+    ]
+  },
+  {
+    "word": "LYRICS",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Written words of a song",
+      "What you mishear on the radio",
+      "Karaoke screen text"
+    ]
+  },
+  {
+    "word": "ENCORE",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Extra performance demanded by cheering fans",
+      "French for again",
+      "Final bow bonus song"
+    ]
+  },
+  {
+    "word": "THEATER",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Building where plays or movies are shown",
+      "Broadway stage venue",
+      "Popcorn and velvet seats"
+    ]
+  },
+  {
+    "word": "CINEMA",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Art of filmmaking or a movie house",
+      "Silver screen magic",
+      "French word for the movies"
+    ]
+  },
+  {
+    "word": "ACTOR",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Performer portraying a character on stage or screen",
+      "Oscar nominee",
+      "Follows the script"
+    ]
+  },
+  {
+    "word": "SCRIPT",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Written dialogue and directions for a film or play",
+      "Handwriting style",
+      "Screenwriter's blueprint"
+    ]
+  },
+  {
+    "word": "COMEDY",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Lighthearted story meant to make audiences laugh",
+      "Stand-up ___ club",
+      "Opposite of tragedy"
+    ]
+  },
+  {
+    "word": "DRAMA",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Serious theatrical genre full of emotional conflict",
+      "High-stakes TV category",
+      "Unnecessary real-life fuss"
+    ]
+  },
+  {
+    "word": "SATIRE",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Witty humor poking fun at society or politics",
+      "The Onion's specialty",
+      "Jonathan Swift's sharp pen"
+    ]
+  },
+  {
+    "word": "MYSTERY",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Whodunit genre starring a clever detective",
+      "Agatha Christie's domain",
+      "Unsolved enigma"
+    ]
+  },
+  {
+    "word": "FANTASY",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Genre of magic, dragons, and mythical realms",
+      "Tolkien's Middle-earth",
+      "Imaginative daydream"
+    ]
+  },
+  {
+    "word": "POETRY",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Literary art of rhythm, rhyme, and vivid imagery",
+      "Haikus and sonnets",
+      "Verse over prose"
+    ]
+  },
+  {
+    "word": "SONNET",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Fourteen-line poem perfected by Shakespeare",
+      "Ends with a rhyming couplet",
+      "Classic love verse"
+    ]
+  },
+  {
+    "word": "HAIKU",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Three-line Japanese poem with 5-7-5 syllables",
+      "Tiny nature snapshot in verse",
+      "Basho's specialty"
+    ]
+  },
+  {
+    "word": "FABLE",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Short story with talking animals and a moral",
+      "Aesop's famous tales",
+      "The Tortoise and the Hare"
+    ]
+  },
+  {
+    "word": "LEGEND",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Traditional story passed down through generations",
+      "Map key explaining symbols",
+      "Iconic hall-of-famer"
+    ]
+  },
+  {
+    "word": "MYTH",
+    "length": 4,
+    "domain": "culture",
+    "clues": [
+      "Ancient tale explaining gods and natural wonders",
+      "Greek stories of Zeus and Athena",
+      "Widely held false belief"
+    ]
+  },
+  {
+    "word": "CANVAS",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Woven cloth stretched on a frame for oil painting",
+      "Artist's blank starting point",
+      "Tent and sneaker fabric"
+    ]
+  },
+  {
+    "word": "MURAL",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Large artwork painted directly onto a wall",
+      "Colorful street-art centerpiece",
+      "Diego Rivera's medium"
+    ]
+  },
+  {
+    "word": "SKETCH",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Quick rough drawing in pencil or charcoal",
+      "Short comedy skit",
+      "Preliminary design"
+    ]
+  },
+  {
+    "word": "GALLERY",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Room or building exhibiting paintings and sculptures",
+      "Art walk destination",
+      "Photo album on your phone"
+    ]
+  },
+  {
+    "word": "MUSEUM",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Institution preserving historical and artistic treasures",
+      "The Louvre or the Met",
+      "Night at the ___"
+    ]
+  },
+  {
+    "word": "ORIGAMI",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Japanese art of folding paper into cranes and shapes",
+      "No scissors or glue allowed",
+      "Geometric paper craft"
+    ]
+  },
+  {
+    "word": "POTTERY",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Bowls and vases shaped from clay and fired in a kiln",
+      "Spinning wheel craft",
+      "Ceramic artistry"
+    ]
+  },
+  {
+    "word": "MOSAIC",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Picture crafted from tiny colored tiles or glass",
+      "Ancient Roman floor art",
+      "Patchwork of pieces"
+    ]
+  },
+  {
+    "word": "FRESCO",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Painting done rapidly on wet plaster",
+      "Sistine Chapel ceiling technique",
+      "Italian for fresh"
+    ]
+  },
+  {
+    "word": "TENNIS",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Racket sport played over a net at Wimbledon",
+      "Love means zero here",
+      "Ace and deuce game"
+    ]
+  },
+  {
+    "word": "SOCCER",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "World's most popular sport played with a round ball",
+      "World Cup fever",
+      "No hands allowed except the keeper"
+    ]
+  },
+  {
+    "word": "CRICKET",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Bat-and-ball game with wickets and overs",
+      "Chirping evening insect",
+      "Test match classic"
+    ]
+  },
+  {
+    "word": "HOCKEY",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Fast-paced sport played with sticks and a puck",
+      "Ice rink showdown",
+      "Hat trick origin"
+    ]
+  },
+  {
+    "word": "BOXING",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Combat sport fought with padded gloves in a ring",
+      "Muhammad Ali's arena",
+      "___ Day after Christmas"
+    ]
+  },
+  {
+    "word": "ARCHERY",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Skill of shooting arrows at a target with a bow",
+      "Robin Hood's specialty",
+      "Bullseye discipline"
+    ]
+  },
+  {
+    "word": "FENCING",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Olympic swordplay using foil, epee, or sabre",
+      "En garde!",
+      "Backyard wooden enclosure"
+    ]
+  },
+  {
+    "word": "SURFING",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Riding ocean waves upright on a board",
+      "Hang ten sport",
+      "Channel ___ on TV"
+    ]
+  },
+  {
+    "word": "ROWING",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Propelling a boat with oars in unison",
+      "Oxford vs. Cambridge race",
+      "Crew team workout"
+    ]
+  },
+  {
+    "word": "MARATHON",
+    "length": 8,
+    "domain": "culture",
+    "clues": [
+      "Grueling 26.2-mile footrace",
+      "Binge-watching a whole TV season",
+      "Named after an ancient Greek plain"
+    ]
+  },
+  {
+    "word": "TROPHY",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Shiny cup awarded to a champion",
+      "Mantelpiece victory prize",
+      "Stanley Cup or Lombardi"
+    ]
+  },
+  {
+    "word": "MEDAL",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Gold, silver, or bronze disc hung on a ribbon",
+      "Olympic podium prize",
+      "Honor for bravery"
+    ]
+  },
+  {
+    "word": "CHESS",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Classic 64-square strategy game of kings and knights",
+      "Checkmate ends the match",
+      "Grandmaster's board"
+    ]
+  },
+  {
+    "word": "POKER",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Card game of bluffs, flushes, and full houses",
+      "Keep a straight ___ face",
+      "Fireplace iron rod"
+    ]
+  },
+  {
+    "word": "DOMINO",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Rectangular tile marked with pips",
+      "Chain-reaction falling effect",
+      "Classic tabletop game"
+    ]
+  },
+  {
+    "word": "SUDOKU",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Number-placement logic puzzle on a 9x9 grid",
+      "Every row and box needs 1 through 9",
+      "Newspaper coffee-break staple"
+    ]
+  },
+  {
+    "word": "TRIVIA",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Fun obscure facts tested on pub quiz nights",
+      "Jeopardy! fuel",
+      "Small details of knowledge"
+    ]
+  },
+  {
+    "word": "EMPIRE",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Vast realm ruled by a single sovereign",
+      "Roman or Ottoman",
+      "___ State Building"
+    ]
+  },
+  {
+    "word": "KNIGHT",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Armored medieval warrior on horseback",
+      "L-shaped mover in chess",
+      "Sir Lancelot"
+    ]
+  },
+  {
+    "word": "VIKING",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Norse seafaring explorer of the Middle Ages",
+      "Sailed longships across the Atlantic",
+      "Minnesota NFL team"
+    ]
+  },
+  {
+    "word": "PHARAOH",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Ancient Egyptian ruler buried in pyramids",
+      "Tutankhamun or Ramses",
+      "Wore the double crown"
+    ]
+  },
+  {
+    "word": "SAMURAI",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Honorable Japanese warrior wielding a katana",
+      "Followed the code of bushido",
+      "Feudal sword master"
+    ]
+  },
+  {
+    "word": "PYRAMID",
+    "length": 7,
+    "domain": "culture",
+    "clues": [
+      "Monumental four-sided stone tomb at Giza",
+      "Ancient wonder of Egypt",
+      "Food ___ chart"
+    ]
+  },
+  {
+    "word": "SCROLL",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Rolled parchment document from antiquity",
+      "Swipe up or down on a screen",
+      "Dead Sea ___s"
+    ]
+  },
+  {
+    "word": "CROWN",
+    "length": 5,
+    "domain": "culture",
+    "clues": [
+      "Jeweled headpiece worn by royalty",
+      "Top part of a tooth",
+      "Triple ___ in racing"
+    ]
+  },
+  {
+    "word": "THRONE",
+    "length": 6,
+    "domain": "culture",
+    "clues": [
+      "Ceremonial chair for a king or queen",
+      "Game of ___s",
+      "Seat of royal power"
+    ]
+  },
+  {
+    "word": "COFFEE",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Roasted bean brew that jumpstarts mornings",
+      "Espresso, latte, or cappuccino",
+      "Cafe aroma"
+    ]
+  },
+  {
+    "word": "ESPRESSO",
+    "length": 8,
+    "domain": "food",
+    "clues": [
+      "Rich, concentrated Italian coffee shot",
+      "Base of a cappuccino",
+      "Brewed under high pressure"
+    ]
+  },
+  {
+    "word": "CROISSANT",
+    "length": 9,
+    "domain": "food",
+    "clues": [
+      "Flaky, crescent-shaped French pastry",
+      "Buttery Parisian breakfast",
+      "Pairs with cafe au lait"
+    ]
+  },
+  {
+    "word": "PANCAKE",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Flat griddled breakfast cake topped with maple syrup",
+      "Short stack at a diner",
+      "Flip it in the pan"
+    ]
+  },
+  {
+    "word": "WAFFLE",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Crisp grid-patterned breakfast treat",
+      "Belgian syrup trap",
+      "Fail to make up your mind"
+    ]
+  },
+  {
+    "word": "PRETZEL",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Baked twisted knot sprinkled with coarse salt",
+      "Bavarian snack",
+      "Ballpark favorite"
+    ]
+  },
+  {
+    "word": "MUFFIN",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Domed single-serving quick bread, often blueberry",
+      "Coffee shop pastry",
+      "English ___ for eggs Benedict"
+    ]
+  },
+  {
+    "word": "BAGEL",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Chewy ring-shaped roll boiled before baking",
+      "Classic with cream cheese and lox",
+      "New York deli staple"
+    ]
+  },
+  {
+    "word": "BISCUIT",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Flaky southern roll or British tea cookie",
+      "Pairs with gravy",
+      "Crunchy afternoon dunker"
+    ]
+  },
+  {
+    "word": "NOODLE",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Long thin ribbon of dough in ramen or pasta",
+      "Use your ___ (think!)",
+      "Pool foam float"
+    ]
+  },
+  {
+    "word": "RAVIOLI",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Italian pasta pillows stuffed with cheese or spinach",
+      "Tiny edible envelopes",
+      "Served with marinara or sage butter"
+    ]
+  },
+  {
+    "word": "LASAGNA",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Layered baked pasta with sauce and melted cheese",
+      "Garfield's all-time favorite meal",
+      "Italian comfort casserole"
+    ]
+  },
+  {
+    "word": "RISOTTO",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Creamy Northern Italian rice dish stirred slowly",
+      "Made with Arborio rice and broth",
+      "Often flavored with saffron or mushrooms"
+    ]
+  },
+  {
+    "word": "PIZZA",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Baked flatbread topped with tomato sauce and mozzarella",
+      "Neapolitan classic sliced into triangles",
+      "Friday night delivery champion"
+    ]
+  },
+  {
+    "word": "BURGER",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Grilled patty tucked inside a toasted bun",
+      "Classic diner meal with fries",
+      "Backyard barbecue staple"
+    ]
+  },
+  {
+    "word": "TACO",
+    "length": 4,
+    "domain": "food",
+    "clues": [
+      "Folded tortilla filled with savory toppings",
+      "Tuesday night favorite",
+      "Crunchy or soft street food"
+    ]
+  },
+  {
+    "word": "SUSHI",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Japanese dish of vinegared rice and fresh fish",
+      "Rolled in nori seaweed",
+      "Served with wasabi and ginger"
+    ]
+  },
+  {
+    "word": "RAMEN",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Steaming Japanese noodle soup with rich broth",
+      "Topped with soft-boiled egg",
+      "College dorm classic or gourmet bowl"
+    ]
+  },
+  {
+    "word": "CURRY",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Aromatic spiced stew popular across India and Thailand",
+      "Simmered with turmeric and cumin",
+      "Served over fluffy basmati rice"
+    ]
+  },
+  {
+    "word": "FALAFEL",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Crispy fried chickpea fritters from the Middle East",
+      "Stuffed into warm pita with tahini",
+      "Savory street-food spheres"
+    ]
+  },
+  {
+    "word": "HUMMUS",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Creamy dip blended from chickpeas, tahini, and lemon",
+      "Scooped up with warm pita",
+      "Drizzled with olive oil"
+    ]
+  },
+  {
+    "word": "CHEDDAR",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Sharp, crumbly cheese originating in England",
+      "Classic mac-and-cheese melt",
+      "Aged orange or white block"
+    ]
+  },
+  {
+    "word": "HONEY",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Golden sweet nectar crafted by bees",
+      "Winnie the Pooh's obsession",
+      "Term of endearment"
+    ]
+  },
+  {
+    "word": "MAPLE",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Tree whose sap becomes sweet breakfast syrup",
+      "Red leaf on Canada's flag",
+      "Autumn foliage star"
+    ]
+  },
+  {
+    "word": "VANILLA",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Warm, fragrant bean flavoring ice cream",
+      "Plain and unadventurous",
+      "Orchid-derived spice"
+    ]
+  },
+  {
+    "word": "CINNAMON",
+    "length": 8,
+    "domain": "food",
+    "clues": [
+      "Sweet, woody spice rolled into fragrant sticks",
+      "Swirled inside warm buns",
+      "Autumn apple pie partner"
+    ]
+  },
+  {
+    "word": "SAFFRON",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "World's most expensive crimson spice threads",
+      "Colors paella bright gold",
+      "Harvested from crocus flowers"
+    ]
+  },
+  {
+    "word": "GINGER",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Zesty, warming root used in tea and stir-fries",
+      "___bread house at Christmas",
+      "Soothes an upset stomach"
+    ]
+  },
+  {
+    "word": "GARLIC",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Pungent bulb divided into aromatic cloves",
+      "Vampire's legendary deterrent",
+      "Sizzles in olive oil"
+    ]
+  },
+  {
+    "word": "BASIL",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Sweet green herb essential to pesto and caprese",
+      "Fragrant Italian garden leaf",
+      "Tomato's best friend"
+    ]
+  },
+  {
+    "word": "AVOCADO",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Creamy green fruit with a large central pit",
+      "Smashed onto sourdough toast",
+      "Star ingredient of guacamole"
+    ]
+  },
+  {
+    "word": "MANGO",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Juicy, sweet tropical stone fruit",
+      "Golden summer smoothie star",
+      "King of fruits in India"
+    ]
+  },
+  {
+    "word": "PAPAYA",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Orange tropical melon packed with black seeds",
+      "Sweet breakfast fruit with lime",
+      "Native to Central America"
+    ]
+  },
+  {
+    "word": "LEMON",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Tart yellow citrus fruit",
+      "Make ___ade when life hands you these",
+      "A car that keeps breaking down"
+    ]
+  },
+  {
+    "word": "CHERRY",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Small ruby fruit with a pit, topping sundaes",
+      "Blossom celebrated in spring",
+      "___-pick the best ones"
+    ]
+  },
+  {
+    "word": "PEACH",
+    "length": 5,
+    "domain": "food",
+    "clues": [
+      "Fuzzy, sweet summer stone fruit",
+      "Georgia's famous symbol",
+      "Everything's just ___y"
+    ]
+  },
+  {
+    "word": "ALMOND",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Crunchy oval nut used in marzipan and milk",
+      "Roasted snack",
+      "Shape of expressive eyes"
+    ]
+  },
+  {
+    "word": "WALNUT",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Wrinkled, brain-shaped nut inside a hard shell",
+      "Classic brownie crunch",
+      "Rich dark furniture wood"
+    ]
+  },
+  {
+    "word": "CARAMEL",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Rich, chewy confection made by melting sugar",
+      "Drizzled over popcorn or apples",
+      "Golden-brown sweet sauce"
+    ]
+  },
+  {
+    "word": "SORBET",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Refreshing dairy-free frozen fruit dessert",
+      "Palate cleanser between courses",
+      "Icy scoop of raspberry or mango"
+    ]
+  },
+  {
+    "word": "GELATO",
+    "length": 6,
+    "domain": "food",
+    "clues": [
+      "Dense, velvety Italian-style ice cream",
+      "Scooped in Roman piazzas",
+      "Churned slower for rich flavor"
+    ]
+  },
+  {
+    "word": "BROWNIE",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Fudgy chocolate square baked in a pan",
+      "Corner piece vs. center debate",
+      "Warm with vanilla ice cream"
+    ]
+  },
+  {
+    "word": "CUSTARD",
+    "length": 7,
+    "domain": "food",
+    "clues": [
+      "Silky sweet dessert thickened with egg yolks",
+      "Base of creme brulee and flan",
+      "Rich vanilla sauce"
+    ]
+  },
+  {
+    "word": "PASSPORT",
+    "length": 8,
+    "domain": "travel",
+    "clues": [
+      "Official booklet stamped at international borders",
+      "Never leave for the airport without it",
+      "Traveler's identity document"
+    ]
+  },
+  {
+    "word": "LUGGAGE",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "Suitcases and bags packed for a trip",
+      "Wait for it at the carousel",
+      "Carry-on or checked"
+    ]
+  },
+  {
+    "word": "AIRPORT",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "Hub of runways, terminals, and boarding gates",
+      "Where flights take off and land",
+      "Duty-free shopping zone"
+    ]
+  },
+  {
+    "word": "RUNWAY",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Long paved strip where airplanes accelerate",
+      "Fashion week catwalk",
+      "Lit up for night landings"
+    ]
+  },
+  {
+    "word": "SUBWAY",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Underground electric rail system in big cities",
+      "New York's 24/7 transit",
+      "London calls it the Tube"
+    ]
+  },
+  {
+    "word": "GONDOLA",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "Slender flat-bottomed boat poled through Venice",
+      "Mountain ski-lift cabin",
+      "Romantic canal ride"
+    ]
+  },
+  {
+    "word": "FERRY",
+    "length": 5,
+    "domain": "travel",
+    "clues": [
+      "Boat carrying passengers and cars across water",
+      "Staten Island commuter ride",
+      "Island-hopping vessel"
+    ]
+  },
+  {
+    "word": "CRUISE",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Leisurely vacation aboard a giant ocean liner",
+      "Drive at a steady speed",
+      "___ control on the highway"
+    ]
+  },
+  {
+    "word": "SAFARI",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Overland expedition to spot African wildlife",
+      "Swahili for journey",
+      "Apple's web browser"
+    ]
+  },
+  {
+    "word": "RESORT",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Vacation destination with pools, dining, and spas",
+      "Last ___ fallback option",
+      "Beachfront getaway"
+    ]
+  },
+  {
+    "word": "HOSTEL",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Budget-friendly lodging with shared dorms for backpackers",
+      "Social traveler's stay",
+      "Bunk beds and common kitchens"
+    ]
+  },
+  {
+    "word": "SOUVENIR",
+    "length": 8,
+    "domain": "travel",
+    "clues": [
+      "Keepsake bought to remember a vacation",
+      "Fridge magnet or snow globe",
+      "French for memory"
+    ]
+  },
+  {
+    "word": "POSTCARD",
+    "length": 8,
+    "domain": "travel",
+    "clues": [
+      "Scenic picture card mailed without an envelope",
+      "Wish you were here note",
+      "Airport gift-shop classic"
+    ]
+  },
+  {
+    "word": "EQUATOR",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "Imaginary line circling Earth halfway between poles",
+      "Divides Northern and Southern hemispheres",
+      "Warm tropical belt"
+    ]
+  },
+  {
+    "word": "TROPICS",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "Warm, lush region near the Equator",
+      "Palm trees and turquoise bays",
+      "Between Cancer and Capricorn"
+    ]
+  },
+  {
+    "word": "CAPITAL",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "City where a country's government sits",
+      "Uppercase letter",
+      "Financial investment funds"
+    ]
+  },
+  {
+    "word": "BORDER",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Dividing line between two countries or states",
+      "Decorative edge around a frame",
+      "Crossed at customs"
+    ]
+  },
+  {
+    "word": "CUSTOMS",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "Airport checkpoint inspecting international goods",
+      "Local traditions and habits",
+      "Nothing to declare lane"
+    ]
+  },
+  {
+    "word": "CITADEL",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "Historic fortress overlooking an old city",
+      "Walled hilltop stronghold",
+      "Ancient defensive heart"
+    ]
+  },
+  {
+    "word": "BAZAAR",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Bustling Middle Eastern market of spices and rugs",
+      "Istanbul's Grand shopping maze",
+      "Charity fair"
+    ]
+  },
+  {
+    "word": "PIAZZA",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Open public square in an Italian town",
+      "Where locals sip espresso outdoors",
+      "Surrounded by cafes and fountains"
+    ]
+  },
+  {
+    "word": "FJORD",
+    "length": 5,
+    "domain": "travel",
+    "clues": [
+      "Deep, narrow sea inlet carved between steep cliffs",
+      "Norway's dramatic coastal scenery",
+      "Glacier-sculpted bay"
+    ]
+  },
+  {
+    "word": "LAGOON",
+    "length": 6,
+    "domain": "travel",
+    "clues": [
+      "Shallow coastal body of water sheltered by a reef",
+      "Turquoise tropical swimming spot",
+      "Blue ___"
+    ]
+  },
+  {
+    "word": "OASIS",
+    "length": 5,
+    "domain": "travel",
+    "clues": [
+      "Fertile green spring in the middle of a desert",
+      "Peaceful refuge in a busy city",
+      "Palm-shaded water hole"
+    ]
+  },
+  {
+    "word": "SAVANNA",
+    "length": 7,
+    "domain": "travel",
+    "clues": [
+      "Vast grassy plain dotted with acacia trees",
+      "Home to lions and zebras",
+      "East African Serengeti"
+    ]
+  },
+  {
+    "word": "SENATE",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Ancient Roman council of elders",
+      "Upper chamber of the US Congress",
+      "Legislative assembly of statesmen"
+    ]
+  },
+  {
+    "word": "CONSUL",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Highest elected magistrate of the Roman Republic",
+      "Diplomatic official stationed abroad",
+      "Julius Caesar held this office"
+    ]
+  },
+  {
+    "word": "FORUM",
+    "length": 5,
+    "domain": "history",
+    "clues": [
+      "Public square at the heart of ancient Rome",
+      "Open venue for public debate",
+      "Online discussion board"
+    ]
+  },
+  {
+    "word": "LEGION",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Large division of the ancient Roman army",
+      "Vast multitude of people",
+      "Foreign ___ of France"
+    ]
+  },
+  {
+    "word": "CHARIOT",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Two-wheeled horse-drawn vehicle of antiquity",
+      "Raced in the Circus Maximus",
+      "Ben-Hur's high-speed ride"
+    ]
+  },
+  {
+    "word": "SPARTA",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Warrior city-state of ancient Greece",
+      "Rival of classical Athens",
+      "Famous for the 300 at Thermopylae"
+    ]
+  },
+  {
+    "word": "ATHENS",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Birthplace of democracy and the Parthenon",
+      "Capital of modern Greece",
+      "City named for the goddess of wisdom"
+    ]
+  },
+  {
+    "word": "TROY",
+    "length": 4,
+    "domain": "history",
+    "clues": [
+      "Legendary city besieged for ten years in the Iliad",
+      "Site of the famous wooden horse",
+      "Ancient Anatolian stronghold"
+    ]
+  },
+  {
+    "word": "ORACLE",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Ancient Greek priestess delivering cryptic prophecies",
+      "Famous shrine at Delphi",
+      "Wise advisor foreseeing the future"
+    ]
+  },
+  {
+    "word": "SPHINX",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Mythical lion-bodied guardian with a human head",
+      "Monumental statue beside the Giza tombs",
+      "Poser of famous riddles"
+    ]
+  },
+  {
+    "word": "PAPYRUS",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Ancient Egyptian writing material made from river reeds",
+      "Precursor to modern paper",
+      "Nile marsh plant used for manuscripts"
+    ]
+  },
+  {
+    "word": "OBELISK",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Tall four-sided stone pillar tapering to a point",
+      "Washington Monument's architectural form",
+      "Egyptian temple landmark"
+    ]
+  },
+  {
+    "word": "DYNASTY",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Succession of rulers from the same family",
+      "Ming, Tang, or Han in China",
+      "Sports team dominating for a decade"
+    ]
+  },
+  {
+    "word": "SHOGUN",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Hereditary military commander of feudal Japan",
+      "Ruled in the emperor's name during the Edo era",
+      "James Clavell's historical epic"
+    ]
+  },
+  {
+    "word": "SULTAN",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Sovereign ruler of the Ottoman Empire",
+      "Historic title of Islamic monarchs",
+      "Ruler of Brunei or Oman"
+    ]
+  },
+  {
+    "word": "CALIPH",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Historic civil and religious leader in Islam",
+      "Ruler of Baghdad's Golden Age",
+      "Successor title in early empires"
+    ]
+  },
+  {
+    "word": "CZAR",
+    "length": 4,
+    "domain": "history",
+    "clues": [
+      "Imperial ruler of Russia before 1917",
+      "Derived from the Latin title Caesar",
+      "Informal term for a policy chief"
+    ]
+  },
+  {
+    "word": "KAISER",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "German imperial title before World War I",
+      "Roll of crusty bread named for an emperor",
+      "Wilhelm II's royal rank"
+    ]
+  },
+  {
+    "word": "MONASTERY",
+    "length": 9,
+    "domain": "history",
+    "clues": [
+      "Secluded residence where monks live and study",
+      "Medieval center of manuscript copying",
+      "Quiet hilltop abbey"
+    ]
+  },
+  {
+    "word": "ABBEY",
+    "length": 5,
+    "domain": "history",
+    "clues": [
+      "Historic church complex headed by an abbot",
+      "Westminster ___ in London",
+      "Beatles' ___ Road"
+    ]
+  },
+  {
+    "word": "CATHEDRAL",
+    "length": 9,
+    "domain": "history",
+    "clues": [
+      "Grand principal church of a diocese",
+      "Notre-Dame or Chartres",
+      "Soaring Gothic stone landmark"
+    ]
+  },
+  {
+    "word": "CRUSADE",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Medieval military expedition to the Holy Land",
+      "Passionate campaign for a cause",
+      "Historic quest for reform"
+    ]
+  },
+  {
+    "word": "FEUDAL",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Medieval system of lords, vassals, and fiefs",
+      "Manor-based social order of Europe",
+      "Relating to sworn land loyalty"
+    ]
+  },
+  {
+    "word": "MANOR",
+    "length": 5,
+    "domain": "history",
+    "clues": [
+      "Large country estate with a lord's house",
+      "Heart of a medieval village",
+      "Stately English residence"
+    ]
+  },
+  {
+    "word": "SQUIRE",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Young attendant training to earn spurs and armor",
+      "Country gentleman in old England",
+      "Don Quixote's loyal Sancho Panza"
+    ]
+  },
+  {
+    "word": "HERALD",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Royal messenger announcing proclamations",
+      "Sign that something is about to arrive",
+      "Classic newspaper name"
+    ]
+  },
+  {
+    "word": "BANNER",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Long cloth flag carried into battle or parades",
+      "Headline stretching across a front page",
+      "___ year of extraordinary success"
+    ]
+  },
+  {
+    "word": "SHIELD",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Broad defensive plate carried on the arm",
+      "Coat of arms emblem",
+      "Protect from harm"
+    ]
+  },
+  {
+    "word": "ARMOR",
+    "length": 5,
+    "domain": "history",
+    "clues": [
+      "Protective metal suit worn in medieval combat",
+      "Chink in one's ___",
+      "Tank's steel plating"
+    ]
+  },
+  {
+    "word": "LANCE",
+    "length": 5,
+    "domain": "history",
+    "clues": [
+      "Long wooden spear used in jousting tournaments",
+      "Mounted cavalry weapon",
+      "Free___ independent worker"
+    ]
+  },
+  {
+    "word": "JOUST",
+    "length": 5,
+    "domain": "history",
+    "clues": [
+      "Medieval horseback duel with blunted spears",
+      "Renaissance faire centerpiece",
+      "Verbal sparring match"
+    ]
+  },
+  {
+    "word": "MOAT",
+    "length": 4,
+    "domain": "history",
+    "clues": [
+      "Deep water-filled trench guarding a fortress",
+      "Crossed via a drawbridge",
+      "Competitive business advantage"
+    ]
+  },
+  {
+    "word": "BASTION",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Projecting corner of a fortified wall",
+      "Stronghold upholding a tradition",
+      "Bulwark of defense"
+    ]
+  },
+  {
+    "word": "RAMPART",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Elevated defensive wall around a fort",
+      "O'er the ___s we watched",
+      "Stone walkway for guards"
+    ]
+  },
+  {
+    "word": "RELIC",
+    "length": 5,
+    "domain": "history",
+    "clues": [
+      "Surviving object from a bygone era",
+      "Sacred historical keepsake",
+      "Artifact in a display case"
+    ]
+  },
+  {
+    "word": "ARTIFACT",
+    "length": 8,
+    "domain": "history",
+    "clues": [
+      "Human-made object uncovered by archaeologists",
+      "Ancient pottery shard or bronze coin",
+      "Historical evidence from a dig"
+    ]
+  },
+  {
+    "word": "ARCHIVE",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Collection of historical documents and records",
+      "Long-term storage for old files",
+      "Preserve for posterity"
+    ]
+  },
+  {
+    "word": "CHRONICLE",
+    "length": 9,
+    "domain": "history",
+    "clues": [
+      "Detailed historical account arranged in order of time",
+      "Narnia's famous series title",
+      "Classic broadsheet name"
+    ]
+  },
+  {
+    "word": "TREATY",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Formal peace agreement signed between nations",
+      "Versailles or Westphalia",
+      "Binding international pact"
+    ]
+  },
+  {
+    "word": "CHARTER",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Founding document granting rights or privileges",
+      "Magna Carta is a famous one",
+      "Hire a private plane or boat"
+    ]
+  },
+  {
+    "word": "REPUBLIC",
+    "length": 8,
+    "domain": "history",
+    "clues": [
+      "State where citizens elect their leaders",
+      "Plato's famous philosophical dialogue",
+      "Government without a monarch"
+    ]
+  },
+  {
+    "word": "COLONY",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Territory settled by people from a distant land",
+      "Bustling community of ants or bees",
+      "Artists' summer retreat"
+    ]
+  },
+  {
+    "word": "FRONTIER",
+    "length": 8,
+    "domain": "history",
+    "clues": [
+      "Unsettled borderland at the edge of exploration",
+      "Space, the final ___",
+      "Edge of scientific discovery"
+    ]
+  },
+  {
+    "word": "PIONEER",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Early settler traveling into uncharted territory",
+      "Innovator breaking new ground",
+      "Covered-wagon trailblazer"
+    ]
+  },
+  {
+    "word": "CARAVAN",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Group of merchants crossing the desert together",
+      "Silk Road trading convoy",
+      "Line of campers on a road trip"
+    ]
+  },
+  {
+    "word": "GALLEON",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Large multi-decked sailing ship of the 16th century",
+      "Spanish treasure vessel",
+      "Wizard currency in Harry Potter"
+    ]
+  },
+  {
+    "word": "FRIGATE",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Fast naval warship of the Age of Sail",
+      "USS Constitution's vessel class",
+      "Sleek ocean seabird"
+    ]
+  },
+  {
+    "word": "ARMADA",
+    "length": 6,
+    "domain": "history",
+    "clues": [
+      "Great fleet of warships sent to sea",
+      "Famous Spanish force of 1588",
+      "Large formation of vessels"
+    ]
+  },
+  {
+    "word": "SEXTANT",
+    "length": 7,
+    "domain": "history",
+    "clues": [
+      "Brass instrument measuring star angles at sea",
+      "Sailor's latitude-finding tool",
+      "Celestial navigation device"
+    ]
+  },
+  {
+    "word": "ATLAS",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Bound volume of geographic maps",
+      "Greek Titan holding up the sky",
+      "Road trip reference book"
+    ]
+  },
+  {
+    "word": "GLOBE",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Spherical scale model of Earth",
+      "Shakespeare's iconic London theater",
+      "Spin it to pick a destination"
+    ]
+  },
+  {
+    "word": "MERIDIAN",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Imaginary line running from North Pole to South Pole",
+      "Prime ___ passes through Greenwich",
+      "Highest point of the sun"
+    ]
+  },
+  {
+    "word": "LATITUDE",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Angular distance north or south of the Equator",
+      "Freedom of action or leeway",
+      "Parallel lines on a map"
+    ]
+  },
+  {
+    "word": "PENINSULA",
+    "length": 9,
+    "domain": "world",
+    "clues": [
+      "Landmass bordered by water on three sides",
+      "Italy, Florida, or Iberia",
+      "Jutting coastal region"
+    ]
+  },
+  {
+    "word": "ISTHMUS",
+    "length": 7,
+    "domain": "world",
+    "clues": [
+      "Narrow strip of land linking two larger areas",
+      "Panama's famous canal site",
+      "Land bridge between seas"
+    ]
+  },
+  {
+    "word": "ATOLL",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Ring-shaped coral island enclosing a turquoise bay",
+      "Pacific Ocean paradise",
+      "Bikini or Maldives formation"
+    ]
+  },
+  {
+    "word": "DELTA",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Triangular landform where a river meets the sea",
+      "Fourth letter of the Greek alphabet",
+      "Fertile Nile mouth"
+    ]
+  },
+  {
+    "word": "ESTUARY",
+    "length": 7,
+    "domain": "world",
+    "clues": [
+      "Tidal river mouth where fresh and salt water mix",
+      "Chesapeake Bay's geography",
+      "Rich coastal wildlife nursery"
+    ]
+  },
+  {
+    "word": "PLATEAU",
+    "length": 7,
+    "domain": "world",
+    "clues": [
+      "Elevated flat-topped highland region",
+      "Tibet's roof of the world",
+      "Period of little progress after growth"
+    ]
+  },
+  {
+    "word": "STEPPE",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Vast treeless grassland stretching across Eurasia",
+      "Historic home of nomadic horsemen",
+      "Dry temperate plain"
+    ]
+  },
+  {
+    "word": "PAMPAS",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Fertile South American lowlands of Argentina",
+      "Gaucho cattle country",
+      "Tall feathery ornamental grass"
+    ]
+  },
+  {
+    "word": "PRAIRIE",
+    "length": 7,
+    "domain": "world",
+    "clues": [
+      "Wide expanse of North American tallgrass",
+      "Little House on the ___",
+      "Burrowing dog's flatland home"
+    ]
+  },
+  {
+    "word": "SIERRA",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Jagged mountain range with saw-toothed peaks",
+      "Nevada's scenic western chain",
+      "Spanish word for saw"
+    ]
+  },
+  {
+    "word": "PASSAGE",
+    "length": 7,
+    "domain": "world",
+    "clues": [
+      "Narrow sea channel or mountain route",
+      "Short excerpt from a book",
+      "Rite of ___"
+    ]
+  },
+  {
+    "word": "STRAIT",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Narrow waterway connecting two larger seas",
+      "Gibraltar or Bering",
+      "Dire ___s"
+    ]
+  },
+  {
+    "word": "CANAL",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Human-made waterway built for boats or irrigation",
+      "Suez or Panama shortcut",
+      "Venice's watery street"
+    ]
+  },
+  {
+    "word": "DIKE",
+    "length": 4,
+    "domain": "world",
+    "clues": [
+      "Long embankment built to hold back floodwaters",
+      "Dutch coastal protection",
+      "Earthen levee"
+    ]
+  },
+  {
+    "word": "LEVEE",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Raised riverbank preventing seasonal flooding",
+      "Drove my Chevy to the ___",
+      "Mississippi flood barrier"
+    ]
+  },
+  {
+    "word": "TAIGA",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Subarctic evergreen forest of pines and spruces",
+      "World's largest terrestrial biome",
+      "Boreal woodland belt"
+    ]
+  },
+  {
+    "word": "SHORELINE",
+    "length": 9,
+    "domain": "world",
+    "clues": [
+      "Edge where ocean waves meet sand or cliffs",
+      "Coastline contour",
+      "Beachcomber's walking path"
+    ]
+  },
+  {
+    "word": "HEADLAND",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "High rocky point jutting out into the sea",
+      "Cape or promontory",
+      "Classic site for a lighthouse"
+    ]
+  },
+  {
+    "word": "LIGHTHOUSE",
+    "length": 10,
+    "domain": "world",
+    "clues": [
+      "Tall coastal beacon guiding ships past rocks",
+      "Revolving beam in the fog",
+      "Alexandria's ancient wonder"
+    ]
+  },
+  {
+    "word": "BREAKWATER",
+    "length": 10,
+    "domain": "world",
+    "clues": [
+      "Stone barrier shielding a bay from heavy surf",
+      "Harbor-mouth sea wall",
+      "Wave-calming jetty"
+    ]
+  },
+  {
+    "word": "ACROPOLIS",
+    "length": 9,
+    "domain": "world",
+    "clues": [
+      "Fortified rocky citadel rising above Athens",
+      "Home of the marble Parthenon",
+      "Greek for high city"
+    ]
+  },
+  {
+    "word": "COLOSSEUM",
+    "length": 9,
+    "domain": "world",
+    "clues": [
+      "Iconic oval amphitheater in central Rome",
+      "Venue of ancient gladiator contests",
+      "Flavian architectural marvel"
+    ]
+  },
+  {
+    "word": "PANTHEON",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Domed Roman temple dedicated to all the gods",
+      "Group of celebrated heroes or icons",
+      "Famous for its open oculus"
+    ]
+  },
+  {
+    "word": "ALHAMBRA",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Ornate Moorish palace overlooking Granada",
+      "Masterpiece of Islamic tilework in Spain",
+      "Red fortress of Andalusia"
+    ]
+  },
+  {
+    "word": "ANGKOR",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Vast Cambodian temple complex in the jungle",
+      "___ Wat at sunrise",
+      "Heart of the ancient Khmer Empire"
+    ]
+  },
+  {
+    "word": "PETRA",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Rose-red ancient city carved into Jordanian cliffs",
+      "Nabataean trading hub",
+      "Reached through the narrow Siq"
+    ]
+  },
+  {
+    "word": "BABYLON",
+    "length": 7,
+    "domain": "world",
+    "clues": [
+      "Ancient Mesopotamian city of Hanging Gardens",
+      "Famed for the blue Ishtar Gate",
+      "King Hammurabi's capital"
+    ]
+  },
+  {
+    "word": "CARTHAGE",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Ancient Phoenician sea power in North Africa",
+      "Hannibal's home city",
+      "Rome's rival in the Punic Wars"
+    ]
+  },
+  {
+    "word": "POMPEII",
+    "length": 7,
+    "domain": "world",
+    "clues": [
+      "Roman town preserved under volcanic ash in 79 AD",
+      "Excavated shadow of Vesuvius",
+      "Snapshot of daily classical life"
+    ]
+  },
+  {
+    "word": "STONEHENGE",
+    "length": 10,
+    "domain": "world",
+    "clues": [
+      "Prehistoric ring of towering stones in England",
+      "Aligned with the summer solstice sunrise",
+      "Salisbury Plain mystery"
+    ]
+  },
+  {
+    "word": "TIMBUKTU",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Historic Saharan crossroads of scholars in Mali",
+      "Byword for a very remote place",
+      "Medieval center of manuscripts"
+    ]
+  },
+  {
+    "word": "KYOTO",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Former imperial capital of Japan famed for shrines",
+      "City of bamboo groves and geisha",
+      "1997 climate protocol namesake"
+    ]
+  },
+  {
+    "word": "PRAGUE",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Czech capital known as the City of a Hundred Spires",
+      "Home to Charles Bridge and an astronomical clock",
+      "Bohemian jewel on the Vltava"
+    ]
+  },
+  {
+    "word": "VIENNA",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Austrian capital celebrated for classical music and cafes",
+      "Home to Mozart, Beethoven, and Strauss",
+      "Imperial city on the Danube"
+    ]
+  },
+  {
+    "word": "LISBON",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Hilly Portuguese capital famed for yellow trams",
+      "Coastal city at the mouth of the Tagus",
+      "Birthplace of soulful fado music"
+    ]
+  },
+  {
+    "word": "DUBLIN",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Irish capital bisected by the River Liffey",
+      "Literary home of Joyce and Wilde",
+      "City of Trinity College"
+    ]
+  },
+  {
+    "word": "CAIRO",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Bustling Egyptian capital beside the Nile",
+      "Gateway to the Great Pyramids",
+      "Home of the Khan el-Khalili market"
+    ]
+  },
+  {
+    "word": "NAIROBI",
+    "length": 7,
+    "domain": "world",
+    "clues": [
+      "Kenyan capital with a wildlife park at its edge",
+      "East African highland metropolis",
+      "Swahili for place of cool waters"
+    ]
+  },
+  {
+    "word": "SANTIAGO",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Chilean capital framed by the snow-capped Andes",
+      "Spanish pilgrimage destination in Galicia",
+      "Old Man and the Sea fisherman"
+    ]
+  },
+  {
+    "word": "HAVANA",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Cuban capital famous for vintage cars and music",
+      "Seaside Malecon promenade city",
+      "Caribbean colonial gem"
+    ]
+  },
+  {
+    "word": "REYKJAVIK",
+    "length": 9,
+    "domain": "world",
+    "clues": [
+      "World's northernmost capital of a sovereign state",
+      "Geothermal gateway to Iceland",
+      "Named Smoky Bay by Norse settlers"
+    ]
+  },
+  {
+    "word": "ZANZIBAR",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Tanzanian spice archipelago off East Africa",
+      "Historic Stone Town trading port",
+      "Famous for cloves and white beaches"
+    ]
+  },
+  {
+    "word": "PATAGONIA",
+    "length": 9,
+    "domain": "world",
+    "clues": [
+      "Windswept southern tip of South America",
+      "Land of granite peaks and glaciers",
+      "Outdoor apparel brand namesake"
+    ]
+  },
+  {
+    "word": "SAHARA",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Earth's largest hot desert spanning North Africa",
+      "Sea of golden sand dunes",
+      "Arabic for desert"
+    ]
+  },
+  {
+    "word": "AMAZON",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Mighty South American river and rainforest",
+      "Carries more water than any other stream",
+      "Mythical tribe of warrior women"
+    ]
+  },
+  {
+    "word": "DANUBE",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Great European river flowing through ten countries",
+      "Blue waltz composed by Strauss",
+      "Runs from the Black Forest to the Black Sea"
+    ]
+  },
+  {
+    "word": "THAMES",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Tidal river winding past Big Ben and Tower Bridge",
+      "London's historic watery artery",
+      "Site of the Oxford-Cambridge boat race"
+    ]
+  },
+  {
+    "word": "HIMALAYA",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Lofty Asian range crowned by Mount Everest",
+      "Sanskrit for abode of snow",
+      "Youngest and tallest mountain chain"
+    ]
+  },
+  {
+    "word": "ANDES",
+    "length": 5,
+    "domain": "world",
+    "clues": [
+      "Longest continental mountain range in the world",
+      "Spine of western South America",
+      "Home of Machu Picchu and llamas"
+    ]
+  },
+  {
+    "word": "ALPS",
+    "length": 4,
+    "domain": "world",
+    "clues": [
+      "Snowy European peaks famed for skiing and yodeling",
+      "Crossed by Hannibal's elephants",
+      "Border of Switzerland and Italy"
+    ]
+  },
+  {
+    "word": "BALTIC",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Brackish northern sea bordered by Sweden and Poland",
+      "Amber-rich European coast",
+      "Purple Monopoly avenue"
+    ]
+  },
+  {
+    "word": "AEGEAN",
+    "length": 6,
+    "domain": "world",
+    "clues": [
+      "Sun-drenched sea dotted with Greek islands",
+      "Between Greece and Turkey",
+      "Named after mythical King Aegeus"
+    ]
+  },
+  {
+    "word": "MONUMENT",
+    "length": 8,
+    "domain": "world",
+    "clues": [
+      "Enduring structure honoring a person or event",
+      "National park landmark",
+      "Stone tribute to history"
+    ]
+  },
+  {
+    "word": "PROLOGUE",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Opening section introducing a play or book",
+      "Sets the stage before Chapter One",
+      "What's past is ___"
+    ]
+  },
+  {
+    "word": "EPILOGUE",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Concluding chapter wrapping up a story's fate",
+      "Final speech after the curtain falls",
+      "Postscript to a tale"
+    ]
+  },
+  {
+    "word": "METAPHOR",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Figure of speech calling one thing another",
+      "All the world's a stage, for example",
+      "Poetic comparison without like or as"
+    ]
+  },
+  {
+    "word": "SIMILE",
+    "length": 6,
+    "domain": "literature",
+    "clues": [
+      "Comparison using the words like or as",
+      "Brave as a lion, for example",
+      "Expressive literary device"
+    ]
+  },
+  {
+    "word": "STANZA",
+    "length": 6,
+    "domain": "literature",
+    "clues": [
+      "Grouped set of lines forming a verse paragraph",
+      "Italian word meaning room",
+      "Building block of a poem"
+    ]
+  },
+  {
+    "word": "BALLAD",
+    "length": 6,
+    "domain": "literature",
+    "clues": [
+      "Narrative poem or slow sentimental song",
+      "Folk tale set to music",
+      "Power ___ at a rock concert"
+    ]
+  },
+  {
+    "word": "LIMERICK",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Playful five-line rhyming verse with AABBA meter",
+      "Irish city sharing its name with a poem",
+      "Often begins 'There once was a...'"
+    ]
+  },
+  {
+    "word": "ALLEGORY",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Story whose characters symbolize deeper moral ideas",
+      "Animal Farm is a famous example",
+      "Extended hidden meaning"
+    ]
+  },
+  {
+    "word": "PARABLE",
+    "length": 7,
+    "domain": "literature",
+    "clues": [
+      "Short simple story teaching a moral lesson",
+      "Classic wisdom tale",
+      "Fable with human characters"
+    ]
+  },
+  {
+    "word": "MEMOIR",
+    "length": 6,
+    "domain": "literature",
+    "clues": [
+      "Personal narrative drawn from the author's own life",
+      "Intimate autobiography",
+      "Collection of lived recollections"
+    ]
+  },
+  {
+    "word": "ESSAY",
+    "length": 5,
+    "domain": "literature",
+    "clues": [
+      "Short nonfiction piece exploring a single topic",
+      "Montaigne invented this literary form",
+      "School writing assignment"
+    ]
+  },
+  {
+    "word": "TRILOGY",
+    "length": 7,
+    "domain": "literature",
+    "clues": [
+      "Series of three connected books or films",
+      "The Lord of the Rings format",
+      "Three-part artistic work"
+    ]
+  },
+  {
+    "word": "ANTHOLOGY",
+    "length": 9,
+    "domain": "literature",
+    "clues": [
+      "Published collection of poems or short stories",
+      "Curated literary sampler",
+      "Best-of volume"
+    ]
+  },
+  {
+    "word": "MANUSCRIPT",
+    "length": 10,
+    "domain": "literature",
+    "clues": [
+      "Author's original handwritten or typed draft",
+      "Illuminated medieval book",
+      "Sent to a publisher for review"
+    ]
+  },
+  {
+    "word": "FOLIO",
+    "length": 5,
+    "domain": "literature",
+    "clues": [
+      "Large printed sheet folded once to make book pages",
+      "Shakespeare's First ___ of 1623",
+      "Artist's flat case for drawings"
+    ]
+  },
+  {
+    "word": "PREFACE",
+    "length": 7,
+    "domain": "literature",
+    "clues": [
+      "Author's introductory note explaining how a book came to be",
+      "Opening remarks before the main text",
+      "Introduce a statement"
+    ]
+  },
+  {
+    "word": "GLOSSARY",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Alphabetical list of specialized terms at a book's end",
+      "Mini-dictionary for readers",
+      "Jargon decoder"
+    ]
+  },
+  {
+    "word": "SYNTAX",
+    "length": 6,
+    "domain": "literature",
+    "clues": [
+      "Rules governing how words combine into sentences",
+      "Grammatical arrangement",
+      "Code structure in programming"
+    ]
+  },
+  {
+    "word": "PROSE",
+    "length": 5,
+    "domain": "literature",
+    "clues": [
+      "Ordinary written language without poetic meter",
+      "Everyday storytelling form",
+      "Opposite of verse"
+    ]
+  },
+  {
+    "word": "IRONY",
+    "length": 5,
+    "domain": "literature",
+    "clues": [
+      "Contrast between expectation and reality",
+      "Socratic questioning technique",
+      "Wry twist of fate"
+    ]
+  },
+  {
+    "word": "PARODY",
+    "length": 6,
+    "domain": "literature",
+    "clues": [
+      "Humorous imitation of a well-known work",
+      "Weird Al's musical specialty",
+      "Playful spoof"
+    ]
+  },
+  {
+    "word": "VILLAIN",
+    "length": 7,
+    "domain": "literature",
+    "clues": [
+      "Antagonist opposing the story's hero",
+      "Mustache-twirling schemer",
+      "Classic storybook bad guy"
+    ]
+  },
+  {
+    "word": "HEROINE",
+    "length": 7,
+    "domain": "literature",
+    "clues": [
+      "Courageous female protagonist of a tale",
+      "Elizabeth Bennet or Katniss Everdeen",
+      "Admired central figure"
+    ]
+  },
+  {
+    "word": "NARRATOR",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Voice telling the story to the audience",
+      "Unreliable ___ in a thriller",
+      "Off-screen documentary guide"
+    ]
+  },
+  {
+    "word": "DIALOGUE",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Spoken conversation between characters",
+      "Lines enclosed in quotation marks",
+      "Open exchange of views"
+    ]
+  },
+  {
+    "word": "MONOLOGUE",
+    "length": 9,
+    "domain": "literature",
+    "clues": [
+      "Long uninterrupted speech by a single actor",
+      "Late-night talk show opener",
+      "Hamlet's famous soliloquy cousin"
+    ]
+  },
+  {
+    "word": "SOLILOQUY",
+    "length": 9,
+    "domain": "literature",
+    "clues": [
+      "Character's private thoughts spoken aloud on stage",
+      "To be, or not to be",
+      "Solo theatrical reflection"
+    ]
+  },
+  {
+    "word": "PLOT",
+    "length": 4,
+    "domain": "literature",
+    "clues": [
+      "Sequence of events driving a story forward",
+      "Small patch of garden ground",
+      "Secret scheme"
+    ]
+  },
+  {
+    "word": "CLIMAX",
+    "length": 6,
+    "domain": "literature",
+    "clues": [
+      "Peak moment of tension in a narrative",
+      "Dramatic turning point",
+      "Crescendo of a story"
+    ]
+  },
+  {
+    "word": "MOTIF",
+    "length": 5,
+    "domain": "literature",
+    "clues": [
+      "Recurring symbol, theme, or musical phrase",
+      "Repeated decorative pattern",
+      "Green light in The Great Gatsby"
+    ]
+  },
+  {
+    "word": "GENRE",
+    "length": 5,
+    "domain": "literature",
+    "clues": [
+      "Distinct category of art, music, or fiction",
+      "Noir, sci-fi, or romance",
+      "French word for kind or type"
+    ]
+  },
+  {
+    "word": "CLASSIC",
+    "length": 7,
+    "domain": "literature",
+    "clues": [
+      "Enduring masterpiece admired across generations",
+      "Timeless style",
+      "Ancient Greek or Roman study"
+    ]
+  },
+  {
+    "word": "MYTHOS",
+    "length": 6,
+    "domain": "literature",
+    "clues": [
+      "Body of interconnected legends and cultural lore",
+      "Shared narrative universe",
+      "Traditional storytelling framework"
+    ]
+  },
+  {
+    "word": "FOLKLORE",
+    "length": 8,
+    "domain": "literature",
+    "clues": [
+      "Traditional tales, proverbs, and customs of a people",
+      "Passed down by word of mouth",
+      "Taylor Swift's 2020 album"
+    ]
+  },
+  {
+    "word": "SAGA",
+    "length": 4,
+    "domain": "literature",
+    "clues": [
+      "Long sweeping tale of heroic deeds or family generations",
+      "Medieval Icelandic prose epic",
+      "Star Wars multi-film story"
+    ]
+  },
+  {
+    "word": "EPIC",
+    "length": 4,
+    "domain": "literature",
+    "clues": [
+      "Grand narrative poem celebrating legendary heroes",
+      "The Odyssey or Mahabharata",
+      "Informally, impressively awesome"
+    ]
+  },
+  {
+    "word": "ELEGY",
+    "length": 5,
+    "domain": "literature",
+    "clues": [
+      "Mournful poem reflecting on loss or memory",
+      "Somber literary lament",
+      "Poetic farewell"
+    ]
+  },
+  {
+    "word": "BARD",
+    "length": 4,
+    "domain": "literature",
+    "clues": [
+      "Traveling poet-singer of Celtic tradition",
+      "Nickname for William Shakespeare",
+      "Lute-strumming storyteller"
+    ]
+  },
+  {
+    "word": "MUSE",
+    "length": 4,
+    "domain": "arts",
+    "clues": [
+      "Mythical goddess inspiring artists and writers",
+      "Ponder thoughtfully",
+      "Creative spark"
+    ]
+  },
+  {
+    "word": "SYMPHONY",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Extended orchestral work in several movements",
+      "Beethoven's Ninth",
+      "Harmonious blend of sounds"
+    ]
+  },
+  {
+    "word": "CONCERTO",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Musical piece showcasing a solo instrument with orchestra",
+      "Vivaldi's Four Seasons format",
+      "Virtuoso's showcase"
+    ]
+  },
+  {
+    "word": "OVERTURE",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Orchestral introduction opening an opera or ballet",
+      "Tchaikovsky's 1812 ___",
+      "Friendly opening proposal"
+    ]
+  },
+  {
+    "word": "PRELUDE",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Short musical piece introducing a larger work",
+      "Chopin's piano miniatures",
+      "Event leading up to something bigger"
+    ]
+  },
+  {
+    "word": "NOCTURNE",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Dreamy musical composition inspired by the night",
+      "Chopin's moonlit piano style",
+      "Twilight painting"
+    ]
+  },
+  {
+    "word": "BALLERINA",
+    "length": 9,
+    "domain": "arts",
+    "clues": [
+      "Lead female dancer in a classical dance company",
+      "Performs pirouettes on pointe",
+      "Degas's favorite studio subject"
+    ]
+  },
+  {
+    "word": "SOPRANO",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Highest classical female singing voice",
+      "Hits the soaring operatic notes",
+      "Small ukulele size"
+    ]
+  },
+  {
+    "word": "TENOR",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "High classical male singing voice",
+      "Luciano Pavarotti's range",
+      "General drift or meaning"
+    ]
+  },
+  {
+    "word": "BARITONE",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Rich male singing voice between bass and tenor",
+      "Deep saxophone variety",
+      "Warm operatic range"
+    ]
+  },
+  {
+    "word": "ALTO",
+    "length": 4,
+    "domain": "arts",
+    "clues": [
+      "Low female choral voice",
+      "Popular middle-sized saxophone",
+      "Palo ___ in California"
+    ]
+  },
+  {
+    "word": "FALSETTO",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Light airy vocal register above normal singing range",
+      "Bee Gees disco trademark",
+      "High-pitched vocal technique"
+    ]
+  },
+  {
+    "word": "VIBRATO",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Warm gentle pulsation in a sustained musical note",
+      "Violinist's trembling finger effect",
+      "Adds shimmer to an opera aria"
+    ]
+  },
+  {
+    "word": "STACCATO",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Musical direction to play each note sharply detached",
+      "Crisp, choppy rhythm",
+      "Rapid tap-tap-tap delivery"
+    ]
+  },
+  {
+    "word": "CRESCENDO",
+    "length": 9,
+    "domain": "arts",
+    "clues": [
+      "Gradual increase in musical loudness",
+      "Building toward a roaring peak",
+      "Italian for growing"
+    ]
+  },
+  {
+    "word": "TEMPO",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "Speed or pace at which a piece of music is played",
+      "Measured in beats per minute",
+      "Rhythm of daily life"
+    ]
+  },
+  {
+    "word": "CADENCE",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Rhythmic flow of a voice or marching steps",
+      "Musical chord progression closing a phrase",
+      "Cyclist's pedaling speed"
+    ]
+  },
+  {
+    "word": "OCTAVE",
+    "length": 6,
+    "domain": "arts",
+    "clues": [
+      "Interval spanning eight musical notes from do to do",
+      "Doubling of pitch frequency",
+      "Range on a keyboard"
+    ]
+  },
+  {
+    "word": "CHORD",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "Three or more musical notes sounded together",
+      "Strike a ___ emotionally",
+      "Line segment across a circle"
+    ]
+  },
+  {
+    "word": "HARMONY",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Pleasing combination of simultaneous musical notes",
+      "Peaceful agreement among people",
+      "Backing vocal blend"
+    ]
+  },
+  {
+    "word": "CELLO",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "Deep, resonant bowed string instrument played seated",
+      "Yo-Yo Ma's instrument",
+      "Rich baritone of the quartet"
+    ]
+  },
+  {
+    "word": "VIOLA",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "Alto string instrument slightly larger than a violin",
+      "Middle voice of a string quartet",
+      "Shakespeare's Twelfth Night twin"
+    ]
+  },
+  {
+    "word": "HARP",
+    "length": 4,
+    "domain": "arts",
+    "clues": [
+      "Triangular stringed instrument plucked with both hands",
+      "National emblem of Ireland",
+      "Keep talking endlessly about one topic"
+    ]
+  },
+  {
+    "word": "FLUTE",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "Slender woodwind played by blowing across a hole",
+      "Tall narrow champagne glass",
+      "Mozart's Magic instrument"
+    ]
+  },
+  {
+    "word": "OBOE",
+    "length": 4,
+    "domain": "arts",
+    "clues": [
+      "Double-reed woodwind that tunes the whole orchestra",
+      "Plaintive duck voice in Peter and the Wolf",
+      "Clear nasal woodwind tone"
+    ]
+  },
+  {
+    "word": "CLARINET",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Single-reed black woodwind prized in jazz and orchestras",
+      "Benny Goodman's swing instrument",
+      "Woody warm range"
+    ]
+  },
+  {
+    "word": "BASSOON",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Tall folded double-reed instrument with a playful low voice",
+      "Grandfather's theme in Peter and the Wolf",
+      "Deepest orchestral woodwind"
+    ]
+  },
+  {
+    "word": "TROMBONE",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Brass instrument whose pitch changes with a long slide",
+      "76 ___s led the big parade",
+      "Rich jazz band horn"
+    ]
+  },
+  {
+    "word": "TUBA",
+    "length": 4,
+    "domain": "arts",
+    "clues": [
+      "Largest, lowest-pitched brass horn in an orchestra",
+      "Oom-pah marching band anchor",
+      "Coiled shining bell"
+    ]
+  },
+  {
+    "word": "BANJO",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "Round drum-headed stringed instrument of bluegrass",
+      "Twangy folk favorite",
+      "Plucked with fingerpicks"
+    ]
+  },
+  {
+    "word": "MANDOLIN",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Small pear-shaped Italian lute with paired strings",
+      "Thin-slicing kitchen gadget",
+      "Bright bluegrass tremolo instrument"
+    ]
+  },
+  {
+    "word": "UKULELE",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Four-stringed Hawaiian instrument with a sunny sound",
+      "Means jumping flea in Hawaiian",
+      "Compact beachside strummer"
+    ]
+  },
+  {
+    "word": "MARIMBA",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Wooden-bar percussion instrument struck with yarn mallets",
+      "Warm resonant xylophone cousin",
+      "Classic phone ringtone"
+    ]
+  },
+  {
+    "word": "CYMBAL",
+    "length": 6,
+    "domain": "arts",
+    "clues": [
+      "Thin bronze disc clashed for dramatic percussion",
+      "Hi-hat or ride on a drum kit",
+      "Crash at the end of a joke"
+    ]
+  },
+  {
+    "word": "BATON",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "Slender wand waved by an orchestra conductor",
+      "Passed between runners in a relay",
+      "Twirled by a drum major"
+    ]
+  },
+  {
+    "word": "PALETTE",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Flat board where a painter mixes colors",
+      "Curated range of hues in a design",
+      "Artist's thumb-holed tray"
+    ]
+  },
+  {
+    "word": "EASEL",
+    "length": 5,
+    "domain": "arts",
+    "clues": [
+      "Three-legged wooden stand holding a painter's work",
+      "Studio tripod",
+      "Presentation flip-chart holder"
+    ]
+  },
+  {
+    "word": "PASTEL",
+    "length": 6,
+    "domain": "arts",
+    "clues": [
+      "Soft chalky crayon or pale gentle color",
+      "Degas's favorite drawing medium",
+      "Easter egg color family"
+    ]
+  },
+  {
+    "word": "CHARCOAL",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Smudgy blackened wood stick for expressive drawing",
+      "Backyard grill fuel",
+      "Deep smoky gray shade"
+    ]
+  },
+  {
+    "word": "WATERCOLOR",
+    "length": 10,
+    "domain": "arts",
+    "clues": [
+      "Translucent paint thinned with water on textured paper",
+      "Delicate washes of pigment",
+      "Plein-air sketchbook favorite"
+    ]
+  },
+  {
+    "word": "PORTRAIT",
+    "length": 8,
+    "domain": "arts",
+    "clues": [
+      "Artistic likeness capturing a person's face and mood",
+      "Mona Lisa is the world's most famous",
+      "Vertical page orientation"
+    ]
+  },
+  {
+    "word": "LANDSCAPE",
+    "length": 9,
+    "domain": "arts",
+    "clues": [
+      "Painting depicting natural scenery like hills and skies",
+      "Horizontal page orientation",
+      "Design a garden yard"
+    ]
+  },
+  {
+    "word": "SCULPTURE",
+    "length": 9,
+    "domain": "arts",
+    "clues": [
+      "Three-dimensional artwork carved in stone or cast in bronze",
+      "Michelangelo's David",
+      "Gallery centerpiece"
+    ]
+  },
+  {
+    "word": "CERAMIC",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Hardened clay ware shaped and baked in a kiln",
+      "Porcelain vase or tile material",
+      "Heat-resistant mug craft"
+    ]
+  },
+  {
+    "word": "ETCHING",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Printmaking method using acid to incise lines on metal",
+      "Rembrandt's mastery",
+      "Fine-line engraving"
+    ]
+  },
+  {
+    "word": "WOODCUT",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Relief print made by carving an image into a timber block",
+      "Classic Japanese ukiyo-e technique",
+      "Bold black-and-white print"
+    ]
+  },
+  {
+    "word": "COLLAGE",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Artwork assembled from pasted paper, photos, and fabric",
+      "Cut-and-paste visual medley",
+      "French for gluing"
+    ]
+  },
+  {
+    "word": "BAROQUE",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Lavish, dramatic 17th-century European art and music style",
+      "Era of Bach, Vivaldi, and Caravaggio",
+      "Ornate and gilded"
+    ]
+  },
+  {
+    "word": "GOTHIC",
+    "length": 6,
+    "domain": "arts",
+    "clues": [
+      "Medieval architecture of pointed arches and stained glass",
+      "Brooding mystery novel mood",
+      "American ___ painting"
+    ]
+  },
+  {
+    "word": "CUBISM",
+    "length": 6,
+    "domain": "arts",
+    "clues": [
+      "Early 20th-century art showing geometric angles at once",
+      "Pioneered by Picasso and Braque",
+      "Fragmented perspective style"
+    ]
+  },
+  {
+    "word": "SURREAL",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Dreamlike and bizarre beyond ordinary logic",
+      "Salvador Dali's melting-clock movement",
+      "Uncannily strange"
+    ]
+  },
+  {
+    "word": "CURATOR",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Specialist who selects and cares for museum collections",
+      "Exhibition organizer",
+      "Tastemaker assembling a playlist"
+    ]
+  },
+  {
+    "word": "ATELIER",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Artist's or fashion designer's creative workshop",
+      "French term for a studio",
+      "Place where masterpieces take shape"
+    ]
+  },
+  {
+    "word": "OVATION",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Enthusiastic prolonged applause from an audience",
+      "Standing tribute after a show",
+      "Roaring theater approval"
+    ]
+  },
+  {
+    "word": "MATINEE",
+    "length": 7,
+    "domain": "arts",
+    "clues": [
+      "Afternoon performance of a play or movie",
+      "Daytime theater showing",
+      "French for morning"
+    ]
+  },
+  {
+    "word": "HEART",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Fist-sized muscular organ pumping blood continuously",
+      "Symbol of love and affection",
+      "Red playing-card suit"
+    ]
+  },
+  {
+    "word": "BRAIN",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Command center of thought, memory, and senses",
+      "Gray matter inside the skull",
+      "Mastermind of a group"
+    ]
+  },
+  {
+    "word": "LUNGS",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Pair of spongy organs drawing in fresh air",
+      "Inflate with every deep breath",
+      "Vocal power source"
+    ]
+  },
+  {
+    "word": "SPINE",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Flexible column of vertebrae supporting your back",
+      "Stiff edge of a hardcover book",
+      "Sharp needle on a cactus"
+    ]
+  },
+  {
+    "word": "SKULL",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Protective bony cranium housing the mind",
+      "Pirate flag symbol with crossbones",
+      "Hamlet's prop for Yorick"
+    ]
+  },
+  {
+    "word": "MUSCLE",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Fibrous tissue that contracts to move your limbs",
+      "Built up in the gym",
+      "Bicep or quadriceps"
+    ]
+  },
+  {
+    "word": "TENDON",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Tough fibrous cord attaching muscle to bone",
+      "Achilles' famous vulnerable spot",
+      "Transfers pulling force"
+    ]
+  },
+  {
+    "word": "LIGAMENT",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Elastic band of tissue stabilizing a joint",
+      "Connects bone to bone",
+      "ACL in the knee"
+    ]
+  },
+  {
+    "word": "SKELETON",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Internal bony framework of the human body",
+      "Halloween costume classic",
+      "___ key opening many locks"
+    ]
+  },
+  {
+    "word": "MARROW",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Soft spongy tissue inside bones producing blood cells",
+      "To the very core of your being",
+      "Rich soup-bone center"
+    ]
+  },
+  {
+    "word": "ARTERY",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Blood vessel carrying oxygen-rich blood from the center",
+      "Major highway corridor in a city",
+      "Pulses with every beat"
+    ]
+  },
+  {
+    "word": "VEIN",
+    "length": 4,
+    "domain": "health",
+    "clues": [
+      "Vessel returning blood back toward the chest",
+      "Thin mineral streak in marble",
+      "Leaf's branching rib"
+    ]
+  },
+  {
+    "word": "PLASMA",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Golden liquid component making up most of blood",
+      "Fourth state of matter in stars",
+      "Donated at medical centers"
+    ]
+  },
+  {
+    "word": "PULSE",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Rhythmic throbbing felt at the wrist or neck",
+      "Keep your finger on the ___",
+      "Edible legume like lentils"
+    ]
+  },
+  {
+    "word": "NERVE",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Slender fiber transmitting electrical signals in the body",
+      "Courage or audacity",
+      "Get on someone's last ___"
+    ]
+  },
+  {
+    "word": "REFLEX",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Instant automatic reaction without conscious thought",
+      "Doctor's rubber hammer knee test",
+      "Quick goalie save"
+    ]
+  },
+  {
+    "word": "RETINA",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Light-sensitive layer at the back of the eye",
+      "Converts images into optic signals",
+      "Apple high-resolution display name"
+    ]
+  },
+  {
+    "word": "CORNEA",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Clear dome-shaped front window of the eye",
+      "Focuses incoming light",
+      "Where a contact lens rests"
+    ]
+  },
+  {
+    "word": "PUPIL",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Dark circular opening at the center of the iris",
+      "Widens in dim light",
+      "Student in a classroom"
+    ]
+  },
+  {
+    "word": "IRIS",
+    "length": 4,
+    "domain": "health",
+    "clues": [
+      "Colored ring surrounding the eye's dark center",
+      "Purple spring garden flower",
+      "Greek goddess of the rainbow"
+    ]
+  },
+  {
+    "word": "EARDRUM",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Thin membrane vibrating in response to sound waves",
+      "Gateway to the middle ear",
+      "Pops during airplane descents"
+    ]
+  },
+  {
+    "word": "COCHLEA",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Spiral snail-shaped organ of hearing in the inner ear",
+      "Translates vibrations into sound",
+      "Named after the Greek word for snail"
+    ]
+  },
+  {
+    "word": "PALATE",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Roof of the mouth separating oral and nasal cavities",
+      "Refined sense of taste",
+      "Cleansed between dinner courses"
+    ]
+  },
+  {
+    "word": "TONGUE",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Muscular organ for tasting, chewing, and speech",
+      "Shoe flap beneath the laces",
+      "Mother ___ native language"
+    ]
+  },
+  {
+    "word": "THROAT",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Passageway linking mouth and nose to lungs and stomach",
+      "Soothed with warm honey tea",
+      "Frog in your ___"
+    ]
+  },
+  {
+    "word": "LARYNX",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Hollow voice box housing the vocal cords",
+      "Located at the top of the windpipe",
+      "Creates speech and song"
+    ]
+  },
+  {
+    "word": "TRACHEA",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Ringed windpipe carrying air down to the chest",
+      "Breathing tube below the voice box",
+      "Splits into two bronchi"
+    ]
+  },
+  {
+    "word": "STOMACH",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "J-shaped organ churning and digesting meals",
+      "Butterflies flutter here when nervous",
+      "Tolerate something unpleasant"
+    ]
+  },
+  {
+    "word": "LIVER",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Largest internal organ filtering toxins from blood",
+      "Produces bile for digestion",
+      "Can regenerate its own tissue"
+    ]
+  },
+  {
+    "word": "KIDNEY",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Pair of bean-shaped organs filtering waste into urine",
+      "Dark red chili bean variety",
+      "Balances body fluids"
+    ]
+  },
+  {
+    "word": "PANCREAS",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Gland producing insulin and digestive enzymes",
+      "Regulates blood sugar levels",
+      "Tucked behind the stomach"
+    ]
+  },
+  {
+    "word": "THYROID",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Butterfly-shaped gland in the neck setting metabolism",
+      "Controls energy and growth hormones",
+      "Needs iodine to function"
+    ]
+  },
+  {
+    "word": "ADRENAL",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Small gland atop each kidney fueling fight-or-flight",
+      "Releases stress hormones in a rush",
+      "Paired endocrine powerhouse"
+    ]
+  },
+  {
+    "word": "HORMONE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Chemical messenger traveling through the bloodstream",
+      "Melatonin or serotonin",
+      "Coordinates body rhythms"
+    ]
+  },
+  {
+    "word": "ENZYME",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Biological protein that speeds up chemical reactions",
+      "Breaks down starch in saliva",
+      "Natural cellular catalyst"
+    ]
+  },
+  {
+    "word": "PROTEIN",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Essential macronutrient built from amino acids",
+      "Found in eggs, beans, and fish",
+      "Repairs muscle fibers"
+    ]
+  },
+  {
+    "word": "VITAMIN",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Essential micronutrient supporting immunity and health",
+      "C in oranges, D from sunshine",
+      "Daily supplement letter"
+    ]
+  },
+  {
+    "word": "CALCIUM",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Mineral strengthening bones and teeth",
+      "Abundant in milk and leafy greens",
+      "Element symbol Ca"
+    ]
+  },
+  {
+    "word": "IRON",
+    "length": 4,
+    "domain": "health",
+    "clues": [
+      "Mineral helping red blood cells carry oxygen",
+      "Appliance for pressing wrinkled shirts",
+      "Golf club type"
+    ]
+  },
+  {
+    "word": "ZINC",
+    "length": 4,
+    "domain": "health",
+    "clues": [
+      "Trace mineral backing immune defense and wound healing",
+      "White mineral sunscreen ingredient",
+      "Element number 30"
+    ]
+  },
+  {
+    "word": "FIBER",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Plant roughage aiding smooth digestion",
+      "Thread spun into cloth",
+      "High-speed optical cable"
+    ]
+  },
+  {
+    "word": "GLUCOSE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Simple sugar serving as the body's primary fuel",
+      "Monitored in blood sugar tests",
+      "Produced by plants in photosynthesis"
+    ]
+  },
+  {
+    "word": "INSULIN",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Hormone helping cells absorb sugar from blood",
+      "Life-saving discovery of 1921",
+      "Secreted after a meal"
+    ]
+  },
+  {
+    "word": "ANTIBODY",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Y-shaped immune protein neutralizing foreign invaders",
+      "Built up after recovery or vaccination",
+      "Body's targeted defender"
+    ]
+  },
+  {
+    "word": "IMMUNE",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Protected against a particular infection",
+      "Unaffected by criticism",
+      "Body's defense system"
+    ]
+  },
+  {
+    "word": "VACCINE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Preventive shot training the body to fight disease",
+      "Edward Jenner pioneered the first",
+      "Seasonal flu protection"
+    ]
+  },
+  {
+    "word": "THERAPY",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Structured treatment aiding physical or mental recovery",
+      "Counseling session",
+      "Retail ___ shopping spree"
+    ]
+  },
+  {
+    "word": "REMEDY",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Medicine or treatment that relieves an ailment",
+      "Chicken soup for a cold",
+      "Correct a problem"
+    ]
+  },
+  {
+    "word": "CAPSULE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Small gelatin shell enclosing measured medicine",
+      "Time ___ buried for the future",
+      "Spacecraft crew pod"
+    ]
+  },
+  {
+    "word": "TABLET",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Compressed solid dose of medicine",
+      "Touchscreen slate computer",
+      "Ancient clay writing slab"
+    ]
+  },
+  {
+    "word": "OINTMENT",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Smooth medicinal salve rubbed onto the skin",
+      "Fly in the ___",
+      "Soothing topical balm"
+    ]
+  },
+  {
+    "word": "BANDAGE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Strip of gauze or cloth wrapping a wound",
+      "First-aid kit essential",
+      "Temporary quick fix"
+    ]
+  },
+  {
+    "word": "SPLINT",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Rigid support immobilizing a sprained or broken limb",
+      "First-aid stabilizer",
+      "Thin wood strip for baskets"
+    ]
+  },
+  {
+    "word": "CRUTCH",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Underarm staff helping an injured person walk",
+      "Relied on too heavily for support",
+      "Paired with a leg cast"
+    ]
+  },
+  {
+    "word": "SURGEON",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Medical specialist performing operations",
+      "Works in an operating theater",
+      "Skilled with a scalpel"
+    ]
+  },
+  {
+    "word": "SCALPEL",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Razor-sharp miniature surgical knife",
+      "Precision operating-room blade",
+      "Symbol of careful editing"
+    ]
+  },
+  {
+    "word": "CLINIC",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Neighborhood medical center for outpatient care",
+      "Hands-on sports training workshop",
+      "Walk-in health office"
+    ]
+  },
+  {
+    "word": "WARD",
+    "length": 4,
+    "domain": "health",
+    "clues": [
+      "Hospital wing dedicated to a specific group of patients",
+      "City voting district",
+      "___ off bad luck"
+    ]
+  },
+  {
+    "word": "TRIAGE",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Rapidly sorting patients by urgency of care",
+      "Emergency room first step",
+      "Prioritizing critical tasks"
+    ]
+  },
+  {
+    "word": "SYMPTOM",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Physical sign indicating an underlying condition",
+      "Fever or cough, for example",
+      "Clue for a diagnosis"
+    ]
+  },
+  {
+    "word": "FEVER",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Elevated body temperature fighting off infection",
+      "Saturday Night ___",
+      "Gold-rush excitement"
+    ]
+  },
+  {
+    "word": "ALLERGY",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Immune overreaction to pollen, peanuts, or pet dander",
+      "Triggers springtime sneezes",
+      "Treated with antihistamines"
+    ]
+  },
+  {
+    "word": "ASTHMA",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Chronic airway condition managed with an inhaler",
+      "Causes wheezing during exertion",
+      "Respiratory sensitivity"
+    ]
+  },
+  {
+    "word": "MIGRAINE",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Intense throbbing headache often paired with light sensitivity",
+      "Severe neurological pain",
+      "Aura warning sign"
+    ]
+  },
+  {
+    "word": "INSOMNIA",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Persistent trouble falling or staying asleep",
+      "Tossing and turning at 3 a.m.",
+      "Counting sheep struggle"
+    ]
+  },
+  {
+    "word": "FATIGUE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Deep physical or mental weariness",
+      "Metal weakening under repeated stress",
+      "Sign you need rest"
+    ]
+  },
+  {
+    "word": "POSTURE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Way you hold your spine while sitting or standing",
+      "Stand up straight advice",
+      "Official stance on an issue"
+    ]
+  },
+  {
+    "word": "STAMINA",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Staying power for prolonged physical effort",
+      "Endurance in the final mile",
+      "Sustained energy reserve"
+    ]
+  },
+  {
+    "word": "AGILITY",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Ability to move swiftly and change direction with ease",
+      "Nimble footwork",
+      "Mental quickness"
+    ]
+  },
+  {
+    "word": "FLEXIBLE",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Able to bend easily without breaking",
+      "Adaptable schedule",
+      "Yoga goal"
+    ]
+  },
+  {
+    "word": "AEROBIC",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Cardio exercise powered by steady oxygen intake",
+      "Running, swimming, or cycling",
+      "Heart-pumping workout"
+    ]
+  },
+  {
+    "word": "CARDIO",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Endurance exercise strengthening the heart and circulation",
+      "Treadmill or jump-rope session",
+      "Short for cardiovascular"
+    ]
+  },
+  {
+    "word": "PILATES",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Low-impact core-strengthening exercise method",
+      "Uses mats or a reformer machine",
+      "Named for its German founder"
+    ]
+  },
+  {
+    "word": "YOGA",
+    "length": 4,
+    "domain": "health",
+    "clues": [
+      "Ancient Indian discipline of breath, poses, and mindfulness",
+      "Downward dog and warrior stance",
+      "Mat-based stretch practice"
+    ]
+  },
+  {
+    "word": "BREATHE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Draw air smoothly into your lungs and exhale",
+      "Calm-down instruction",
+      "Let red wine aerate"
+    ]
+  },
+  {
+    "word": "MEDITATE",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Focus the mind calmly in quiet reflection",
+      "Mindfulness daily habit",
+      "Clear away mental clutter"
+    ]
+  },
+  {
+    "word": "WELLNESS",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Active pursuit of physical and mental thriving",
+      "Holistic self-care",
+      "Spa and nutrition focus"
+    ]
+  },
+  {
+    "word": "HYDRATE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Replenish the body's water levels",
+      "Drink up during a summer hike",
+      "Keep skin moisturized"
+    ]
+  },
+  {
+    "word": "CALORIE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Unit measuring energy provided by food",
+      "Listed in bold on nutrition labels",
+      "Burned on a brisk walk"
+    ]
+  },
+  {
+    "word": "NUTRIENT",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Nourishing substance essential for growth and vitality",
+      "Absorbed from whole foods",
+      "Soil mineral for plants"
+    ]
+  },
+  {
+    "word": "ORGANIC",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Grown without synthetic pesticides or fertilizers",
+      "Carbon-based chemistry",
+      "Developing naturally over time"
+    ]
+  },
+  {
+    "word": "PROBIOTIC",
+    "length": 9,
+    "domain": "health",
+    "clues": [
+      "Beneficial live bacteria supporting gut health",
+      "Found in yogurt, kefir, and kimchi",
+      "Friendly microbiome booster"
+    ]
+  },
+  {
+    "word": "ELBOW",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Hinged joint midway along the arm",
+      "Macaroni pasta shape",
+      "___ grease means hard work"
+    ]
+  },
+  {
+    "word": "WRIST",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Flexible joint connecting hand and forearm",
+      "Where a watch or bracelet sits",
+      "Slap on the ___"
+    ]
+  },
+  {
+    "word": "ANKLE",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Joint linking foot and lower leg",
+      "Easily sprained on uneven trails",
+      "Low-cut sock height"
+    ]
+  },
+  {
+    "word": "KNUCKLE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Bony finger joint that sometimes cracks",
+      "___ down and focus",
+      "Brass ___"
+    ]
+  },
+  {
+    "word": "CLAVICLE",
+    "length": 8,
+    "domain": "health",
+    "clues": [
+      "Slender collarbone linking shoulder and breastbone",
+      "Frequently fractured by cyclists",
+      "Visible above a scoop neck"
+    ]
+  },
+  {
+    "word": "FEMUR",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Longest and strongest bone in the human body",
+      "Thighbone supporting your stride",
+      "Extends from hip to knee"
+    ]
+  },
+  {
+    "word": "RIBCAGE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Curved bony shield protecting the chest organs",
+      "Expands as you inhale",
+      "Twelve pairs of arched bones"
+    ]
+  },
+  {
+    "word": "PELVIS",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Basin-shaped ring of bones supporting the lower spine",
+      "Hip structure",
+      "Connects torso to legs"
+    ]
+  },
+  {
+    "word": "JAWBONE",
+    "length": 7,
+    "domain": "health",
+    "clues": [
+      "Lower facial bone holding the teeth for chewing",
+      "Mandible",
+      "Strongest facial bone"
+    ]
+  },
+  {
+    "word": "SINUS",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Air-filled cavity behind the forehead and cheeks",
+      "Congested during a head cold",
+      "Helps resonate your voice"
+    ]
+  },
+  {
+    "word": "CELL",
+    "length": 4,
+    "domain": "health",
+    "clues": [
+      "Microscopic building block of every living organism",
+      "Honeycomb chamber",
+      "Single box in a spreadsheet"
+    ]
+  },
+  {
+    "word": "TISSUE",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Group of similar cells performing a shared job",
+      "Soft paper for a sneeze",
+      "Delicate gift-wrapping paper"
+    ]
+  },
+  {
+    "word": "GENOME",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Complete set of genetic instructions in an organism",
+      "Mapped in a landmark 2003 project",
+      "DNA blueprint of life"
+    ]
+  },
+  {
+    "word": "BIOPSY",
+    "length": 6,
+    "domain": "health",
+    "clues": [
+      "Small tissue sample examined under a microscope",
+      "Diagnostic lab check",
+      "Routine medical test"
+    ]
+  },
+  {
+    "word": "DONOR",
+    "length": 5,
+    "domain": "health",
+    "clues": [
+      "Generous person giving blood, organs, or charitable funds",
+      "Lifesaving contributor",
+      "Museum patron"
+    ]
+  },
+  {
+    "word": "STADIUM",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Vast open-air arena seating tens of thousands of fans",
+      "Home turf for major league games",
+      "Concert and championship venue"
+    ]
+  },
+  {
+    "word": "REFEREE",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Official blowing the whistle to enforce the rules",
+      "Impartial judge on the pitch",
+      "Striped-shirt arbiter"
+    ]
+  },
+  {
+    "word": "UMPIRE",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Baseball official calling balls, strikes, and outs",
+      "Tennis chair arbiter",
+      "Calls safe or out at home plate"
+    ]
+  },
+  {
+    "word": "CAPTAIN",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Team leader wearing the armband on the field",
+      "Commander of a ship or airliner",
+      "Oh ___ my ___"
+    ]
+  },
+  {
+    "word": "ROOKIE",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "First-year player making a professional debut",
+      "Newcomer learning the ropes",
+      "___ of the Year award"
+    ]
+  },
+  {
+    "word": "VETERAN",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Seasoned pro with years of match experience",
+      "Former member of the armed forces",
+      "Calm under playoff pressure"
+    ]
+  },
+  {
+    "word": "PLAYOFF",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Postseason knockout tournament deciding the champion",
+      "Win-or-go-home series",
+      "Tiebreaker round"
+    ]
+  },
+  {
+    "word": "DERBY",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Fierce local rivalry match between neighboring clubs",
+      "Kentucky's famous May horse race",
+      "Rounded bowler hat"
+    ]
+  },
+  {
+    "word": "PENALTY",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Punishment kick or yardage loss for a foul",
+      "High-drama soccer shootout",
+      "Late-payment fee"
+    ]
+  },
+  {
+    "word": "OFFSIDE",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Infraction for getting ahead of the last defender",
+      "Flagged by the linesman",
+      "Early jump across the line of scrimmage"
+    ]
+  },
+  {
+    "word": "DRIBBLE",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Bounce a basketball or tap a soccer ball downfield",
+      "Quick footwork past a defender",
+      "Trickle slowly from a spout"
+    ]
+  },
+  {
+    "word": "VOLLEY",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Strike a ball cleanly before it touches the ground",
+      "Rapid exchange of shots",
+      "Tennis net play"
+    ]
+  },
+  {
+    "word": "SERVE",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Opening shot that puts a tennis or volleyball in play",
+      "Bring dinner to the table",
+      "Ace is an unreturnable one"
+    ]
+  },
+  {
+    "word": "RALLY",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Extended back-and-forth exchange over the net",
+      "Dramatic late-game comeback",
+      "Cross-country motorsport race"
+    ]
+  },
+  {
+    "word": "HURDLE",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Lightweight barrier leaped by track sprinters",
+      "Obstacle to overcome",
+      "110-meter Olympic event"
+    ]
+  },
+  {
+    "word": "JAVELIN",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Slender aerodynamic spear thrown for distance",
+      "Ancient track-and-field event",
+      "Launched after a brisk runway sprint"
+    ]
+  },
+  {
+    "word": "DISCUS",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Heavy circular plate spun and hurled across a field",
+      "Classic Greek statue pose",
+      "Track-and-field throwing event"
+    ]
+  },
+  {
+    "word": "POLEVAULT",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Track event launching athletes over a towering bar",
+      "Requires a flexible fiberglass shaft",
+      "Soaring stadium spectacle"
+    ]
+  },
+  {
+    "word": "SPRINT",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "All-out dash over a short distance",
+      "100-meter Olympic highlight",
+      "Two-week agile work cycle"
+    ]
+  },
+  {
+    "word": "RELAY",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Four-runner team race passing a handheld tube",
+      "Pass along a message",
+      "Electrical switch"
+    ]
+  },
+  {
+    "word": "SLALOM",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Zigzag alpine ski race weaving around gates",
+      "Fast-turning kayak course",
+      "Norwegian word for sloping track"
+    ]
+  },
+  {
+    "word": "MOGUL",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Snowy bump sculpted on a steep ski slope",
+      "Powerful business tycoon",
+      "Freestyle skiing challenge"
+    ]
+  },
+  {
+    "word": "GLIDE",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Move smoothly across ice or air without effort",
+      "Soar on thermal currents",
+      "Effortless skating stride"
+    ]
+  },
+  {
+    "word": "PADDLE",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Flat-bladed oar propelling a canoe or kayak",
+      "Table tennis racket",
+      "Doggy-___ swim stroke"
+    ]
+  },
+  {
+    "word": "KAYAK",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Sleek covered boat propelled with a double-bladed oar",
+      "Palindrome watercraft",
+      "Navigates whitewater rapids"
+    ]
+  },
+  {
+    "word": "CANOE",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Open narrow boat pointed at both ends",
+      "Classic summer-camp lake craft",
+      "Portaged between wilderness ponds"
+    ]
+  },
+  {
+    "word": "YACHT",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Sleek pleasure vessel built for cruising or racing",
+      "Harbor marina showpiece",
+      "America's Cup sailboat"
+    ]
+  },
+  {
+    "word": "REGATTA",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Organized series of boat or sailboat races",
+      "Henley Royal summer classic",
+      "Colorful fleet competition"
+    ]
+  },
+  {
+    "word": "SNORKEL",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Curved breathing tube for floating face-down at sea",
+      "Reef-watching vacation gear",
+      "Pairs with fins and a mask"
+    ]
+  },
+  {
+    "word": "SCUBA",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Underwater diving using a compressed-air tank",
+      "Acronym for self-contained breathing gear",
+      "Explores shipwrecks and reefs"
+    ]
+  },
+  {
+    "word": "PARAGLIDE",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Soar off a mountainside beneath a fabric wing",
+      "Foot-launched free-flight sport",
+      "Ride warm ridge currents"
+    ]
+  },
+  {
+    "word": "BOULDER",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Climb short rock routes without ropes or harnesses",
+      "Massive rounded stone",
+      "Colorado outdoor town"
+    ]
+  },
+  {
+    "word": "BELAY",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Anchor a climbing rope to catch a partner's fall",
+      "Essential rock-wall safety skill",
+      "Nautical command to stop"
+    ]
+  },
+  {
+    "word": "CARABINER",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Spring-gated metal loop clipping climbing gear together",
+      "Handy backpack keychain clip",
+      "Mountaineer's quick link"
+    ]
+  },
+  {
+    "word": "HIKING",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Long scenic walk along forest or mountain trails",
+      "Boots and backpack pastime",
+      "Weekend summit pursuit"
+    ]
+  },
+  {
+    "word": "CAMPING",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Sleeping outdoors under canvas and stars",
+      "Campfire and s'mores getaway",
+      "Pitching a tent in the woods"
+    ]
+  },
+  {
+    "word": "TRAIL",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Winding dirt path through woods or ridges",
+      "Leave footprints behind",
+      "Follow closely in a race"
+    ]
+  },
+  {
+    "word": "BINOCULAR",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Dual-lens optical viewer bringing distant birds close",
+      "Stadium and safari essential",
+      "Look through two eyepieces"
+    ]
+  },
+  {
+    "word": "FISHING",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Casting a line into a lake or stream for a catch",
+      "Patient riverside pastime",
+      "___ for compliments"
+    ]
+  },
+  {
+    "word": "ANGLER",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Person who casts a rod and reel for sport",
+      "Fly-casting stream enthusiast",
+      "Deep-sea lantern-bearing fish"
+    ]
+  },
+  {
+    "word": "BOWLING",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Rolling a heavy ball down a wooden lane at ten pins",
+      "Strikes and spares pastime",
+      "Alley night with rental shoes"
+    ]
+  },
+  {
+    "word": "BILLIARDS",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Cue-stick game played on a green felt table",
+      "Pool and snooker family",
+      "Bank shots and pockets"
+    ]
+  },
+  {
+    "word": "SNOOKER",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Precision British cue sport with 15 red balls",
+      "Played on a 12-foot baize table",
+      "Leave an opponent trapped behind a ball"
+    ]
+  },
+  {
+    "word": "DARTS",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Pub game aiming feathered missiles at a cork board",
+      "180 is a perfect three-throw score",
+      "Double-twenty bullseye challenge"
+    ]
+  },
+  {
+    "word": "CROQUET",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Lawn game knocking wooden balls through wire hoops",
+      "Played with mallets in Alice in Wonderland",
+      "Garden party classic"
+    ]
+  },
+  {
+    "word": "BOCCE",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Italian lawn bowling aiming close to a small target ball",
+      "Relaxed park-afternoon game",
+      "Roll closest to the pallino"
+    ]
+  },
+  {
+    "word": "BADMINTON",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Fast racket sport volleying a feathered shuttlecock",
+      "Backyard picnic net game",
+      "High-speed Olympic indoor rally"
+    ]
+  },
+  {
+    "word": "SQUASH",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "High-speed racket game played inside a four-walled court",
+      "Autumn gourd like butternut",
+      "Press flat"
+    ]
+  },
+  {
+    "word": "LACROSSE",
+    "length": 8,
+    "domain": "sports",
+    "clues": [
+      "Field sport catching and firing a ball with netted sticks",
+      "Originating with Indigenous North Americans",
+      "Fast-paced turf game"
+    ]
+  },
+  {
+    "word": "RUGBY",
+    "length": 5,
+    "domain": "sports",
+    "clues": [
+      "Full-contact oval-ball sport with scrums and tries",
+      "Played without pads or forward passes",
+      "English school where it began"
+    ]
+  },
+  {
+    "word": "POLO",
+    "length": 4,
+    "domain": "sports",
+    "clues": [
+      "Team sport played on horseback with long mallets",
+      "Water ___ in a deep pool",
+      "Collared short-sleeve shirt"
+    ]
+  },
+  {
+    "word": "CURLING",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Olympic ice sport sliding heavy granite stones to a target",
+      "Teammates sweep vigorously with brooms",
+      "Roaring game from Scotland"
+    ]
+  },
+  {
+    "word": "LUGE",
+    "length": 4,
+    "domain": "sports",
+    "clues": [
+      "High-speed winter sled raced feet-first on an icy track",
+      "Single or doubles sliding event",
+      "Aerodynamic supine dash"
+    ]
+  },
+  {
+    "word": "BOBSLED",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Steerable team sleigh hurtling down a banked ice chute",
+      "Cool Runnings Jamaican Olympic event",
+      "Two- or four-person winter rocket"
+    ]
+  },
+  {
+    "word": "BIATHLON",
+    "length": 8,
+    "domain": "sports",
+    "clues": [
+      "Winter race pairing cross-country skiing with rifle shooting",
+      "Demands calm breathing after a steep climb",
+      "Two-discipline Olympic contest"
+    ]
+  },
+  {
+    "word": "TRIATHLON",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Endurance race combining swimming, cycling, and running",
+      "Ironman ultimate challenge",
+      "Three-stage athletic test"
+    ]
+  },
+  {
+    "word": "DECATHLON",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Ten-event track-and-field test of all-around athleticism",
+      "Spans two grueling days",
+      "Crowns the world's greatest athlete"
+    ]
+  },
+  {
+    "word": "GYMNAST",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "Agile athlete performing flips on rings, beam, or vault",
+      "Scores on precision and grace",
+      "Chalk-dusted bar specialist"
+    ]
+  },
+  {
+    "word": "TRAPEZE",
+    "length": 7,
+    "domain": "sports",
+    "clues": [
+      "High-flying swinging bar hung by ropes under a big top",
+      "Daring aerialist apparatus",
+      "Circus vaulting swing"
+    ]
+  },
+  {
+    "word": "KARATE",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Okinawan martial art focusing on crisp strikes and blocks",
+      "Means empty hand in Japanese",
+      "Black-belt discipline"
+    ]
+  },
+  {
+    "word": "JUDO",
+    "length": 4,
+    "domain": "sports",
+    "clues": [
+      "Japanese martial art emphasizing throws and leverage",
+      "Means the gentle way",
+      "Olympic grappling sport"
+    ]
+  },
+  {
+    "word": "TAEKWONDO",
+    "length": 9,
+    "domain": "sports",
+    "clues": [
+      "Korean martial art renowned for dynamic high kicks",
+      "Olympic sparring discipline",
+      "Way of foot and fist"
+    ]
+  },
+  {
+    "word": "AIKIDO",
+    "length": 6,
+    "domain": "sports",
+    "clues": [
+      "Defensive Japanese martial art redirecting an opponent's force",
+      "Flowing circular wrist locks",
+      "Way of harmonious spirit"
+    ]
+  },
+  {
+    "word": "CHECKERS",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Classic red-and-black diagonal jumping board game",
+      "King me! tabletop favorite",
+      "Draughts in Britain"
+    ]
+  },
+  {
+    "word": "MAHJONG",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Four-player Chinese tile game of winds, dragons, and sets",
+      "Clacking ivory or bamboo tiles",
+      "Also a popular solitaire matching puzzle"
+    ]
+  },
+  {
+    "word": "SCRABBLE",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Word-building board game scoring triple-letter tiles",
+      "Q and Z are worth ten points here",
+      "Crossword cousin on a tabletop"
+    ]
+  },
+  {
+    "word": "SOLITAIRE",
+    "length": 9,
+    "domain": "leisure",
+    "clues": [
+      "Single-player card game building four suited stacks",
+      "Classic computer-break pastime",
+      "Single-gem engagement ring"
+    ]
+  },
+  {
+    "word": "CRIBBAGE",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Card game scored by moving tiny pegs along a wooden board",
+      "Fifteens and runs add up fast",
+      "Traditional pub two-player game"
+    ]
+  },
+  {
+    "word": "PINBALL",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Arcade cabinet game keeping a silver steel ball in play",
+      "Flippers, bumpers, and tilt warnings",
+      "The Who's wizard rock anthem"
+    ]
+  },
+  {
+    "word": "ARCADE",
+    "length": 6,
+    "domain": "leisure",
+    "clues": [
+      "Hall glowing with classic coin-op video games",
+      "Covered walkway lined with arched shops",
+      "Retro joystick hangout"
+    ]
+  },
+  {
+    "word": "KNITTING",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Interlocking yarn loops with two pointed needles",
+      "Cozy scarf-making craft",
+      "Purl and cast-on hobby"
+    ]
+  },
+  {
+    "word": "CROCHET",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Yarn craft using a single hooked needle",
+      "Granny squares and amigurumi",
+      "French for small hook"
+    ]
+  },
+  {
+    "word": "QUILTING",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Stitching layered fabric patches into a warm heirloom cover",
+      "Geometric sewing bee craft",
+      "Patchwork blanket artistry"
+    ]
+  },
+  {
+    "word": "WHITTLE",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Carve small shapes from a stick using a pocketknife",
+      "Porch-side woodcraft",
+      "Gradually trim down a list"
+    ]
+  },
+  {
+    "word": "GARDENING",
+    "length": 9,
+    "domain": "leisure",
+    "clues": [
+      "Tending soil, seeds, and blooms in backyard beds",
+      "Green-thumb weekend therapy",
+      "Growing homegrown tomatoes"
+    ]
+  },
+  {
+    "word": "BIRDWATCH",
+    "length": 9,
+    "domain": "leisure",
+    "clues": [
+      "Spotting and logging wild feathered species in nature",
+      "Binoculars and field guide hobby",
+      "Dawn-chorus outdoor pastime"
+    ]
+  },
+  {
+    "word": "STARGAZE",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Scan the dark night sky for constellations and planets",
+      "Backyard telescope pastime",
+      "Daydream looking upward"
+    ]
+  },
+  {
+    "word": "PICNIC",
+    "length": 6,
+    "domain": "leisure",
+    "clues": [
+      "Casual outdoor meal spread on a plaid blanket",
+      "Park basket lunch",
+      "No ___ means a tough task"
+    ]
+  },
+  {
+    "word": "BONFIRE",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Large blazing outdoor fire for autumn gatherings",
+      "Beach-night marshmallow roaster",
+      "Celebratory flame"
+    ]
+  },
+  {
+    "word": "HAMMOCK",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Woven sling suspended between two shady trees",
+      "Ultimate lazy-afternoon nap spot",
+      "Backyard swaying bed"
+    ]
+  },
+  {
+    "word": "CARNIVAL",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Festive fair of Ferris wheels, rides, and cotton candy",
+      "Pre-Lenten Rio street parade",
+      "Midway games and bright lights"
+    ]
+  },
+  {
+    "word": "FESTIVAL",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Multi-day celebration of music, film, or local harvest",
+      "Outdoor summer concert gathering",
+      "Cultural street party"
+    ]
+  },
+  {
+    "word": "PARADE",
+    "length": 6,
+    "domain": "leisure",
+    "clues": [
+      "Colorful procession of floats and marching bands",
+      "Don't rain on my ___",
+      "Holiday avenue spectacle"
+    ]
+  },
+  {
+    "word": "FIREWORK",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Explosive skyward display bursting in shimmering colors",
+      "New Year's Eve midnight bloom",
+      "Sparkling pyrotechnic show"
+    ]
+  },
+  {
+    "word": "KITE",
+    "length": 4,
+    "domain": "leisure",
+    "clues": [
+      "Lightweight frame flown high on a string in the breeze",
+      "Windy park pastime",
+      "Graceful forked-tail raptor"
+    ]
+  },
+  {
+    "word": "FRISBEE",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Spinning plastic disc tossed across a sunny lawn",
+      "Ultimate team sport",
+      "Dog's favorite park catch"
+    ]
+  },
+  {
+    "word": "SKATE",
+    "length": 5,
+    "domain": "leisure",
+    "clues": [
+      "Glide smoothly on bladed boots or four small wheels",
+      "Roller rink or frozen pond fun",
+      "Flat diamond-shaped sea ray"
+    ]
+  },
+  {
+    "word": "BICYCLE",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Two-wheeled human-powered ride with pedals and chain",
+      "Tour de France machine",
+      "Eco-friendly city commuter"
+    ]
+  },
+  {
+    "word": "SCOOTER",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Kick-propelled two-wheeler with a standing deck",
+      "Vespa city ride",
+      "Zippy sidewalk commuter"
+    ]
+  },
+  {
+    "word": "TRAMPOLINE",
+    "length": 10,
+    "domain": "leisure",
+    "clues": [
+      "Taut spring-ringed canvas mat for high-flying bounces",
+      "Backyard gravity-defying fun",
+      "Olympic acrobatic event"
+    ]
+  },
+  {
+    "word": "SWINGSET",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Playground frame with hanging seats to pump skyward",
+      "Backyard childhood staple",
+      "Back-and-forth park favorite"
+    ]
+  },
+  {
+    "word": "SEESAW",
+    "length": 6,
+    "domain": "leisure",
+    "clues": [
+      "Pivoting playground plank rising and falling in turns",
+      "Teeter-totter",
+      "Back-and-forth close game"
+    ]
+  },
+  {
+    "word": "CAROUSEL",
+    "length": 8,
+    "domain": "leisure",
+    "clues": [
+      "Rotating fairground ride of painted wooden horses",
+      "Airport baggage conveyor",
+      "Merry-go-round"
+    ]
+  },
+  {
+    "word": "COASTER",
+    "length": 7,
+    "domain": "leisure",
+    "clues": [
+      "Thrilling amusement park track of loops and steep drops",
+      "Cork disc protecting a table from wet glasses",
+      "Wooden boardwalk classic"
+    ]
+  },
+  {
+    "word": "TANDEM",
+    "length": 6,
+    "domain": "leisure",
+    "clues": [
+      "Bicycle built with two seats and pedals in a line",
+      "Working closely together",
+      "One right behind the other"
+    ]
+  },
+  {
+    "word": "JIGSAW",
+    "length": 6,
+    "domain": "leisure",
+    "clues": [
+      "Interlocking cardboard picture puzzle of 1,000 pieces",
+      "Start with the flat border edges",
+      "Curved-blade power saw"
+    ]
+  },
+  {
+    "word": "CROSSWORD",
+    "length": 9,
+    "domain": "leisure",
+    "clues": [
+      "Grid of intersecting across and down word clues",
+      "Sunday newspaper ink ritual",
+      "The very game you are playing"
+    ]
+  },
+  {
+    "word": "ZEPHYR",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Gentle, mild breeze blowing from the west",
+      "Soft poetic wind",
+      "Named for the Greek god of the west wind"
+    ]
+  },
+  {
+    "word": "QUINTET",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Musical ensemble of five performers",
+      "Basketball starting lineup",
+      "Group of five"
+    ]
+  },
+  {
+    "word": "PARADOX",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Seemingly contradictory statement that proves true",
+      "This sentence is false",
+      "Mind-bending logical puzzle"
+    ]
+  },
+  {
+    "word": "LABYRINTH",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Intricate maze of winding corridors and dead ends",
+      "Home of the mythical Minotaur",
+      "Complex puzzle path"
+    ]
+  },
+  {
+    "word": "ENIGMA",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Person or thing that is mysterious and hard to fathom",
+      "Famous WWII cipher machine",
+      "Baffling riddle"
+    ]
+  },
+  {
+    "word": "MIRAGE",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Shimmering optical illusion of water on a hot road",
+      "Desert heat hallucination",
+      "Something alluring yet unreal"
+    ]
+  },
+  {
+    "word": "SPECTRUM",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Continuous band of colors revealed through glass",
+      "Broad range of related ideas",
+      "Visible light scale"
+    ]
+  },
+  {
+    "word": "PENDULUM",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Hanging weight swinging steadily back and forth",
+      "Keeps time in a grandfather clock",
+      "Swing of public opinion"
+    ]
+  },
+  {
+    "word": "HOURGLASS",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Twin glass bulbs measuring time with trickling sand",
+      "Board-game turn timer",
+      "Classic pinched-waist silhouette"
+    ]
+  },
+  {
+    "word": "SUNDIAL",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Ancient stone timepiece casting a shadow across numerals",
+      "Garden courtyard clock",
+      "Only works when skies are clear"
+    ]
+  },
+  {
+    "word": "ALMANAC",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Annual book of weather forecasts, tides, and facts",
+      "Poor Richard's famous publication",
+      "Farmer's seasonal reference"
+    ]
+  },
+  {
+    "word": "LEXICON",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Complete vocabulary of a language or field",
+      "Scholarly wordbook",
+      "Personal mental dictionary"
+    ]
+  },
+  {
+    "word": "ACROSTIC",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Poem whose first letters spell out a hidden message",
+      "Clever wordplay puzzle",
+      "Vertical secret word"
+    ]
+  },
+  {
+    "word": "ANAGRAM",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Word formed by rearranging the letters of another",
+      "LISTEN and SILENT are a pair",
+      "Scramble puzzle favorite"
+    ]
+  },
+  {
+    "word": "PALINDROME",
+    "length": 10,
+    "domain": "classic",
+    "clues": [
+      "Word or phrase reading identically backward and forward",
+      "RACECAR or LEVEL",
+      "Symmetric wordplay gem"
+    ]
+  },
+  {
+    "word": "SYNONYM",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Word sharing the same meaning as another",
+      "Thesaurus entry",
+      "Happy and joyful, for instance"
+    ]
+  },
+  {
+    "word": "ANTONYM",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Word meaning the exact opposite of another",
+      "Hot and cold, for instance",
+      "Contrast pair in vocabulary"
+    ]
+  },
+  {
+    "word": "IDIOM",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Colorful expression whose meaning transcends literal words",
+      "Break a leg or spill the beans",
+      "Everyday figure of speech"
+    ]
+  },
+  {
+    "word": "PROVERB",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Brief traditional saying offering practical wisdom",
+      "A stitch in time saves nine",
+      "Folk adage"
+    ]
+  },
+  {
+    "word": "MAXIM",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Short pithy rule of conduct or general truth",
+      "Guiding principle",
+      "Crisp aphorism"
+    ]
+  },
+  {
+    "word": "EPIGRAM",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Brief, witty, and pointed satirical remark",
+      "Oscar Wilde's conversational weapon",
+      "Clever two-line verse"
+    ]
+  },
+  {
+    "word": "EUPHEMISM",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Polite indirect phrase softening a blunt truth",
+      "Letting someone go instead of firing",
+      "Gentle figure of speech"
+    ]
+  },
+  {
+    "word": "HYPERBOLE",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Wild intentional exaggeration for dramatic effect",
+      "I told you a million times!",
+      "Over-the-top rhetoric"
+    ]
+  },
+  {
+    "word": "OXYMORON",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Two contradictory words paired together for effect",
+      "Deafening silence or jumbo shrimp",
+      "Bittersweet figure of speech"
+    ]
+  },
+  {
+    "word": "ACRONYM",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Word formed from the initial letters of a phrase",
+      "LASER and RADAR are famous ones",
+      "Pronounceable abbreviation"
+    ]
+  },
+  {
+    "word": "MONIKER",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Familiar nickname or stage name",
+      "Playful handle",
+      "Informal personal label"
+    ]
+  },
+  {
+    "word": "PSEUDONYM",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Fictitious pen name used by an author",
+      "Mark Twain for Samuel Clemens",
+      "Creative alias"
+    ]
+  },
+  {
+    "word": "ALIAS",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Assumed identity or alternate name",
+      "Known as, in Latin",
+      "Undercover spy's cover name"
+    ]
+  },
+  {
+    "word": "VIGNETTE",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Brief, evocative literary sketch or scene",
+      "Softly faded photo border",
+      "Snapshot moment"
+    ]
+  },
+  {
+    "word": "TABLEAU",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Striking frozen scene arranged like a living painting",
+      "Dramatic stage picture",
+      "Card layout in solitaire"
+    ]
+  },
+  {
+    "word": "PANORAMA",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Wide unbroken sweep of a scenic view",
+      "Smartphone wide-angle photo mode",
+      "360-degree mountain vista"
+    ]
+  },
+  {
+    "word": "DIORAMA",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Miniature three-dimensional scene built inside a box",
+      "Natural history museum display",
+      "Classic shoebox school project"
+    ]
+  },
+  {
+    "word": "SILHOUETTE",
+    "length": 10,
+    "domain": "classic",
+    "clues": [
+      "Dark outlined profile seen against a bright backdrop",
+      "Sunset shadow shape",
+      "Cut-paper portrait art"
+    ]
+  },
+  {
+    "word": "PATINA",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Soft greenish sheen aging gracefully on bronze or copper",
+      "Warm glow of well-loved antique wood",
+      "Surface luster of age"
+    ]
+  },
+  {
+    "word": "FILIGREE",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Delicate ornamental lacework of fine gold or silver wire",
+      "Intricate jewelry scrollwork",
+      "Lacy decorative border"
+    ]
+  },
+  {
+    "word": "ARABESQUE",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Flowing intertwined floral scroll design",
+      "Graceful one-legged ballet pose",
+      "Debussy's shimmering piano piece"
+    ]
+  },
+  {
+    "word": "TAPESTRY",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Heavy handwoven wall hanging depicting rich scenes",
+      "Bayeux medieval textile",
+      "Rich interwoven history"
+    ]
+  },
+  {
+    "word": "BROCADE",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Richly woven silk fabric with raised metallic patterns",
+      "Opulent drapery textile",
+      "Regal jacquard weave"
+    ]
+  },
+  {
+    "word": "CASHMERE",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Ultra-soft wool combed from Himalayan goats",
+      "Cozy luxury sweater knit",
+      "Named after the Kashmir region"
+    ]
+  },
+  {
+    "word": "CORDUROY",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Durable ribbed cotton fabric with velvety ridges",
+      "Classic autumn jacket material",
+      "Groomed morning ski-slope pattern"
+    ]
+  },
+  {
+    "word": "GINGHAM",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Crisp checkered cotton cloth often in red and white",
+      "Picnic tablecloth classic",
+      "Dorothy's Kansas dress pattern"
+    ]
+  },
+  {
+    "word": "TARTAN",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Crisscrossing plaid wool pattern of Scottish clans",
+      "Traditional kilt weave",
+      "Checkered Highland cloth"
+    ]
+  },
+  {
+    "word": "PAISLEY",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Swirling teardrop-shaped decorative textile print",
+      "Classic bandana motif",
+      "Named for a Scottish weaving town"
+    ]
+  },
+  {
+    "word": "INDIGO",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Deep rich blue-violet dye coloring classic denim",
+      "Rainbow hue between blue and violet",
+      "Plant-derived natural pigment"
+    ]
+  },
+  {
+    "word": "CRIMSON",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Rich, deep purplish-red shade",
+      "Harvard University's signature color",
+      "Autumn maple hue"
+    ]
+  },
+  {
+    "word": "SCARLET",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Brilliant vivid red with a hint of orange",
+      "Hawthorne's famous embroidered letter",
+      "Bright cardinal feather hue"
+    ]
+  },
+  {
+    "word": "CERULEAN",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Clear, serene sky-blue color",
+      "Bright Mediterranean sea shade",
+      "Famous Devil Wears Prada sweater hue"
+    ]
+  },
+  {
+    "word": "COBALT",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Intense deep royal blue pigment",
+      "Element used in rechargeable batteries",
+      "Rich stained-glass shade"
+    ]
+  },
+  {
+    "word": "VERMILION",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Brilliant scarlet-orange pigment prized by painters",
+      "Classic Chinese lacquer red",
+      "Cinnabar mineral hue"
+    ]
+  },
+  {
+    "word": "OCHRE",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Warm earthy yellow-brown mineral pigment",
+      "Prehistoric cave-painting color",
+      "Sun-baked Tuscan plaster tone"
+    ]
+  },
+  {
+    "word": "CHARTREUSE",
+    "length": 10,
+    "domain": "classic",
+    "clues": [
+      "Vibrant yellow-green hue named for a French liqueur",
+      "Electric lime-gold color",
+      "Crafted by Carthusian monks"
+    ]
+  },
+  {
+    "word": "MAGENTA",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Vivid purplish-pink ink in color printers",
+      "The M in CMYK",
+      "Bright fuchsia cousin"
+    ]
+  },
+  {
+    "word": "TURQUOISE",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Opaque blue-green gemstone prized in Southwest jewelry",
+      "Tropical shallow-water hue",
+      "December birthstone"
+    ]
+  },
+  {
+    "word": "AMETHYST",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Violet variety of quartz treasured in rings",
+      "February birthstone",
+      "Royal purple crystal"
+    ]
+  },
+  {
+    "word": "SAPPHIRE",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Deep velvety blue precious gemstone",
+      "September birthstone",
+      "Scratch-resistant watch crystal"
+    ]
+  },
+  {
+    "word": "TOPAZ",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Warm golden-amber or icy-blue gemstone",
+      "November birthstone",
+      "Sparkling mineral prism"
+    ]
+  },
+  {
+    "word": "GARNET",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Deep pomegranate-red gemstone",
+      "January birthstone",
+      "Named after the Latin word for seed"
+    ]
+  },
+  {
+    "word": "OPAL",
+    "length": 4,
+    "domain": "classic",
+    "clues": [
+      "Iridescent gem flashing shifting rainbows inside",
+      "October birthstone",
+      "Australia's national gemstone"
+    ]
+  },
+  {
+    "word": "PEARL",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Lustrous smooth sphere formed inside an oyster",
+      "June birthstone",
+      "___ of wisdom"
+    ]
+  },
+  {
+    "word": "JADE",
+    "length": 4,
+    "domain": "classic",
+    "clues": [
+      "Smooth green ornamental stone revered in East Asia",
+      "Carved into lucky pendants",
+      "Hardy succulent houseplant"
+    ]
+  },
+  {
+    "word": "ONYX",
+    "length": 4,
+    "domain": "classic",
+    "clues": [
+      "Sleek jet-black banded stone used in cameos",
+      "Polished tuxedo cufflink gem",
+      "Deep obsidian-like mineral"
+    ]
+  },
+  {
+    "word": "OBSIDIAN",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Glossy black volcanic glass formed from rapidly cooled lava",
+      "Ancient razor-sharp arrowhead rock",
+      "Minecraft portal block"
+    ]
+  },
+  {
+    "word": "GRANITE",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Speckled hard igneous rock prized for countertops",
+      "Yosemite's Half Dome stone",
+      "Take something for ___d (sound-alike)"
+    ]
+  },
+  {
+    "word": "BASALT",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Dark volcanic rock forming hexagonal coastal columns",
+      "Giant's Causeway stone",
+      "Covers most of the ocean floor"
+    ]
+  },
+  {
+    "word": "LIMESTONE",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Pale sedimentary rock formed from ancient marine shells",
+      "Carved into caves and monuments",
+      "Source of garden lime"
+    ]
+  },
+  {
+    "word": "SANDSTONE",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Warm layered rock sculpted into desert arches",
+      "Classic brownstone building material",
+      "Pressed ancient beach grains"
+    ]
+  },
+  {
+    "word": "SLATE",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Fine-grained dark gray rock split into roof tiles",
+      "Clean ___ fresh start",
+      "Old-fashioned classroom writing board"
+    ]
+  },
+  {
+    "word": "ALABASTER",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Smooth, translucent white carved stone",
+      "Classic lamp-shade mineral",
+      "Poetic word for snowy pale"
+    ]
+  },
+  {
+    "word": "PORCELAIN",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Delicate translucent white ceramic fired at high heat",
+      "Fine tea-set china",
+      "Ming vase material"
+    ]
+  },
+  {
+    "word": "PEWTER",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Soft silvery-gray tin alloy used for vintage tankards",
+      "Colonial tableware metal",
+      "Muted metallic gray shade"
+    ]
+  },
+  {
+    "word": "BRASS",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Bright gold-colored alloy of copper and zinc",
+      "Trumpets and tubas section",
+      "Top ___ senior executives"
+    ]
+  },
+  {
+    "word": "NICKEL",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Silvery US five-cent coin",
+      "Corrosion-resistant metal element",
+      "Plugged ___ worthless thing"
+    ]
+  },
+  {
+    "word": "TITANIUM",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Ultra-strong lightweight metal used in aircraft and frames",
+      "Named for the Greek Titans",
+      "Element symbol Ti"
+    ]
+  },
+  {
+    "word": "PLATINUM",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Rare silvery-white metal more precious than gold",
+      "Award for a million albums sold",
+      "Catalytic converter element"
+    ]
+  },
+  {
+    "word": "MERCURY",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Liquid silvery metal once used inside thermometers",
+      "Smallest, innermost solar planet",
+      "Swift winged Roman messenger"
+    ]
+  },
+  {
+    "word": "SOLSTICE",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Longest or shortest daylight day of the year",
+      "June or December astronomical turning point",
+      "Latin for sun standing still"
+    ]
+  },
+  {
+    "word": "EQUINOX",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Twice-yearly day when daylight and night are equal",
+      "Marks the start of spring or autumn",
+      "March and September balance point"
+    ]
+  },
+  {
+    "word": "ZENITH",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Point in the sky directly overhead",
+      "Absolute peak of success or power",
+      "Opposite of nadir"
+    ]
+  },
+  {
+    "word": "NADIR",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Lowest point of a cycle or fortunes",
+      "Point on the celestial sphere straight underfoot",
+      "Opposite of zenith"
+    ]
+  },
+  {
+    "word": "TWILIGHT",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Soft glowing sky just after sunset or before dawn",
+      "Dusk's magic hour",
+      "The ___ Zone classic TV series"
+    ]
+  },
+  {
+    "word": "DAYBREAK",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "First pale blush of morning light on the horizon",
+      "Crack of dawn",
+      "When songbirds begin their chorus"
+    ]
+  },
+  {
+    "word": "EVENTIDE",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Poetic old-fashioned word for evening",
+      "Quiet close of the day",
+      "Dusk hour"
+    ]
+  },
+  {
+    "word": "FORTNIGHT",
+    "length": 9,
+    "domain": "classic",
+    "clues": [
+      "Period of two weeks, or fourteen nights",
+      "Wimbledon tournament duration",
+      "Classic British time span"
+    ]
+  },
+  {
+    "word": "DECADE",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Span of ten consecutive years",
+      "The Roaring Twenties, for example",
+      "Ten-year milestone"
+    ]
+  },
+  {
+    "word": "CENTURY",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Span of one hundred years",
+      "100-run innings in cricket",
+      "100-mile cycling ride"
+    ]
+  },
+  {
+    "word": "EPOCH",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Distinct era marked by notable historical change",
+      "Geologic time subdivision",
+      "Unix timestamp starting point"
+    ]
+  },
+  {
+    "word": "HALCYON",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Idyllically peaceful, golden, and happy",
+      "___ days of carefree youth",
+      "Mythical calm-sea kingfisher"
+    ]
+  },
+  {
+    "word": "SERENE",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Calm, untroubled, and quietly peaceful",
+      "Still mountain lake mood",
+      "Unruffled grace"
+    ]
+  },
+  {
+    "word": "TRANQUIL",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Free from disturbance or noisy commotion",
+      "Quiet meadow afternoon",
+      "Deeply restful"
+    ]
+  },
+  {
+    "word": "LUCID",
+    "length": 5,
+    "domain": "classic",
+    "clues": [
+      "Expressed clearly and easy to understand",
+      "___ dreaming while aware",
+      "Bright and crystal clear"
+    ]
+  },
+  {
+    "word": "CANDID",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Truthful, frank, and completely unposed",
+      "Natural snapshot photograph",
+      "Straightforward honesty"
+    ]
+  },
+  {
+    "word": "ASTUTE",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Sharp-minded and quick to read a situation",
+      "Shrewdly observant",
+      "Clever judge of character"
+    ]
+  },
+  {
+    "word": "NIMBLE",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Quick, light, and agile in movement or thought",
+      "Jack be ___, Jack be quick",
+      "Deft fingers on a piano"
+    ]
+  },
+  {
+    "word": "STALWART",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Loyal, reliable, and steadfast through tough times",
+      "Dependable longtime supporter",
+      "Sturdy and resolute"
+    ]
+  },
+  {
+    "word": "VALIANT",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Showing bold courage and determination",
+      "Heroic effort against the odds",
+      "Brave knight's trait"
+    ]
+  },
+  {
+    "word": "JOVIAL",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Cheerful, warmhearted, and full of good humor",
+      "Santa-like jolly spirit",
+      "Merry dinner host"
+    ]
+  },
+  {
+    "word": "WHIMSY",
+    "length": 6,
+    "domain": "classic",
+    "clues": [
+      "Playfully quaint and fanciful charm",
+      "Lighthearted imagination",
+      "Wes Anderson film quality"
+    ]
+  },
+  {
+    "word": "QUANDARY",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "State of perplexity over a tricky choice",
+      "Puzzling dilemma",
+      "Tough spot to decide"
+    ]
+  },
+  {
+    "word": "CATALYST",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Spark that accelerates change without being used up",
+      "Turning-point event",
+      "Chemical reaction booster"
+    ]
+  },
+  {
+    "word": "PINNACLE",
+    "length": 8,
+    "domain": "classic",
+    "clues": [
+      "Highest crowning peak of achievement",
+      "Pointed Gothic spire",
+      "Mountain summit top"
+    ]
+  },
+  {
+    "word": "REVERIE",
+    "length": 7,
+    "domain": "classic",
+    "clues": [
+      "Pleasant state of dreamy, absorbed daydreaming",
+      "Lost in quiet thought",
+      "Debussy's gentle piano piece"
+    ]
+  }
+]
